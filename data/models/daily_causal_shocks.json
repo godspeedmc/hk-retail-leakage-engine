@@ -1,0 +1,2826 @@
+[
+  {
+    "shock_id": "easter_ching_ming_exodus",
+    "title": "Easter & Ching Ming 4-Day Resident Exodus (2024)",
+    "category": "Recurring HK Long Weekend",
+    "metric": "northbound_res_dep",
+    "metric_label": "Northbound HK Resident Departures (Land/Rail)",
+    "window_start": "2024-03-28",
+    "window_end": "2024-04-04",
+    "shock_days": 8,
+    "method": "offline_ols_hac_its",
+    "daily_avg_actual": 253340.8,
+    "daily_avg_counterfactual": 208132.1,
+    "daily_avg_effect": 45208.6,
+    "cumulative_effect": 361668.8,
+    "pct_effect": 21.72,
+    "ci_90_low": 37175.5,
+    "ci_90_high": 53241.7,
+    "p_value": 0.0,
+    "narrative": "Consecutive Good Friday, Easter Monday, and Ching Ming holidays triggered a multi-day northbound exodus through Lo Wu, Lok Ma Chau Spur Line, Shenzhen Bay, and West Kowloon HSR.",
+    "daily_series": [
+      {
+        "date": "2024-01-15",
+        "actual": 162829.0,
+        "counterfactual": 164082.9,
+        "ci_90_low": 141361.9,
+        "ci_90_high": 186804.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-16",
+        "actual": 150946.0,
+        "counterfactual": 150647.6,
+        "ci_90_low": 127926.5,
+        "ci_90_high": 173368.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-17",
+        "actual": 170939.0,
+        "counterfactual": 157953.8,
+        "ci_90_low": 135232.8,
+        "ci_90_high": 180674.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-18",
+        "actual": 159366.0,
+        "counterfactual": 161502.2,
+        "ci_90_low": 138781.2,
+        "ci_90_high": 184223.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-19",
+        "actual": 246649.0,
+        "counterfactual": 244813.7,
+        "ci_90_low": 222092.6,
+        "ci_90_high": 267534.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-20",
+        "actual": 350848.0,
+        "counterfactual": 366217.7,
+        "ci_90_low": 343496.7,
+        "ci_90_high": 388938.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-21",
+        "actual": 206927.0,
+        "counterfactual": 214392.0,
+        "ci_90_low": 191670.9,
+        "ci_90_high": 237113.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-22",
+        "actual": 154515.0,
+        "counterfactual": 164606.1,
+        "ci_90_low": 141885.0,
+        "ci_90_high": 187327.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-23",
+        "actual": 151108.0,
+        "counterfactual": 151170.7,
+        "ci_90_low": 128449.7,
+        "ci_90_high": 173891.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-24",
+        "actual": 153111.0,
+        "counterfactual": 158477.0,
+        "ci_90_low": 135755.9,
+        "ci_90_high": 181198.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-25",
+        "actual": 176907.0,
+        "counterfactual": 162025.4,
+        "ci_90_low": 139304.3,
+        "ci_90_high": 184746.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-26",
+        "actual": 244903.0,
+        "counterfactual": 245336.8,
+        "ci_90_low": 222615.7,
+        "ci_90_high": 268057.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-27",
+        "actual": 383803.0,
+        "counterfactual": 366740.9,
+        "ci_90_low": 344019.8,
+        "ci_90_high": 389462.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-28",
+        "actual": 208348.0,
+        "counterfactual": 214915.1,
+        "ci_90_low": 192194.1,
+        "ci_90_high": 237636.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-29",
+        "actual": 157300.0,
+        "counterfactual": 165129.2,
+        "ci_90_low": 142408.2,
+        "ci_90_high": 187850.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-30",
+        "actual": 158240.0,
+        "counterfactual": 151693.9,
+        "ci_90_low": 128972.8,
+        "ci_90_high": 174414.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-01-31",
+        "actual": 148621.0,
+        "counterfactual": 159000.1,
+        "ci_90_low": 136279.1,
+        "ci_90_high": 181721.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-01",
+        "actual": 159160.0,
+        "counterfactual": 162548.5,
+        "ci_90_low": 139827.5,
+        "ci_90_high": 185269.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-02",
+        "actual": 257916.0,
+        "counterfactual": 245860.0,
+        "ci_90_low": 223138.9,
+        "ci_90_high": 268581.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-03",
+        "actual": 381878.0,
+        "counterfactual": 367264.0,
+        "ci_90_low": 344543.0,
+        "ci_90_high": 389985.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-04",
+        "actual": 207500.0,
+        "counterfactual": 215438.3,
+        "ci_90_low": 192717.2,
+        "ci_90_high": 238159.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-05",
+        "actual": 171617.0,
+        "counterfactual": 165652.4,
+        "ci_90_low": 142931.3,
+        "ci_90_high": 188373.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-06",
+        "actual": 157919.0,
+        "counterfactual": 152217.0,
+        "ci_90_low": 129496.0,
+        "ci_90_high": 174938.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-07",
+        "actual": 167091.0,
+        "counterfactual": 159523.3,
+        "ci_90_low": 136802.2,
+        "ci_90_high": 182244.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-08",
+        "actual": 171633.0,
+        "counterfactual": 163071.7,
+        "ci_90_low": 140350.6,
+        "ci_90_high": 185792.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-09",
+        "actual": 229048.0,
+        "counterfactual": 246383.1,
+        "ci_90_low": 223662.1,
+        "ci_90_high": 269104.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-10",
+        "actual": 461090.0,
+        "counterfactual": 393953.5,
+        "ci_90_low": 371232.4,
+        "ci_90_high": 416674.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-11",
+        "actual": 264648.0,
+        "counterfactual": 242127.7,
+        "ci_90_low": 219406.6,
+        "ci_90_high": 264848.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-12",
+        "actual": 181850.0,
+        "counterfactual": 192341.8,
+        "ci_90_low": 169620.7,
+        "ci_90_high": 215062.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-13",
+        "actual": 171325.0,
+        "counterfactual": 178906.4,
+        "ci_90_low": 156185.4,
+        "ci_90_high": 201627.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-14",
+        "actual": 175096.0,
+        "counterfactual": 186212.7,
+        "ci_90_low": 163491.6,
+        "ci_90_high": 208933.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-15",
+        "actual": 171083.0,
+        "counterfactual": 189761.1,
+        "ci_90_low": 167040.0,
+        "ci_90_high": 212482.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-16",
+        "actual": 254953.0,
+        "counterfactual": 273072.5,
+        "ci_90_low": 250351.5,
+        "ci_90_high": 295793.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-17",
+        "actual": 373424.0,
+        "counterfactual": 394476.6,
+        "ci_90_low": 371755.6,
+        "ci_90_high": 417197.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-18",
+        "actual": 235060.0,
+        "counterfactual": 216484.6,
+        "ci_90_low": 193763.5,
+        "ci_90_high": 239205.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-19",
+        "actual": 159300.0,
+        "counterfactual": 166698.7,
+        "ci_90_low": 143977.6,
+        "ci_90_high": 189419.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-20",
+        "actual": 152017.0,
+        "counterfactual": 153263.3,
+        "ci_90_low": 130542.3,
+        "ci_90_high": 175984.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-21",
+        "actual": 162167.0,
+        "counterfactual": 160569.6,
+        "ci_90_low": 137848.5,
+        "ci_90_high": 183290.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-22",
+        "actual": 159439.0,
+        "counterfactual": 164118.0,
+        "ci_90_low": 141396.9,
+        "ci_90_high": 186839.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-23",
+        "actual": 264691.0,
+        "counterfactual": 247429.4,
+        "ci_90_low": 224708.4,
+        "ci_90_high": 270150.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-24",
+        "actual": 325996.0,
+        "counterfactual": 368833.5,
+        "ci_90_low": 346112.4,
+        "ci_90_high": 391554.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-25",
+        "actual": 200720.0,
+        "counterfactual": 217007.7,
+        "ci_90_low": 194286.7,
+        "ci_90_high": 239728.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-26",
+        "actual": 171899.0,
+        "counterfactual": 167221.9,
+        "ci_90_low": 144500.8,
+        "ci_90_high": 189942.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-27",
+        "actual": 154887.0,
+        "counterfactual": 153786.5,
+        "ci_90_low": 131065.4,
+        "ci_90_high": 176507.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-28",
+        "actual": 165244.0,
+        "counterfactual": 161092.8,
+        "ci_90_low": 138371.7,
+        "ci_90_high": 183813.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-02-29",
+        "actual": 169259.0,
+        "counterfactual": 164641.2,
+        "ci_90_low": 141920.1,
+        "ci_90_high": 187362.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-01",
+        "actual": 259492.0,
+        "counterfactual": 247952.6,
+        "ci_90_low": 225231.5,
+        "ci_90_high": 270673.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-02",
+        "actual": 357206.0,
+        "counterfactual": 369356.7,
+        "ci_90_low": 346635.6,
+        "ci_90_high": 392077.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-03",
+        "actual": 212000.0,
+        "counterfactual": 217530.9,
+        "ci_90_low": 194809.8,
+        "ci_90_high": 240252.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-04",
+        "actual": 169464.0,
+        "counterfactual": 167745.0,
+        "ci_90_low": 145023.9,
+        "ci_90_high": 190466.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-05",
+        "actual": 159047.0,
+        "counterfactual": 154309.7,
+        "ci_90_low": 131588.6,
+        "ci_90_high": 177030.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-06",
+        "actual": 159960.0,
+        "counterfactual": 161615.9,
+        "ci_90_low": 138894.8,
+        "ci_90_high": 184337.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-07",
+        "actual": 159940.0,
+        "counterfactual": 165164.3,
+        "ci_90_low": 142443.2,
+        "ci_90_high": 187885.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-08",
+        "actual": 243087.0,
+        "counterfactual": 248475.7,
+        "ci_90_low": 225754.7,
+        "ci_90_high": 271196.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-09",
+        "actual": 345214.0,
+        "counterfactual": 369879.8,
+        "ci_90_low": 347158.8,
+        "ci_90_high": 392600.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-10",
+        "actual": 218213.0,
+        "counterfactual": 218054.1,
+        "ci_90_low": 195333.0,
+        "ci_90_high": 240775.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-11",
+        "actual": 165668.0,
+        "counterfactual": 168268.2,
+        "ci_90_low": 145547.1,
+        "ci_90_high": 190989.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-12",
+        "actual": 156658.0,
+        "counterfactual": 154832.8,
+        "ci_90_low": 132111.7,
+        "ci_90_high": 177553.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-13",
+        "actual": 161629.0,
+        "counterfactual": 162139.1,
+        "ci_90_low": 139418.0,
+        "ci_90_high": 184860.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-14",
+        "actual": 164112.0,
+        "counterfactual": 165687.5,
+        "ci_90_low": 142966.4,
+        "ci_90_high": 188408.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-15",
+        "actual": 256977.0,
+        "counterfactual": 248998.9,
+        "ci_90_low": 226277.8,
+        "ci_90_high": 271720.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-16",
+        "actual": 389746.0,
+        "counterfactual": 370403.0,
+        "ci_90_low": 347681.9,
+        "ci_90_high": 393124.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-17",
+        "actual": 212651.0,
+        "counterfactual": 218577.2,
+        "ci_90_low": 195856.1,
+        "ci_90_high": 241298.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-18",
+        "actual": 161027.0,
+        "counterfactual": 168791.3,
+        "ci_90_low": 146070.3,
+        "ci_90_high": 191512.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-19",
+        "actual": 141976.0,
+        "counterfactual": 155356.0,
+        "ci_90_low": 132634.9,
+        "ci_90_high": 178077.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-20",
+        "actual": 163096.0,
+        "counterfactual": 162662.2,
+        "ci_90_low": 139941.2,
+        "ci_90_high": 185383.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-21",
+        "actual": 173551.0,
+        "counterfactual": 166210.6,
+        "ci_90_low": 143489.6,
+        "ci_90_high": 188931.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-22",
+        "actual": 248172.0,
+        "counterfactual": 249522.1,
+        "ci_90_low": 226801.0,
+        "ci_90_high": 272243.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-23",
+        "actual": 389023.0,
+        "counterfactual": 370926.1,
+        "ci_90_low": 348205.1,
+        "ci_90_high": 393647.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-24",
+        "actual": 232547.0,
+        "counterfactual": 219100.4,
+        "ci_90_low": 196379.3,
+        "ci_90_high": 241821.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-25",
+        "actual": 173437.0,
+        "counterfactual": 169314.5,
+        "ci_90_low": 146593.4,
+        "ci_90_high": 192035.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-26",
+        "actual": 156589.0,
+        "counterfactual": 155879.1,
+        "ci_90_low": 133158.0,
+        "ci_90_high": 178600.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-27",
+        "actual": 164850.0,
+        "counterfactual": 163185.4,
+        "ci_90_low": 140464.3,
+        "ci_90_high": 185906.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-03-28",
+        "actual": 162448.0,
+        "counterfactual": 166733.8,
+        "ci_90_low": 144012.7,
+        "ci_90_high": 189454.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-03-29",
+        "actual": 354376.0,
+        "counterfactual": 250045.2,
+        "ci_90_low": 227324.1,
+        "ci_90_high": 272766.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-03-30",
+        "actual": 557999.0,
+        "counterfactual": 371449.3,
+        "ci_90_low": 348728.2,
+        "ci_90_high": 394170.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-03-31",
+        "actual": 248792.0,
+        "counterfactual": 219623.5,
+        "ci_90_low": 196902.5,
+        "ci_90_high": 242344.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-04-01",
+        "actual": 194085.0,
+        "counterfactual": 169837.6,
+        "ci_90_low": 147116.6,
+        "ci_90_high": 192558.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-04-02",
+        "actual": 161429.0,
+        "counterfactual": 156402.3,
+        "ci_90_low": 133681.2,
+        "ci_90_high": 179123.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-04-03",
+        "actual": 169342.0,
+        "counterfactual": 163708.5,
+        "ci_90_low": 140987.5,
+        "ci_90_high": 186429.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-04-04",
+        "actual": 178255.0,
+        "counterfactual": 167256.9,
+        "ci_90_low": 144535.9,
+        "ci_90_high": 189978.0,
+        "in_shock_window": 1
+      }
+    ]
+  },
+  {
+    "shock_id": "mainland_golden_week",
+    "title": "Mainland National Day Golden Week Surge (Oct 2024)",
+    "category": "Mainland Inbound Holiday Shock",
+    "metric": "ncpi_raw",
+    "metric_label": "Daily Net Consumption Pressure Index (NCPI)",
+    "window_start": "2024-10-01",
+    "window_end": "2024-10-07",
+    "shock_days": 7,
+    "method": "offline_ols_hac_its",
+    "daily_avg_actual": 60922.3,
+    "daily_avg_counterfactual": -11431.6,
+    "daily_avg_effect": 72353.9,
+    "cumulative_effect": 506477.1,
+    "pct_effect": 632.93,
+    "ci_90_low": 68415.4,
+    "ci_90_high": 76292.3,
+    "p_value": 0.0,
+    "narrative": "Mainland Golden Week inbound arrivals temporarily flip Hong Kong's spending-weighted NCPI strongly positive, driving retail uplift in jewellery, cosmetics, and luxury flagship corridors.",
+    "daily_series": [
+      {
+        "date": "2024-07-15",
+        "actual": -4195.7,
+        "counterfactual": -1068.6,
+        "ci_90_low": -11488.7,
+        "ci_90_high": 9351.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-16",
+        "actual": 1603.6,
+        "counterfactual": -239.9,
+        "ci_90_low": -10660.0,
+        "ci_90_high": 10180.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-17",
+        "actual": -7623.7,
+        "counterfactual": -2001.0,
+        "ci_90_low": -12421.1,
+        "ci_90_high": 8419.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-18",
+        "actual": -5697.4,
+        "counterfactual": -1084.4,
+        "ci_90_low": -11504.5,
+        "ci_90_high": 9335.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-19",
+        "actual": -22681.7,
+        "counterfactual": -22224.5,
+        "ci_90_low": -32644.6,
+        "ci_90_high": -11804.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-20",
+        "actual": -55659.2,
+        "counterfactual": -49681.8,
+        "ci_90_low": -60101.9,
+        "ci_90_high": -39261.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-21",
+        "actual": -7783.8,
+        "counterfactual": -3650.2,
+        "ci_90_low": -14070.3,
+        "ci_90_high": 6769.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-22",
+        "actual": -4658.2,
+        "counterfactual": -1053.0,
+        "ci_90_low": -11473.1,
+        "ci_90_high": 9367.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-23",
+        "actual": 5416.4,
+        "counterfactual": -224.3,
+        "ci_90_low": -10644.4,
+        "ci_90_high": 10195.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-24",
+        "actual": -5336.4,
+        "counterfactual": -2628.9,
+        "ci_90_low": -13049.0,
+        "ci_90_high": 7791.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-25",
+        "actual": -10001.7,
+        "counterfactual": -1068.8,
+        "ci_90_low": -11488.9,
+        "ci_90_high": 9351.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-26",
+        "actual": -17905.7,
+        "counterfactual": -22208.9,
+        "ci_90_low": -32629.0,
+        "ci_90_high": -11788.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-27",
+        "actual": -41878.4,
+        "counterfactual": -49666.2,
+        "ci_90_low": -60086.4,
+        "ci_90_high": -39246.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-28",
+        "actual": -1131.2,
+        "counterfactual": -4278.1,
+        "ci_90_low": -14698.3,
+        "ci_90_high": 6142.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-29",
+        "actual": -2114.2,
+        "counterfactual": -1037.4,
+        "ci_90_low": -11457.5,
+        "ci_90_high": 9382.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-30",
+        "actual": -2321.3,
+        "counterfactual": -208.7,
+        "ci_90_low": -10628.8,
+        "ci_90_high": 10211.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-07-31",
+        "actual": -5198.4,
+        "counterfactual": -2613.3,
+        "ci_90_low": -13033.5,
+        "ci_90_high": 7806.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-01",
+        "actual": -1102.9,
+        "counterfactual": -1053.2,
+        "ci_90_low": -11473.3,
+        "ci_90_high": 9366.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-02",
+        "actual": -33062.3,
+        "counterfactual": -22193.3,
+        "ci_90_low": -32613.4,
+        "ci_90_high": -11773.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-03",
+        "actual": -39792.6,
+        "counterfactual": -49650.6,
+        "ci_90_low": -60070.8,
+        "ci_90_high": -39230.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-04",
+        "actual": -2622.3,
+        "counterfactual": -4262.6,
+        "ci_90_low": -14682.7,
+        "ci_90_high": 6157.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-05",
+        "actual": -5579.0,
+        "counterfactual": -1021.8,
+        "ci_90_low": -11441.9,
+        "ci_90_high": 9398.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-06",
+        "actual": -1633.2,
+        "counterfactual": -193.1,
+        "ci_90_low": -10613.2,
+        "ci_90_high": 10227.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-07",
+        "actual": 1951.7,
+        "counterfactual": -2597.7,
+        "ci_90_low": -13017.9,
+        "ci_90_high": 7822.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-08",
+        "actual": 11518.1,
+        "counterfactual": -1037.6,
+        "ci_90_low": -11457.7,
+        "ci_90_high": 9382.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-09",
+        "actual": -21207.3,
+        "counterfactual": -22177.7,
+        "ci_90_low": -32597.8,
+        "ci_90_high": -11757.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-10",
+        "actual": -34856.4,
+        "counterfactual": -49635.0,
+        "ci_90_low": -60055.2,
+        "ci_90_high": -39214.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-11",
+        "actual": -229.0,
+        "counterfactual": -4247.0,
+        "ci_90_low": -14667.1,
+        "ci_90_high": 6173.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-12",
+        "actual": 1257.8,
+        "counterfactual": -1006.2,
+        "ci_90_low": -11426.3,
+        "ci_90_high": 9413.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-13",
+        "actual": -329.8,
+        "counterfactual": -177.5,
+        "ci_90_low": -10597.6,
+        "ci_90_high": 10242.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-14",
+        "actual": 6146.0,
+        "counterfactual": -2582.1,
+        "ci_90_low": -13002.3,
+        "ci_90_high": 7838.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-15",
+        "actual": 1950.1,
+        "counterfactual": -1022.0,
+        "ci_90_low": -11442.1,
+        "ci_90_high": 9398.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-16",
+        "actual": -21439.2,
+        "counterfactual": -22162.1,
+        "ci_90_low": -32582.3,
+        "ci_90_high": -11742.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-17",
+        "actual": -53486.8,
+        "counterfactual": -49619.4,
+        "ci_90_low": -60039.6,
+        "ci_90_high": -39199.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-18",
+        "actual": -5677.3,
+        "counterfactual": -4231.4,
+        "ci_90_low": -14651.5,
+        "ci_90_high": 6188.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-19",
+        "actual": -282.1,
+        "counterfactual": -990.6,
+        "ci_90_low": -11410.7,
+        "ci_90_high": 9429.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-20",
+        "actual": -4181.5,
+        "counterfactual": -161.9,
+        "ci_90_low": -10582.0,
+        "ci_90_high": 10258.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-21",
+        "actual": 656.1,
+        "counterfactual": -2566.5,
+        "ci_90_low": -12986.7,
+        "ci_90_high": 7853.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-22",
+        "actual": -3152.6,
+        "counterfactual": -1006.4,
+        "ci_90_low": -11426.5,
+        "ci_90_high": 9413.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-23",
+        "actual": -19921.0,
+        "counterfactual": -22146.5,
+        "ci_90_low": -32566.7,
+        "ci_90_high": -11726.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-24",
+        "actual": -40483.6,
+        "counterfactual": -49603.9,
+        "ci_90_low": -60024.0,
+        "ci_90_high": -39183.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-25",
+        "actual": -4546.8,
+        "counterfactual": -3572.3,
+        "ci_90_low": -13992.4,
+        "ci_90_high": 6847.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-26",
+        "actual": 5621.8,
+        "counterfactual": -975.0,
+        "ci_90_low": -11395.1,
+        "ci_90_high": 9445.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-27",
+        "actual": 2896.6,
+        "counterfactual": -146.3,
+        "ci_90_low": -10566.4,
+        "ci_90_high": 10273.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-28",
+        "actual": 2155.5,
+        "counterfactual": -2551.0,
+        "ci_90_low": -12971.1,
+        "ci_90_high": 7869.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-29",
+        "actual": -1184.5,
+        "counterfactual": -990.8,
+        "ci_90_low": -11410.9,
+        "ci_90_high": 9429.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-30",
+        "actual": -27869.5,
+        "counterfactual": -22130.9,
+        "ci_90_low": -32551.1,
+        "ci_90_high": -11710.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-08-31",
+        "actual": -68253.4,
+        "counterfactual": -49588.3,
+        "ci_90_low": -60008.4,
+        "ci_90_high": -39168.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-01",
+        "actual": -689.5,
+        "counterfactual": -3556.7,
+        "ci_90_low": -13976.8,
+        "ci_90_high": 6863.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-02",
+        "actual": 1478.0,
+        "counterfactual": -959.4,
+        "ci_90_low": -11379.6,
+        "ci_90_high": 9460.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-03",
+        "actual": 685.2,
+        "counterfactual": -130.7,
+        "ci_90_low": -10550.8,
+        "ci_90_high": 10289.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-04",
+        "actual": -12024.5,
+        "counterfactual": -2535.4,
+        "ci_90_low": -12955.5,
+        "ci_90_high": 7884.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-05",
+        "actual": -5073.3,
+        "counterfactual": 3818.7,
+        "ci_90_low": -6601.4,
+        "ci_90_high": 14238.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-06",
+        "actual": -8014.3,
+        "counterfactual": -17321.4,
+        "ci_90_low": -27741.5,
+        "ci_90_high": -6901.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-07",
+        "actual": -51292.3,
+        "counterfactual": -48929.1,
+        "ci_90_low": -59349.3,
+        "ci_90_high": -38509.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-08",
+        "actual": -15010.9,
+        "counterfactual": -4184.6,
+        "ci_90_low": -14604.7,
+        "ci_90_high": 6235.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-09",
+        "actual": 2028.6,
+        "counterfactual": -943.8,
+        "ci_90_low": -11364.0,
+        "ci_90_high": 9476.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-10",
+        "actual": 1007.6,
+        "counterfactual": 528.4,
+        "ci_90_low": -9891.7,
+        "ci_90_high": 10948.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-11",
+        "actual": -6881.4,
+        "counterfactual": -1876.2,
+        "ci_90_low": -12296.4,
+        "ci_90_high": 8543.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-12",
+        "actual": -994.9,
+        "counterfactual": -959.6,
+        "ci_90_low": -11379.8,
+        "ci_90_high": 9460.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-13",
+        "actual": -24249.7,
+        "counterfactual": -22099.7,
+        "ci_90_low": -32519.9,
+        "ci_90_high": -11679.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-14",
+        "actual": -50157.4,
+        "counterfactual": -49557.1,
+        "ci_90_low": -59977.2,
+        "ci_90_high": -39136.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-15",
+        "actual": -9296.3,
+        "counterfactual": -4169.0,
+        "ci_90_low": -14589.1,
+        "ci_90_high": 6251.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-16",
+        "actual": 10387.5,
+        "counterfactual": -928.2,
+        "ci_90_low": -11348.4,
+        "ci_90_high": 9491.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-17",
+        "actual": 457.6,
+        "counterfactual": -99.5,
+        "ci_90_low": -10519.7,
+        "ci_90_high": 10320.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-18",
+        "actual": 3729.1,
+        "counterfactual": -2504.2,
+        "ci_90_low": -12924.3,
+        "ci_90_high": 7916.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-19",
+        "actual": 4590.7,
+        "counterfactual": -944.0,
+        "ci_90_low": -11364.2,
+        "ci_90_high": 9476.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-20",
+        "actual": -30366.0,
+        "counterfactual": -22084.2,
+        "ci_90_low": -32504.3,
+        "ci_90_high": -11664.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-21",
+        "actual": -71477.8,
+        "counterfactual": -49541.5,
+        "ci_90_low": -59961.6,
+        "ci_90_high": -39121.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-22",
+        "actual": -192.8,
+        "counterfactual": -4153.4,
+        "ci_90_low": -14573.5,
+        "ci_90_high": 6266.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-23",
+        "actual": -4767.7,
+        "counterfactual": -912.6,
+        "ci_90_low": -11332.8,
+        "ci_90_high": 9507.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-24",
+        "actual": -4656.0,
+        "counterfactual": -83.9,
+        "ci_90_low": -10504.1,
+        "ci_90_high": 10336.2,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-25",
+        "actual": -4676.9,
+        "counterfactual": -2488.6,
+        "ci_90_low": -12908.7,
+        "ci_90_high": 7931.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-26",
+        "actual": 2869.7,
+        "counterfactual": -928.4,
+        "ci_90_low": -11348.6,
+        "ci_90_high": 9491.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-27",
+        "actual": -13574.0,
+        "counterfactual": -21425.0,
+        "ci_90_low": -31845.2,
+        "ci_90_high": -11004.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-28",
+        "actual": -42523.4,
+        "counterfactual": -49525.9,
+        "ci_90_low": -59946.0,
+        "ci_90_high": -39105.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-29",
+        "actual": 3056.7,
+        "counterfactual": -3494.3,
+        "ci_90_low": -13914.4,
+        "ci_90_high": 6925.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-09-30",
+        "actual": -3590.5,
+        "counterfactual": -897.1,
+        "ci_90_low": -11317.2,
+        "ci_90_high": 9523.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2024-10-01",
+        "actual": 79653.7,
+        "counterfactual": -68.3,
+        "ci_90_low": -10488.5,
+        "ci_90_high": 10351.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-02",
+        "actual": 55848.0,
+        "counterfactual": -2473.0,
+        "ci_90_low": -12893.1,
+        "ci_90_high": 7947.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-03",
+        "actual": 57880.5,
+        "counterfactual": -912.8,
+        "ci_90_low": -11333.0,
+        "ci_90_high": 9507.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-04",
+        "actual": 56439.7,
+        "counterfactual": -22053.0,
+        "ci_90_low": -32473.1,
+        "ci_90_high": -11632.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-05",
+        "actual": 47291.8,
+        "counterfactual": -49510.3,
+        "ci_90_low": -59930.4,
+        "ci_90_high": -39090.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-06",
+        "actual": 66652.1,
+        "counterfactual": -4122.2,
+        "ci_90_low": -14542.3,
+        "ci_90_high": 6297.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-10-07",
+        "actual": 62690.1,
+        "counterfactual": -881.5,
+        "ci_90_low": -11301.6,
+        "ci_90_high": 9538.7,
+        "in_shock_window": 1
+      }
+    ]
+  },
+  {
+    "shock_id": "shenzhen_ivs_resumption",
+    "title": "Shenzhen Multiple-Entry IVS Resumption (Dec 1, 2024)",
+    "category": "Structural Policy Shift (ITS)",
+    "metric": "mainland_vis_arr",
+    "metric_label": "Daily Mainland Visitor Arrivals",
+    "window_start": "2024-12-01",
+    "window_end": "2025-02-28",
+    "shock_days": 90,
+    "method": "offline_ols_hac_its",
+    "daily_avg_actual": 127477.8,
+    "daily_avg_counterfactual": 117282.4,
+    "daily_avg_effect": 10195.3,
+    "cumulative_effect": 917581.1,
+    "pct_effect": 8.69,
+    "ci_90_low": 6458.6,
+    "ci_90_high": 13932.1,
+    "p_value": 1e-05,
+    "narrative": "Resumption of Shenzhen resident multiple-entry Individual Visit Scheme endorsements on December 1, 2024 created a sustained structural level shift in inbound Mainland arrivals.",
+    "daily_series": [
+      {
+        "date": "2024-12-01",
+        "actual": 138116.0,
+        "counterfactual": 118389.5,
+        "ci_90_low": 105066.9,
+        "ci_90_high": 131712.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-02",
+        "actual": 97189.0,
+        "counterfactual": 89900.6,
+        "ci_90_low": 76577.9,
+        "ci_90_high": 103223.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-03",
+        "actual": 97375.0,
+        "counterfactual": 87347.3,
+        "ci_90_low": 74024.6,
+        "ci_90_high": 100670.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-04",
+        "actual": 102589.0,
+        "counterfactual": 88980.8,
+        "ci_90_low": 75658.2,
+        "ci_90_high": 102303.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-05",
+        "actual": 116573.0,
+        "counterfactual": 91667.0,
+        "ci_90_low": 78344.3,
+        "ci_90_high": 104989.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-06",
+        "actual": 124791.0,
+        "counterfactual": 113126.9,
+        "ci_90_low": 99804.2,
+        "ci_90_high": 126449.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-07",
+        "actual": 146114.0,
+        "counterfactual": 148624.0,
+        "ci_90_low": 135301.3,
+        "ci_90_high": 161946.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-08",
+        "actual": 137014.0,
+        "counterfactual": 118954.8,
+        "ci_90_low": 105632.2,
+        "ci_90_high": 132277.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-09",
+        "actual": 109659.0,
+        "counterfactual": 90465.9,
+        "ci_90_low": 77143.2,
+        "ci_90_high": 103788.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-10",
+        "actual": 99161.0,
+        "counterfactual": 87912.6,
+        "ci_90_low": 74589.9,
+        "ci_90_high": 101235.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-11",
+        "actual": 112851.0,
+        "counterfactual": 89546.1,
+        "ci_90_low": 76223.5,
+        "ci_90_high": 102868.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-12",
+        "actual": 112018.0,
+        "counterfactual": 92232.3,
+        "ci_90_low": 78909.6,
+        "ci_90_high": 105555.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-13",
+        "actual": 133006.0,
+        "counterfactual": 113692.2,
+        "ci_90_low": 100369.5,
+        "ci_90_high": 127014.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-14",
+        "actual": 164287.0,
+        "counterfactual": 149189.3,
+        "ci_90_low": 135866.6,
+        "ci_90_high": 162512.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-15",
+        "actual": 131543.0,
+        "counterfactual": 119520.1,
+        "ci_90_low": 106197.5,
+        "ci_90_high": 132842.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-16",
+        "actual": 108881.0,
+        "counterfactual": 91031.2,
+        "ci_90_low": 77708.5,
+        "ci_90_high": 104353.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-17",
+        "actual": 105873.0,
+        "counterfactual": 88477.9,
+        "ci_90_low": 75155.2,
+        "ci_90_high": 101800.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-18",
+        "actual": 101186.0,
+        "counterfactual": 90111.4,
+        "ci_90_low": 76788.8,
+        "ci_90_high": 103434.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-19",
+        "actual": 103996.0,
+        "counterfactual": 92797.6,
+        "ci_90_low": 79474.9,
+        "ci_90_high": 106120.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-20",
+        "actual": 128131.0,
+        "counterfactual": 114257.5,
+        "ci_90_low": 100934.8,
+        "ci_90_high": 127580.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-21",
+        "actual": 177211.0,
+        "counterfactual": 149754.6,
+        "ci_90_low": 136431.9,
+        "ci_90_high": 163077.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-22",
+        "actual": 137968.0,
+        "counterfactual": 120085.4,
+        "ci_90_low": 106762.7,
+        "ci_90_high": 133408.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-23",
+        "actual": 105427.0,
+        "counterfactual": 91596.5,
+        "ci_90_low": 78273.8,
+        "ci_90_high": 104919.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-24",
+        "actual": 102878.0,
+        "counterfactual": 89043.2,
+        "ci_90_low": 75720.5,
+        "ci_90_high": 102365.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-25",
+        "actual": 105933.0,
+        "counterfactual": 90676.7,
+        "ci_90_low": 77354.1,
+        "ci_90_high": 103999.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-26",
+        "actual": 104070.0,
+        "counterfactual": 93362.9,
+        "ci_90_low": 80040.2,
+        "ci_90_high": 106685.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-27",
+        "actual": 121899.0,
+        "counterfactual": 114822.8,
+        "ci_90_low": 101500.1,
+        "ci_90_high": 128145.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-28",
+        "actual": 177789.0,
+        "counterfactual": 150319.9,
+        "ci_90_low": 136997.2,
+        "ci_90_high": 163642.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-29",
+        "actual": 138745.0,
+        "counterfactual": 120650.7,
+        "ci_90_low": 107328.0,
+        "ci_90_high": 133973.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-30",
+        "actual": 102793.0,
+        "counterfactual": 92161.8,
+        "ci_90_low": 78839.1,
+        "ci_90_high": 105484.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2024-12-31",
+        "actual": 114081.0,
+        "counterfactual": 102236.2,
+        "ci_90_low": 88913.5,
+        "ci_90_high": 115558.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-01",
+        "actual": 94434.0,
+        "counterfactual": 91242.0,
+        "ci_90_low": 77919.3,
+        "ci_90_high": 104564.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-02",
+        "actual": 104472.0,
+        "counterfactual": 93928.2,
+        "ci_90_low": 80605.5,
+        "ci_90_high": 107250.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-03",
+        "actual": 129082.0,
+        "counterfactual": 115388.1,
+        "ci_90_low": 102065.4,
+        "ci_90_high": 128710.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-04",
+        "actual": 166733.0,
+        "counterfactual": 150885.2,
+        "ci_90_low": 137562.5,
+        "ci_90_high": 164207.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-05",
+        "actual": 135979.0,
+        "counterfactual": 121216.0,
+        "ci_90_low": 107893.3,
+        "ci_90_high": 134538.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-06",
+        "actual": 98939.0,
+        "counterfactual": 92727.1,
+        "ci_90_low": 79404.4,
+        "ci_90_high": 106049.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-07",
+        "actual": 95072.0,
+        "counterfactual": 90173.8,
+        "ci_90_low": 76851.1,
+        "ci_90_high": 103496.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-08",
+        "actual": 99815.0,
+        "counterfactual": 91807.3,
+        "ci_90_low": 78484.6,
+        "ci_90_high": 105130.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-09",
+        "actual": 111270.0,
+        "counterfactual": 94493.5,
+        "ci_90_low": 81170.8,
+        "ci_90_high": 107816.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-10",
+        "actual": 135884.0,
+        "counterfactual": 115953.4,
+        "ci_90_low": 102630.7,
+        "ci_90_high": 129276.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-11",
+        "actual": 153874.0,
+        "counterfactual": 151450.5,
+        "ci_90_low": 138127.8,
+        "ci_90_high": 164773.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-12",
+        "actual": 140981.0,
+        "counterfactual": 121781.3,
+        "ci_90_low": 108458.6,
+        "ci_90_high": 135104.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-13",
+        "actual": 95988.0,
+        "counterfactual": 93292.4,
+        "ci_90_low": 79969.7,
+        "ci_90_high": 106615.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-14",
+        "actual": 99272.0,
+        "counterfactual": 90739.1,
+        "ci_90_low": 77416.4,
+        "ci_90_high": 104061.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-15",
+        "actual": 100562.0,
+        "counterfactual": 92372.6,
+        "ci_90_low": 79049.9,
+        "ci_90_high": 105695.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-16",
+        "actual": 99416.0,
+        "counterfactual": 95058.8,
+        "ci_90_low": 81736.1,
+        "ci_90_high": 108381.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-17",
+        "actual": 107212.0,
+        "counterfactual": 103158.4,
+        "ci_90_low": 89835.7,
+        "ci_90_high": 116481.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-18",
+        "actual": 156630.0,
+        "counterfactual": 152015.8,
+        "ci_90_low": 138693.1,
+        "ci_90_high": 165338.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-19",
+        "actual": 131700.0,
+        "counterfactual": 122346.6,
+        "ci_90_low": 109023.9,
+        "ci_90_high": 135669.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-20",
+        "actual": 106856.0,
+        "counterfactual": 93857.7,
+        "ci_90_low": 80535.0,
+        "ci_90_high": 107180.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-21",
+        "actual": 93598.0,
+        "counterfactual": 91304.4,
+        "ci_90_low": 77981.7,
+        "ci_90_high": 104627.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-22",
+        "actual": 107630.0,
+        "counterfactual": 92937.9,
+        "ci_90_low": 79615.2,
+        "ci_90_high": 106260.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-23",
+        "actual": 109344.0,
+        "counterfactual": 95624.1,
+        "ci_90_low": 82301.4,
+        "ci_90_high": 108946.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-24",
+        "actual": 134158.0,
+        "counterfactual": 117084.0,
+        "ci_90_low": 103761.3,
+        "ci_90_high": 130406.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-25",
+        "actual": 159087.0,
+        "counterfactual": 152581.1,
+        "ci_90_low": 139258.4,
+        "ci_90_high": 165903.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-26",
+        "actual": 136214.0,
+        "counterfactual": 122911.9,
+        "ci_90_low": 109589.2,
+        "ci_90_high": 136234.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-27",
+        "actual": 108351.0,
+        "counterfactual": 94423.0,
+        "ci_90_low": 81100.3,
+        "ci_90_high": 107745.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-28",
+        "actual": 189114.0,
+        "counterfactual": 192924.1,
+        "ci_90_low": 179601.4,
+        "ci_90_high": 206246.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-29",
+        "actual": 198194.0,
+        "counterfactual": 194557.6,
+        "ci_90_low": 181234.9,
+        "ci_90_high": 207880.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-30",
+        "actual": 196073.0,
+        "counterfactual": 197243.7,
+        "ci_90_low": 183921.1,
+        "ci_90_high": 210566.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-01-31",
+        "actual": 262362.0,
+        "counterfactual": 218703.6,
+        "ci_90_low": 205381.0,
+        "ci_90_high": 232026.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-01",
+        "actual": 315076.0,
+        "counterfactual": 254200.8,
+        "ci_90_low": 240878.1,
+        "ci_90_high": 267523.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-02",
+        "actual": 238709.0,
+        "counterfactual": 224531.6,
+        "ci_90_low": 211208.9,
+        "ci_90_high": 237854.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-03",
+        "actual": 184225.0,
+        "counterfactual": 196042.7,
+        "ci_90_low": 182720.0,
+        "ci_90_high": 209365.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-04",
+        "actual": 191632.0,
+        "counterfactual": 193489.4,
+        "ci_90_low": 180166.7,
+        "ci_90_high": 206812.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-05",
+        "actual": 102873.0,
+        "counterfactual": 94068.5,
+        "ci_90_low": 80745.8,
+        "ci_90_high": 107391.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-06",
+        "actual": 91004.0,
+        "counterfactual": 96754.7,
+        "ci_90_low": 83432.0,
+        "ci_90_high": 110077.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-07",
+        "actual": 112091.0,
+        "counterfactual": 118214.6,
+        "ci_90_low": 104891.9,
+        "ci_90_high": 131537.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-08",
+        "actual": 159602.0,
+        "counterfactual": 153711.7,
+        "ci_90_low": 140389.0,
+        "ci_90_high": 167034.4,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-09",
+        "actual": 135589.0,
+        "counterfactual": 124042.5,
+        "ci_90_low": 110719.8,
+        "ci_90_high": 137365.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-10",
+        "actual": 100495.0,
+        "counterfactual": 95553.6,
+        "ci_90_low": 82230.9,
+        "ci_90_high": 108876.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-11",
+        "actual": 93273.0,
+        "counterfactual": 93000.3,
+        "ci_90_low": 79677.6,
+        "ci_90_high": 106323.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-12",
+        "actual": 100057.0,
+        "counterfactual": 94633.8,
+        "ci_90_low": 81311.1,
+        "ci_90_high": 107956.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-13",
+        "actual": 94650.0,
+        "counterfactual": 97320.0,
+        "ci_90_low": 83997.3,
+        "ci_90_high": 110642.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-14",
+        "actual": 120100.0,
+        "counterfactual": 118779.9,
+        "ci_90_low": 105457.2,
+        "ci_90_high": 132102.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-15",
+        "actual": 156997.0,
+        "counterfactual": 154277.0,
+        "ci_90_low": 140954.3,
+        "ci_90_high": 167599.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-16",
+        "actual": 124299.0,
+        "counterfactual": 124607.8,
+        "ci_90_low": 111285.1,
+        "ci_90_high": 137930.5,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-17",
+        "actual": 90970.0,
+        "counterfactual": 96118.9,
+        "ci_90_low": 82796.2,
+        "ci_90_high": 109441.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-18",
+        "actual": 103472.0,
+        "counterfactual": 93565.6,
+        "ci_90_low": 80242.9,
+        "ci_90_high": 106888.3,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-19",
+        "actual": 101180.0,
+        "counterfactual": 95199.1,
+        "ci_90_low": 81876.4,
+        "ci_90_high": 108521.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-20",
+        "actual": 97336.0,
+        "counterfactual": 97885.3,
+        "ci_90_low": 84562.6,
+        "ci_90_high": 111208.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-21",
+        "actual": 122001.0,
+        "counterfactual": 119345.2,
+        "ci_90_low": 106022.5,
+        "ci_90_high": 132667.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-22",
+        "actual": 161715.0,
+        "counterfactual": 154842.3,
+        "ci_90_low": 141519.6,
+        "ci_90_high": 168165.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-23",
+        "actual": 116723.0,
+        "counterfactual": 125173.1,
+        "ci_90_low": 111850.4,
+        "ci_90_high": 138495.8,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-24",
+        "actual": 107295.0,
+        "counterfactual": 96684.2,
+        "ci_90_low": 83361.5,
+        "ci_90_high": 110006.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-25",
+        "actual": 93534.0,
+        "counterfactual": 94130.9,
+        "ci_90_low": 80808.2,
+        "ci_90_high": 107453.6,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-26",
+        "actual": 105325.0,
+        "counterfactual": 95764.4,
+        "ci_90_low": 82441.7,
+        "ci_90_high": 109087.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-27",
+        "actual": 103641.0,
+        "counterfactual": 98450.6,
+        "ci_90_low": 85127.9,
+        "ci_90_high": 111773.2,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2025-02-28",
+        "actual": 131692.0,
+        "counterfactual": 119910.5,
+        "ci_90_low": 106587.8,
+        "ci_90_high": 133233.2,
+        "in_shock_window": 1
+      }
+    ]
+  },
+  {
+    "shock_id": "severe_weather_t8_black_rain",
+    "title": "Super Typhoon Saola & Record Black Rainstorm (Sep 2023)",
+    "category": "Exogenous Severe Weather Shock",
+    "metric": "total_vis_arr",
+    "metric_label": "Total Daily Visitor Arrivals",
+    "window_start": "2023-09-01",
+    "window_end": "2023-09-08",
+    "shock_days": 8,
+    "method": "offline_ols_hac_its",
+    "daily_avg_actual": 82582.0,
+    "daily_avg_counterfactual": 116957.8,
+    "daily_avg_effect": -34375.8,
+    "cumulative_effect": -275006.8,
+    "pct_effect": -29.39,
+    "ci_90_low": -39899.7,
+    "ci_90_high": -28852.0,
+    "p_value": 0.0,
+    "narrative": "Back-to-back Super Typhoon Saola (T10) and the September 7-8 historic Black Rainstorm sharply suppressed both cross-border mobility and local brick-and-mortar footfall.",
+    "daily_series": [
+      {
+        "date": "2023-06-15",
+        "actual": 96010.0,
+        "counterfactual": 91693.9,
+        "ci_90_low": 76070.2,
+        "ci_90_high": 107317.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-16",
+        "actual": 112268.0,
+        "counterfactual": 109928.9,
+        "ci_90_low": 94305.2,
+        "ci_90_high": 125552.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-17",
+        "actual": 127039.0,
+        "counterfactual": 140390.0,
+        "ci_90_low": 124766.3,
+        "ci_90_high": 156013.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-18",
+        "actual": 117704.0,
+        "counterfactual": 114822.0,
+        "ci_90_low": 99198.3,
+        "ci_90_high": 130445.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-19",
+        "actual": 84736.0,
+        "counterfactual": 84099.6,
+        "ci_90_low": 68475.9,
+        "ci_90_high": 99723.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-20",
+        "actual": 89968.0,
+        "counterfactual": 86655.6,
+        "ci_90_low": 71031.9,
+        "ci_90_high": 102279.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-21",
+        "actual": 90608.0,
+        "counterfactual": 85910.8,
+        "ci_90_low": 70287.1,
+        "ci_90_high": 101534.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-22",
+        "actual": 90243.0,
+        "counterfactual": 92941.0,
+        "ci_90_low": 77317.2,
+        "ci_90_high": 108564.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-23",
+        "actual": 96609.0,
+        "counterfactual": 111175.9,
+        "ci_90_low": 95552.2,
+        "ci_90_high": 126799.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-24",
+        "actual": 135370.0,
+        "counterfactual": 141637.1,
+        "ci_90_low": 126013.4,
+        "ci_90_high": 157260.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-25",
+        "actual": 120178.0,
+        "counterfactual": 116069.0,
+        "ci_90_low": 100445.3,
+        "ci_90_high": 131692.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-26",
+        "actual": 96480.0,
+        "counterfactual": 85346.6,
+        "ci_90_low": 69722.9,
+        "ci_90_high": 100970.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-27",
+        "actual": 88775.0,
+        "counterfactual": 87902.6,
+        "ci_90_low": 72278.9,
+        "ci_90_high": 103526.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-28",
+        "actual": 89648.0,
+        "counterfactual": 87157.8,
+        "ci_90_low": 71534.1,
+        "ci_90_high": 102781.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-29",
+        "actual": 91991.0,
+        "counterfactual": 94188.0,
+        "ci_90_low": 78564.3,
+        "ci_90_high": 109811.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-06-30",
+        "actual": 103674.0,
+        "counterfactual": 112423.0,
+        "ci_90_low": 96799.2,
+        "ci_90_high": 128046.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-01",
+        "actual": 144457.0,
+        "counterfactual": 142884.1,
+        "ci_90_low": 127260.4,
+        "ci_90_high": 158507.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-02",
+        "actual": 117416.0,
+        "counterfactual": 117316.1,
+        "ci_90_low": 101692.4,
+        "ci_90_high": 132939.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-03",
+        "actual": 94723.0,
+        "counterfactual": 86593.6,
+        "ci_90_low": 70969.9,
+        "ci_90_high": 102217.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-04",
+        "actual": 87980.0,
+        "counterfactual": 89149.6,
+        "ci_90_low": 73525.9,
+        "ci_90_high": 104773.3,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-05",
+        "actual": 93110.0,
+        "counterfactual": 88404.9,
+        "ci_90_low": 72781.1,
+        "ci_90_high": 104028.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-06",
+        "actual": 99792.0,
+        "counterfactual": 95435.0,
+        "ci_90_low": 79811.3,
+        "ci_90_high": 111058.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-07",
+        "actual": 119889.0,
+        "counterfactual": 113670.0,
+        "ci_90_low": 98046.3,
+        "ci_90_high": 129293.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-08",
+        "actual": 153192.0,
+        "counterfactual": 144131.1,
+        "ci_90_low": 128507.4,
+        "ci_90_high": 159754.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-09",
+        "actual": 117620.0,
+        "counterfactual": 118563.1,
+        "ci_90_low": 102939.4,
+        "ci_90_high": 134186.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-10",
+        "actual": 96018.0,
+        "counterfactual": 87840.7,
+        "ci_90_low": 72217.0,
+        "ci_90_high": 103464.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-11",
+        "actual": 96021.0,
+        "counterfactual": 90396.7,
+        "ci_90_low": 74773.0,
+        "ci_90_high": 106020.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-12",
+        "actual": 88300.0,
+        "counterfactual": 89651.9,
+        "ci_90_low": 74028.2,
+        "ci_90_high": 105275.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-13",
+        "actual": 94934.0,
+        "counterfactual": 96682.1,
+        "ci_90_low": 81058.4,
+        "ci_90_high": 112305.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-14",
+        "actual": 118727.0,
+        "counterfactual": 114917.0,
+        "ci_90_low": 99293.3,
+        "ci_90_high": 130540.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-15",
+        "actual": 143435.0,
+        "counterfactual": 145378.2,
+        "ci_90_low": 129754.5,
+        "ci_90_high": 161001.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-16",
+        "actual": 108492.0,
+        "counterfactual": 119810.1,
+        "ci_90_low": 104186.4,
+        "ci_90_high": 135433.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-17",
+        "actual": 28548.0,
+        "counterfactual": 89087.7,
+        "ci_90_low": 73464.0,
+        "ci_90_high": 104711.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-18",
+        "actual": 85422.0,
+        "counterfactual": 91643.7,
+        "ci_90_low": 76020.0,
+        "ci_90_high": 107267.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-19",
+        "actual": 86474.0,
+        "counterfactual": 90898.9,
+        "ci_90_low": 75275.2,
+        "ci_90_high": 106522.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-20",
+        "actual": 98320.0,
+        "counterfactual": 97929.1,
+        "ci_90_low": 82305.4,
+        "ci_90_high": 113552.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-21",
+        "actual": 116783.0,
+        "counterfactual": 116164.1,
+        "ci_90_low": 100540.4,
+        "ci_90_high": 131787.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-22",
+        "actual": 156287.0,
+        "counterfactual": 146625.2,
+        "ci_90_low": 131001.5,
+        "ci_90_high": 162248.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-23",
+        "actual": 130033.0,
+        "counterfactual": 121057.2,
+        "ci_90_low": 105433.5,
+        "ci_90_high": 136680.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-24",
+        "actual": 97545.0,
+        "counterfactual": 90334.7,
+        "ci_90_low": 74711.0,
+        "ci_90_high": 105958.4,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-25",
+        "actual": 87245.0,
+        "counterfactual": 92890.7,
+        "ci_90_low": 77267.0,
+        "ci_90_high": 108514.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-26",
+        "actual": 93383.0,
+        "counterfactual": 92146.0,
+        "ci_90_low": 76522.2,
+        "ci_90_high": 107769.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-27",
+        "actual": 103061.0,
+        "counterfactual": 99176.1,
+        "ci_90_low": 83552.4,
+        "ci_90_high": 114799.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-28",
+        "actual": 104251.0,
+        "counterfactual": 117411.1,
+        "ci_90_low": 101787.4,
+        "ci_90_high": 133034.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-29",
+        "actual": 136733.0,
+        "counterfactual": 147872.2,
+        "ci_90_low": 132248.5,
+        "ci_90_high": 163496.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-30",
+        "actual": 128298.0,
+        "counterfactual": 122304.2,
+        "ci_90_low": 106680.5,
+        "ci_90_high": 137927.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-07-31",
+        "actual": 93783.0,
+        "counterfactual": 91581.8,
+        "ci_90_low": 75958.1,
+        "ci_90_high": 107205.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-01",
+        "actual": 95219.0,
+        "counterfactual": 94137.8,
+        "ci_90_low": 78514.1,
+        "ci_90_high": 109761.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-02",
+        "actual": 96677.0,
+        "counterfactual": 93393.0,
+        "ci_90_low": 77769.3,
+        "ci_90_high": 109016.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-03",
+        "actual": 102623.0,
+        "counterfactual": 100423.2,
+        "ci_90_low": 84799.5,
+        "ci_90_high": 116046.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-04",
+        "actual": 128947.0,
+        "counterfactual": 118658.1,
+        "ci_90_low": 103034.4,
+        "ci_90_high": 134281.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-05",
+        "actual": 164138.0,
+        "counterfactual": 149119.3,
+        "ci_90_low": 133495.6,
+        "ci_90_high": 164743.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-06",
+        "actual": 128027.0,
+        "counterfactual": 123551.2,
+        "ci_90_low": 107927.5,
+        "ci_90_high": 139175.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-07",
+        "actual": 102303.0,
+        "counterfactual": 92828.8,
+        "ci_90_low": 77205.1,
+        "ci_90_high": 108452.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-08",
+        "actual": 100777.0,
+        "counterfactual": 95384.8,
+        "ci_90_low": 79761.1,
+        "ci_90_high": 111008.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-09",
+        "actual": 93510.0,
+        "counterfactual": 94640.0,
+        "ci_90_low": 79016.3,
+        "ci_90_high": 110263.7,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-10",
+        "actual": 100317.0,
+        "counterfactual": 101670.2,
+        "ci_90_low": 86046.5,
+        "ci_90_high": 117293.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-11",
+        "actual": 127995.0,
+        "counterfactual": 119905.2,
+        "ci_90_low": 104281.5,
+        "ci_90_high": 135528.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-12",
+        "actual": 166335.0,
+        "counterfactual": 150366.3,
+        "ci_90_low": 134742.6,
+        "ci_90_high": 165990.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-13",
+        "actual": 123019.0,
+        "counterfactual": 124798.3,
+        "ci_90_low": 109174.6,
+        "ci_90_high": 140422.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-14",
+        "actual": 92284.0,
+        "counterfactual": 94075.8,
+        "ci_90_low": 78452.1,
+        "ci_90_high": 109699.5,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-15",
+        "actual": 97154.0,
+        "counterfactual": 96631.9,
+        "ci_90_low": 81008.1,
+        "ci_90_high": 112255.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-16",
+        "actual": 99171.0,
+        "counterfactual": 95887.1,
+        "ci_90_low": 80263.4,
+        "ci_90_high": 111510.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-17",
+        "actual": 92119.0,
+        "counterfactual": 102917.2,
+        "ci_90_low": 87293.5,
+        "ci_90_high": 118540.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-18",
+        "actual": 120258.0,
+        "counterfactual": 121152.2,
+        "ci_90_low": 105528.5,
+        "ci_90_high": 136775.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-19",
+        "actual": 142980.0,
+        "counterfactual": 151613.4,
+        "ci_90_low": 135989.6,
+        "ci_90_high": 167237.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-20",
+        "actual": 119663.0,
+        "counterfactual": 126045.3,
+        "ci_90_low": 110421.6,
+        "ci_90_high": 141669.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-21",
+        "actual": 98450.0,
+        "counterfactual": 95322.9,
+        "ci_90_low": 79699.2,
+        "ci_90_high": 110946.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-22",
+        "actual": 101805.0,
+        "counterfactual": 97878.9,
+        "ci_90_low": 82255.2,
+        "ci_90_high": 113502.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-23",
+        "actual": 98605.0,
+        "counterfactual": 97134.1,
+        "ci_90_low": 81510.4,
+        "ci_90_high": 112757.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-24",
+        "actual": 110274.0,
+        "counterfactual": 104164.3,
+        "ci_90_low": 88540.6,
+        "ci_90_high": 119788.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-25",
+        "actual": 131040.0,
+        "counterfactual": 122399.2,
+        "ci_90_low": 106775.5,
+        "ci_90_high": 138022.9,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-26",
+        "actual": 148576.0,
+        "counterfactual": 152860.4,
+        "ci_90_low": 137236.7,
+        "ci_90_high": 168484.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-27",
+        "actual": 124269.0,
+        "counterfactual": 127292.4,
+        "ci_90_low": 111668.6,
+        "ci_90_high": 142916.1,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-28",
+        "actual": 96207.0,
+        "counterfactual": 96569.9,
+        "ci_90_low": 80946.2,
+        "ci_90_high": 112193.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-29",
+        "actual": 91670.0,
+        "counterfactual": 99125.9,
+        "ci_90_low": 83502.2,
+        "ci_90_high": 114749.6,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-30",
+        "actual": 84265.0,
+        "counterfactual": 98381.1,
+        "ci_90_low": 82757.4,
+        "ci_90_high": 114004.8,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-08-31",
+        "actual": 103778.0,
+        "counterfactual": 105411.3,
+        "ci_90_low": 89787.6,
+        "ci_90_high": 121035.0,
+        "in_shock_window": 0
+      },
+      {
+        "date": "2023-09-01",
+        "actual": 38273.0,
+        "counterfactual": 123646.3,
+        "ci_90_low": 108022.6,
+        "ci_90_high": 139270.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-02",
+        "actual": 49183.0,
+        "counterfactual": 154107.4,
+        "ci_90_low": 138483.7,
+        "ci_90_high": 169731.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-03",
+        "actual": 135716.0,
+        "counterfactual": 128539.4,
+        "ci_90_low": 112915.7,
+        "ci_90_high": 144163.1,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-04",
+        "actual": 107372.0,
+        "counterfactual": 97816.9,
+        "ci_90_low": 82193.2,
+        "ci_90_high": 113440.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-05",
+        "actual": 90760.0,
+        "counterfactual": 100373.0,
+        "ci_90_low": 84749.2,
+        "ci_90_high": 115996.7,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-06",
+        "actual": 109481.0,
+        "counterfactual": 99628.2,
+        "ci_90_low": 84004.5,
+        "ci_90_high": 115251.9,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-07",
+        "actual": 59158.0,
+        "counterfactual": 106658.3,
+        "ci_90_low": 91034.6,
+        "ci_90_high": 122282.0,
+        "in_shock_window": 1
+      },
+      {
+        "date": "2023-09-08",
+        "actual": 70713.0,
+        "counterfactual": 124893.3,
+        "ci_90_low": 109269.6,
+        "ci_90_high": 140517.0,
+        "in_shock_window": 1
+      }
+    ]
+  }
+]

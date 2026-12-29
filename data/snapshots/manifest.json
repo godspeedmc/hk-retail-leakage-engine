@@ -1,0 +1,35 @@
+{
+  "data_mode": "calibrated_demo",
+  "generated_at_utc": "2026-12-29T09:37:09.961692+00:00",
+  "note": "Empirically calibrated offline Hong Kong snapshots matching official DATA.GOV.HK, C&SD, CSTB, and HKO schemas and post-reopening magnitudes. Run 'python -m src.ingest.fetch_all --mode live' on an internet-connected host (or trigger the GitHub Actions refresh workflow) to replace with live official government feeds.",
+  "coverage": {
+    "daily_border_and_weather": {
+      "start": "2021-01-01",
+      "end": "2026-11-30"
+    },
+    "monthly_retail_and_tourism": {
+      "start": "2018-01",
+      "end": "2026-11"
+    },
+    "post_reopening_window_start": "2023-02-06",
+    "shenzhen_ivs_resumption_date": "2024-12-01"
+  },
+  "row_counts": {
+    "immd_daily_passenger": 47520,
+    "csd_retail_monthly": 856,
+    "csd_tourism_monthly": 107,
+    "hotel_occupancy_monthly": 107,
+    "hko_weather_daily": 2160
+  },
+  "official_sources": {
+    "immd_daily_csv": "https://www.immd.gov.hk/opendata/eng/transport/immigration_clearance/statistics_on_daily_passenger_traffic.csv",
+    "csd_retail_total": "https://www.censtatd.gov.hk/api/get.php?id=620-67001&lang=en&full_series=1",
+    "csd_retail_value_by_outlet": "https://www.censtatd.gov.hk/api/get.php?id=620-67002&lang=en&full_series=1",
+    "csd_retail_volume_by_outlet": "https://www.censtatd.gov.hk/api/get.php?id=620-67003&lang=en&full_series=1",
+    "csd_visitor_arrivals": "https://www.censtatd.gov.hk/api/get.php?id=650-80001&lang=en&full_series=1",
+    "csd_visitor_length_of_stay": "https://www.censtatd.gov.hk/api/get.php?id=650-80005&lang=en&full_series=1",
+    "ckan_hotel_occupancy": "https://data.gov.hk/en-data/api/3/action/package_show?id=hk-cstb-cstb_tc-tc-hotel-room-occupancy-rate",
+    "ckan_hko_daily_rainfall": "https://data.gov.hk/en-data/api/3/action/package_show?id=hk-hko-rss-daily-total-rainfall",
+    "hko_daily_mean_temp": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=CLMTEMP&station=HKO&rformat=csv"
+  }
+}

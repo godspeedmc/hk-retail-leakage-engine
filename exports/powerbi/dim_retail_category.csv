@@ -1,0 +1,9 @@
+retail_category,demand_archetype,is_aggregate
+Supermarkets,Local Necessity & F&B,0
+"Food, Alcohol & Tobacco",Local Necessity & F&B,0
+Department Stores,Mixed Local / Discretionary,0
+Apparel & Footwear,Mixed Local / Discretionary,0
+Consumer Durables & Electronics,Mixed Local / Discretionary,0
+"Jewellery, Watches & Luxury",Tourism-Levered,0
+Medicines & Cosmetics,Tourism-Levered,0
+All Retail Outlets,Aggregate,1

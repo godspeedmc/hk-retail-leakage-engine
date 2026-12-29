@@ -1,0 +1,782 @@
+year_month,control_point,corridor_group,transport_mode,hk_res_dep,wknd_hk_res_dep,vis_arr,total_crossings,share_hk_res_dep_pct,share_vis_arr_pct,yoy_res_share_shift_pp
+2021-01,Lo Wu,land_rail_northbound,Rail,19514,9496,2243,42715,25.49,13.74,
+2021-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16427,8021,2119,36391,21.46,12.98,
+2021-01,Shenzhen Bay,land_rail_northbound,Land Road,11079,5375,1708,25171,14.47,10.46,
+2021-01,Heung Yuen Wai,land_rail_northbound,Land Road,7272,3549,749,15677,9.5,4.59,
+2021-01,Airport,air_sea_longhaul,Air,6553,3177,5285,23523,8.56,32.37,
+2021-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6478,3155,2104,17019,8.46,12.89,
+2021-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5385,2624,1092,12709,7.03,6.69,
+2021-01,Lok Ma Chau,land_rail_northbound,Land Road,1920,936,341,4440,2.51,2.09,
+2021-01,Macau Ferry Terminal,air_sea_longhaul,Sea,1163,569,338,2945,1.52,2.07,
+2021-01,China Ferry Terminal,air_sea_longhaul,Sea,542,264,233,1530,0.71,1.43,
+2021-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,230,112,114,683,0.3,0.7,
+2021-02,Lo Wu,land_rail_northbound,Rail,17217,7729,2049,39479,25.51,13.92,
+2021-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,14571,6499,1913,33750,21.59,13.0,
+2021-02,Shenzhen Bay,land_rail_northbound,Land Road,9764,4404,1543,23192,14.47,10.48,
+2021-02,Heung Yuen Wai,land_rail_northbound,Land Road,6421,2847,682,14528,9.51,4.63,
+2021-02,Airport,air_sea_longhaul,Air,5710,2582,4687,21105,8.46,31.85,
+2021-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,5692,2558,1920,15516,8.43,13.05,
+2021-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,4744,2137,993,11730,7.03,6.75,
+2021-02,Lok Ma Chau,land_rail_northbound,Land Road,1691,765,308,4078,2.51,2.09,
+2021-02,Macau Ferry Terminal,air_sea_longhaul,Sea,1013,451,311,2690,1.5,2.11,
+2021-02,China Ferry Terminal,air_sea_longhaul,Sea,474,214,209,1391,0.7,1.42,
+2021-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,201,91,103,617,0.3,0.7,
+2021-03,Lo Wu,land_rail_northbound,Rail,19342,7405,2240,44671,25.32,13.83,
+2021-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16440,6318,2128,38395,21.52,13.14,
+2021-03,Shenzhen Bay,land_rail_northbound,Land Road,11162,4249,1703,26469,14.61,10.51,
+2021-03,Heung Yuen Wai,land_rail_northbound,Land Road,7294,2813,751,16571,9.55,4.64,
+2021-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6485,2505,2090,17734,8.49,12.9,
+2021-03,Airport,air_sea_longhaul,Air,6478,2479,5165,24058,8.48,31.88,
+2021-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5369,2055,1096,13297,7.03,6.77,
+2021-03,Lok Ma Chau,land_rail_northbound,Land Road,1917,732,341,4634,2.51,2.11,
+2021-03,Macau Ferry Terminal,air_sea_longhaul,Sea,1149,437,341,3076,1.5,2.11,
+2021-03,China Ferry Terminal,air_sea_longhaul,Sea,538,206,230,1581,0.7,1.42,
+2021-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,231,89,114,702,0.3,0.7,
+2021-04,Lo Wu,land_rail_northbound,Rail,18741,9211,2209,41533,25.41,13.76,
+2021-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,15627,7748,2095,35343,21.18,13.05,
+2021-04,Shenzhen Bay,land_rail_northbound,Land Road,10565,5213,1686,24436,14.32,10.51,
+2021-04,Heung Yuen Wai,land_rail_northbound,Land Road,6929,3399,738,15293,9.39,4.6,
+2021-04,Airport,air_sea_longhaul,Air,6884,3699,5146,23943,9.33,32.06,
+2021-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6237,3059,2088,16479,8.46,13.01,
+2021-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5123,2527,1070,12310,6.94,6.67,
+2021-04,Lok Ma Chau,land_rail_northbound,Land Road,1833,913,338,4294,2.48,2.11,
+2021-04,Macau Ferry Terminal,air_sea_longhaul,Sea,1098,537,336,2851,1.49,2.09,
+2021-04,China Ferry Terminal,air_sea_longhaul,Sea,511,251,234,1473,0.69,1.46,
+2021-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,218,108,109,655,0.3,0.68,
+2021-05,Lo Wu,land_rail_northbound,Rail,20045,9406,2383,44704,25.6,13.97,
+2021-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16781,7855,2242,37901,21.43,13.14,
+2021-05,Shenzhen Bay,land_rail_northbound,Land Road,11296,5306,1801,26012,14.43,10.56,
+2021-05,Heung Yuen Wai,land_rail_northbound,Land Road,7434,3490,790,16310,9.49,4.63,
+2021-05,Airport,air_sea_longhaul,Air,6689,3171,5374,23740,8.54,31.5,
+2021-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6636,3121,2233,17608,8.47,13.09,
+2021-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5512,2602,1158,13119,7.04,6.79,
+2021-05,Lok Ma Chau,land_rail_northbound,Land Road,1958,921,358,4592,2.5,2.1,
+2021-05,Macau Ferry Terminal,air_sea_longhaul,Sea,1171,555,363,3036,1.5,2.13,
+2021-05,China Ferry Terminal,air_sea_longhaul,Sea,547,257,245,1568,0.7,1.44,
+2021-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,234,110,115,700,0.3,0.67,
+2021-06,Lo Wu,land_rail_northbound,Rail,19259,8394,2227,43413,25.38,13.76,
+2021-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16374,7111,2091,37206,21.58,12.92,
+2021-06,Shenzhen Bay,land_rail_northbound,Land Road,11097,4822,1680,25727,14.62,10.38,
+2021-06,Heung Yuen Wai,land_rail_northbound,Land Road,7206,3152,737,16045,9.5,4.55,
+2021-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6462,2818,2086,17243,8.52,12.89,
+2021-06,Airport,air_sea_longhaul,Air,6438,2802,5265,23503,8.48,32.54,
+2021-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5272,2291,1078,12828,6.95,6.66,
+2021-06,Lok Ma Chau,land_rail_northbound,Land Road,1888,826,337,4490,2.49,2.08,
+2021-06,Macau Ferry Terminal,air_sea_longhaul,Sea,1134,495,341,2970,1.49,2.11,
+2021-06,China Ferry Terminal,air_sea_longhaul,Sea,530,233,229,1533,0.7,1.42,
+2021-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,227,100,110,684,0.3,0.68,
+2021-07,Lo Wu,land_rail_northbound,Rail,19850,9825,2182,43752,25.51,13.76,
+2021-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16627,8217,2062,37257,21.37,13.0,
+2021-07,Shenzhen Bay,land_rail_northbound,Land Road,11322,5597,1651,25833,14.55,10.41,
+2021-07,Heung Yuen Wai,land_rail_northbound,Land Road,7422,3668,735,16188,9.54,4.64,
+2021-07,Airport,air_sea_longhaul,Air,6631,3285,5130,23839,8.52,32.35,
+2021-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6622,3278,2041,17326,8.51,12.87,
+2021-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5455,2704,1057,12978,7.01,6.67,
+2021-07,Lok Ma Chau,land_rail_northbound,Land Road,1946,960,335,4551,2.5,2.11,
+2021-07,Macau Ferry Terminal,air_sea_longhaul,Sea,1168,581,329,2992,1.5,2.07,
+2021-07,China Ferry Terminal,air_sea_longhaul,Sea,544,267,225,1539,0.7,1.42,
+2021-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,231,115,110,686,0.3,0.69,
+2021-08,Lo Wu,land_rail_northbound,Rail,20449,8987,2373,45329,25.55,13.99,
+2021-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,17158,7555,2229,38720,21.44,13.14,
+2021-08,Shenzhen Bay,land_rail_northbound,Land Road,11605,5087,1798,26549,14.5,10.6,
+2021-08,Heung Yuen Wai,land_rail_northbound,Land Road,7614,3323,790,16697,9.51,4.66,
+2021-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6804,2985,2240,17907,8.5,13.21,
+2021-08,Airport,air_sea_longhaul,Air,6796,2994,5298,24157,8.49,31.23,
+2021-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5603,2444,1157,13369,7.0,6.82,
+2021-08,Lok Ma Chau,land_rail_northbound,Land Road,1990,875,356,4668,2.49,2.1,
+2021-08,Macau Ferry Terminal,air_sea_longhaul,Sea,1204,531,358,3084,1.5,2.11,
+2021-08,China Ferry Terminal,air_sea_longhaul,Sea,560,244,247,1591,0.7,1.46,
+2021-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,241,106,116,706,0.3,0.68,
+2021-09,Lo Wu,land_rail_northbound,Rail,18776,7857,2070,42225,25.6,13.79,
+2021-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,15707,6615,1957,35823,21.41,13.03,
+2021-09,Shenzhen Bay,land_rail_northbound,Land Road,10633,4420,1576,24668,14.5,10.5,
+2021-09,Heung Yuen Wai,land_rail_northbound,Land Road,6948,2913,697,15573,9.47,4.64,
+2021-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6260,2624,1950,16740,8.53,12.99,
+2021-09,Airport,air_sea_longhaul,Air,6208,2606,4814,22558,8.46,32.06,
+2021-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5155,2175,1009,12498,7.03,6.72,
+2021-09,Lok Ma Chau,land_rail_northbound,Land Road,1843,776,314,4367,2.51,2.09,
+2021-09,Macau Ferry Terminal,air_sea_longhaul,Sea,1094,459,316,2875,1.49,2.1,
+2021-09,China Ferry Terminal,air_sea_longhaul,Sea,514,213,213,1481,0.7,1.42,
+2021-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,218,90,100,654,0.3,0.67,
+2021-10,Lo Wu,land_rail_northbound,Rail,19799,10012,2276,43622,25.47,13.9,
+2021-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16724,8543,2121,37180,21.51,12.95,
+2021-10,Shenzhen Bay,land_rail_northbound,Land Road,11331,5756,1708,25687,14.58,10.43,
+2021-10,Heung Yuen Wai,land_rail_northbound,Land Road,7412,3748,753,16068,9.53,4.6,
+2021-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6581,3315,2111,17188,8.47,12.89,
+2021-10,Airport,air_sea_longhaul,Air,6576,3342,5288,23361,8.46,32.29,
+2021-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5429,2780,1100,12894,6.98,6.72,
+2021-10,Lok Ma Chau,land_rail_northbound,Land Road,1949,990,339,4517,2.51,2.07,
+2021-10,Macau Ferry Terminal,air_sea_longhaul,Sea,1166,593,337,2969,1.5,2.06,
+2021-10,China Ferry Terminal,air_sea_longhaul,Sea,541,277,232,1523,0.7,1.42,
+2021-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,234,119,112,686,0.3,0.68,
+2021-11,Lo Wu,land_rail_northbound,Rail,19194,7582,2214,43152,25.55,13.81,
+2021-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16057,6350,2064,36532,21.37,12.88,
+2021-11,Shenzhen Bay,land_rail_northbound,Land Road,10894,4319,1661,25190,14.5,10.36,
+2021-11,Heung Yuen Wai,land_rail_northbound,Land Road,7162,2820,736,15838,9.53,4.59,
+2021-11,Airport,air_sea_longhaul,Air,6399,2508,5212,23055,8.52,32.52,
+2021-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6393,2545,2073,17014,8.51,12.93,
+2021-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5270,2085,1068,12735,7.01,6.66,
+2021-11,Lok Ma Chau,land_rail_northbound,Land Road,1869,745,333,4433,2.49,2.08,
+2021-11,Macau Ferry Terminal,air_sea_longhaul,Sea,1135,448,331,2937,1.51,2.07,
+2021-11,China Ferry Terminal,air_sea_longhaul,Sea,528,208,225,1512,0.7,1.4,
+2021-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,226,91,110,677,0.3,0.69,
+2021-12,Lo Wu,land_rail_northbound,Rail,19728,8301,2220,43444,25.31,13.9,
+2021-12,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16563,7009,2086,36933,21.25,13.06,
+2021-12,Shenzhen Bay,land_rail_northbound,Land Road,11223,4726,1676,25497,14.4,10.5,
+2021-12,Heung Yuen Wai,land_rail_northbound,Land Road,7358,3105,739,15980,9.44,4.63,
+2021-12,Airport,air_sea_longhaul,Air,7248,3017,5091,24493,9.3,31.88,
+2021-12,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6588,2773,2081,17099,8.45,13.03,
+2021-12,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5381,2273,1077,12799,6.9,6.74,
+2021-12,Lok Ma Chau,land_rail_northbound,Land Road,1933,816,334,4474,2.48,2.09,
+2021-12,Macau Ferry Terminal,air_sea_longhaul,Sea,1159,490,330,2957,1.49,2.07,
+2021-12,China Ferry Terminal,air_sea_longhaul,Sea,545,229,228,1523,0.7,1.43,
+2021-12,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,230,97,107,676,0.3,0.67,
+2022-01,Lo Wu,land_rail_northbound,Rail,20010,9181,2316,44931,25.54,13.9,0.05
+2022-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16806,7741,2177,38114,21.45,13.07,-0.01
+2022-01,Shenzhen Bay,land_rail_northbound,Land Road,11344,5239,1747,26283,14.48,10.48,0.01
+2022-01,Heung Yuen Wai,land_rail_northbound,Land Road,7464,3454,769,16499,9.53,4.62,0.03
+2022-01,Airport,air_sea_longhaul,Air,6693,3120,5313,24075,8.54,31.89,-0.02
+2022-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6668,3092,2173,17732,8.51,13.04,0.05
+2022-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5462,2523,1116,13213,6.97,6.7,-0.06
+2022-01,Lok Ma Chau,land_rail_northbound,Land Road,1950,900,347,4623,2.49,2.08,-0.02
+2022-01,Macau Ferry Terminal,air_sea_longhaul,Sea,1175,545,348,3055,1.5,2.09,-0.02
+2022-01,China Ferry Terminal,air_sea_longhaul,Sea,549,253,237,1574,0.7,1.42,-0.01
+2022-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,235,107,119,709,0.3,0.71,0.0
+2022-02,Lo Wu,land_rail_northbound,Rail,17443,9168,1988,39046,25.48,13.62,-0.03
+2022-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,14813,7824,1858,33513,21.64,12.73,0.05
+2022-02,Shenzhen Bay,land_rail_northbound,Land Road,9897,5231,1501,22931,14.46,10.28,-0.01
+2022-02,Heung Yuen Wai,land_rail_northbound,Land Road,6509,3458,660,14456,9.51,4.52,0.0
+2022-02,Airport,air_sea_longhaul,Air,5787,3057,4877,21225,8.45,33.41,-0.01
+2022-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,5784,3076,1853,15437,8.45,12.69,0.02
+2022-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,4802,2551,963,11604,7.02,6.6,-0.01
+2022-02,Lok Ma Chau,land_rail_northbound,Land Road,1718,907,298,4070,2.51,2.04,0.0
+2022-02,Macau Ferry Terminal,air_sea_longhaul,Sea,1014,539,299,2662,1.48,2.05,-0.02
+2022-02,China Ferry Terminal,air_sea_longhaul,Sea,479,254,202,1378,0.7,1.38,0.0
+2022-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,202,107,98,611,0.3,0.67,0.0
+2022-03,Lo Wu,land_rail_northbound,Rail,20216,7648,2363,44428,25.49,13.93,0.17
+2022-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,17025,6440,2209,37866,21.46,13.02,-0.06
+2022-03,Shenzhen Bay,land_rail_northbound,Land Road,11493,4368,1784,26200,14.49,10.52,-0.12
+2022-03,Heung Yuen Wai,land_rail_northbound,Land Road,7512,2834,782,16315,9.47,4.61,-0.08
+2022-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6789,2580,2208,17715,8.56,13.02,0.07
+2022-03,Airport,air_sea_longhaul,Air,6769,2557,5411,24120,8.53,31.9,0.05
+2022-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5553,2106,1141,13191,7.0,6.73,-0.03
+2022-03,Lok Ma Chau,land_rail_northbound,Land Road,1975,745,355,4588,2.49,2.09,-0.02
+2022-03,Macau Ferry Terminal,air_sea_longhaul,Sea,1192,453,354,3049,1.5,2.09,0.0
+2022-03,China Ferry Terminal,air_sea_longhaul,Sea,557,210,245,1581,0.7,1.44,0.0
+2022-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,239,90,112,693,0.3,0.66,0.0
+2022-04,Lo Wu,land_rail_northbound,Rail,19497,10841,2150,43601,25.3,13.77,-0.11
+2022-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16400,9157,2017,37095,21.28,12.92,0.1
+2022-04,Shenzhen Bay,land_rail_northbound,Land Road,11026,6142,1637,25521,14.31,10.49,-0.01
+2022-04,Heung Yuen Wai,land_rail_northbound,Land Road,7289,4066,720,16097,9.46,4.61,0.07
+2022-04,Airport,air_sea_longhaul,Air,7121,4201,5055,24397,9.24,32.38,-0.09
+2022-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6521,3623,2006,17161,8.46,12.85,0.0
+2022-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5395,2983,1046,12911,7.0,6.7,0.06
+2022-04,Lok Ma Chau,land_rail_northbound,Land Road,1904,1045,327,4481,2.47,2.09,-0.01
+2022-04,Macau Ferry Terminal,air_sea_longhaul,Sea,1152,642,329,2969,1.49,2.11,0.0
+2022-04,China Ferry Terminal,air_sea_longhaul,Sea,538,299,219,1525,0.7,1.4,0.01
+2022-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,229,128,106,673,0.3,0.68,0.0
+2022-05,Lo Wu,land_rail_northbound,Rail,19467,9619,2276,42741,25.44,13.77,-0.16
+2022-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16467,8037,2148,36696,21.52,12.99,0.09
+2022-05,Shenzhen Bay,land_rail_northbound,Land Road,11093,5453,1733,25189,14.5,10.48,0.07
+2022-05,Heung Yuen Wai,land_rail_northbound,Land Road,7309,3597,766,15885,9.55,4.63,0.06
+2022-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6517,3177,2141,17014,8.52,12.95,0.05
+2022-05,Airport,air_sea_longhaul,Air,6505,3160,5325,23217,8.5,32.21,-0.04
+2022-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5327,2644,1105,12698,6.96,6.68,-0.08
+2022-05,Lok Ma Chau,land_rail_northbound,Land Road,1928,944,341,4461,2.52,2.06,0.02
+2022-05,Macau Ferry Terminal,air_sea_longhaul,Sea,1147,559,343,2934,1.5,2.07,0.0
+2022-05,China Ferry Terminal,air_sea_longhaul,Sea,534,262,238,1521,0.7,1.44,0.0
+2022-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,230,114,117,674,0.3,0.71,0.0
+2022-06,Lo Wu,land_rail_northbound,Rail,19134,7567,2254,42857,25.48,13.73,0.1
+2022-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16041,6414,2136,36428,21.36,13.01,-0.22
+2022-06,Shenzhen Bay,land_rail_northbound,Land Road,10961,4359,1715,25230,14.6,10.45,-0.02
+2022-06,Heung Yuen Wai,land_rail_northbound,Land Road,7121,2830,757,15823,9.48,4.61,-0.02
+2022-06,Airport,air_sea_longhaul,Air,6408,2571,5310,23176,8.53,32.35,0.05
+2022-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6398,2548,2118,17056,8.52,12.9,0.0
+2022-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5272,2110,1097,12748,7.02,6.68,0.07
+2022-06,Lok Ma Chau,land_rail_northbound,Land Road,1876,745,340,4438,2.5,2.07,0.01
+2022-06,Macau Ferry Terminal,air_sea_longhaul,Sea,1134,456,340,2945,1.51,2.07,0.02
+2022-06,China Ferry Terminal,air_sea_longhaul,Sea,523,208,234,1511,0.7,1.43,0.0
+2022-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,231,91,115,680,0.31,0.7,0.01
+2022-07,Lo Wu,land_rail_northbound,Rail,19845,10134,2267,44598,25.52,13.91,0.01
+2022-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16673,8509,2142,37930,21.44,13.15,0.07
+2022-07,Shenzhen Bay,land_rail_northbound,Land Road,11341,5793,1734,26178,14.59,10.64,0.04
+2022-07,Heung Yuen Wai,land_rail_northbound,Land Road,7345,3714,753,16348,9.45,4.62,-0.09
+2022-07,Airport,air_sea_longhaul,Air,6618,3359,5120,23850,8.51,31.43,-0.01
+2022-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6588,3330,2138,17612,8.47,13.12,-0.04
+2022-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5457,2761,1106,13194,7.02,6.79,0.01
+2022-07,Lok Ma Chau,land_rail_northbound,Land Road,1947,991,342,4614,2.5,2.1,0.0
+2022-07,Macau Ferry Terminal,air_sea_longhaul,Sea,1159,586,343,3028,1.49,2.11,-0.01
+2022-07,China Ferry Terminal,air_sea_longhaul,Sea,545,281,233,1567,0.7,1.43,0.0
+2022-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,233,118,114,700,0.3,0.7,0.0
+2022-08,Lo Wu,land_rail_northbound,Rail,19305,6864,2317,44842,25.57,13.81,0.02
+2022-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16362,5852,2170,38406,21.67,12.93,0.23
+2022-08,Shenzhen Bay,land_rail_northbound,Land Road,10805,3872,1763,26251,14.31,10.51,-0.19
+2022-08,Heung Yuen Wai,land_rail_northbound,Land Road,7174,2558,776,16489,9.5,4.62,-0.01
+2022-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6422,2286,2177,17762,8.51,12.97,0.01
+2022-08,Airport,air_sea_longhaul,Air,6365,2276,5389,24146,8.43,32.12,-0.06
+2022-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5288,1888,1134,13278,7.01,6.76,0.01
+2022-08,Lok Ma Chau,land_rail_northbound,Land Road,1883,668,351,4627,2.49,2.09,0.0
+2022-08,Macau Ferry Terminal,air_sea_longhaul,Sea,1130,406,351,3064,1.5,2.09,0.0
+2022-08,China Ferry Terminal,air_sea_longhaul,Sea,530,190,238,1579,0.7,1.42,0.0
+2022-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,224,80,114,701,0.3,0.68,0.0
+2022-09,Lo Wu,land_rail_northbound,Rail,19482,8837,2185,43690,25.55,13.84,-0.05
+2022-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16329,7343,2067,37128,21.42,13.1,0.01
+2022-09,Shenzhen Bay,land_rail_northbound,Land Road,11000,4982,1660,25652,14.43,10.52,-0.07
+2022-09,Heung Yuen Wai,land_rail_northbound,Land Road,7251,3297,735,16136,9.51,4.66,0.04
+2022-09,Airport,air_sea_longhaul,Air,6507,2947,5012,22889,8.53,31.75,0.07
+2022-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6487,2938,2061,17117,8.51,13.06,-0.02
+2022-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5380,2428,1065,12900,7.06,6.75,0.03
+2022-09,Lok Ma Chau,land_rail_northbound,Land Road,1899,857,329,4491,2.49,2.08,-0.02
+2022-09,Macau Ferry Terminal,air_sea_longhaul,Sea,1142,517,331,2962,1.5,2.1,0.01
+2022-09,China Ferry Terminal,air_sea_longhaul,Sea,537,244,228,1529,0.7,1.44,0.0
+2022-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,229,104,111,673,0.3,0.7,0.0
+2022-10,Lo Wu,land_rail_northbound,Rail,20095,9790,2217,44277,25.53,13.8,0.06
+2022-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,16895,8259,2071,37960,21.47,12.89,-0.04
+2022-10,Shenzhen Bay,land_rail_northbound,Land Road,11424,5571,1680,26045,14.52,10.46,-0.06
+2022-10,Heung Yuen Wai,land_rail_northbound,Land Road,7460,3616,739,16377,9.48,4.6,-0.05
+2022-10,Airport,air_sea_longhaul,Air,6712,3266,5181,23958,8.53,32.25,0.07
+2022-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6699,3254,2082,17604,8.51,12.96,0.04
+2022-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5491,2652,1075,13124,6.98,6.69,0.0
+2022-10,Lok Ma Chau,land_rail_northbound,Land Road,1964,952,338,4597,2.5,2.1,-0.01
+2022-10,Macau Ferry Terminal,air_sea_longhaul,Sea,1176,570,339,3029,1.49,2.11,-0.01
+2022-10,China Ferry Terminal,air_sea_longhaul,Sea,550,266,232,1575,0.7,1.44,0.0
+2022-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,236,113,112,703,0.3,0.7,0.0
+2022-11,Lo Wu,land_rail_northbound,Rail,18708,7592,2088,42493,25.55,13.71,0.0
+2022-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,15765,6421,1975,36297,21.53,12.96,0.16
+2022-11,Shenzhen Bay,land_rail_northbound,Land Road,10590,4329,1591,24991,14.46,10.44,-0.04
+2022-11,Heung Yuen Wai,land_rail_northbound,Land Road,6963,2824,700,15654,9.51,4.59,-0.02
+2022-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6217,2525,1970,16781,8.49,12.93,-0.02
+2022-11,Airport,air_sea_longhaul,Air,6191,2532,4944,22682,8.46,32.45,-0.06
+2022-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5122,2085,1019,12595,7.0,6.69,-0.01
+2022-11,Lok Ma Chau,land_rail_northbound,Land Road,1831,745,315,4402,2.5,2.07,0.01
+2022-11,Macau Ferry Terminal,air_sea_longhaul,Sea,1093,445,318,2901,1.49,2.09,-0.02
+2022-11,China Ferry Terminal,air_sea_longhaul,Sea,510,208,216,1491,0.7,1.42,0.0
+2022-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,224,92,99,663,0.31,0.65,0.01
+2022-12,Lo Wu,land_rail_northbound,Rail,20194,10453,2324,44541,25.21,13.77,-0.1
+2022-12,Lok Ma Chau Spur Line,land_rail_northbound,Rail,17065,8891,2195,37890,21.3,13.01,0.05
+2022-12,Shenzhen Bay,land_rail_northbound,Land Road,11512,5957,1767,26153,14.37,10.47,-0.03
+2022-12,Heung Yuen Wai,land_rail_northbound,Land Road,7533,3912,781,16390,9.4,4.63,-0.04
+2022-12,Airport,air_sea_longhaul,Air,7452,3923,5428,25329,9.3,32.16,0.0
+2022-12,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,6788,3524,2184,17643,8.47,12.94,0.02
+2022-12,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,5579,2883,1134,13166,6.96,6.72,0.06
+2022-12,Lok Ma Chau,land_rail_northbound,Land Road,1995,1040,356,4617,2.49,2.11,0.01
+2022-12,Macau Ferry Terminal,air_sea_longhaul,Sea,1202,620,354,3050,1.5,2.1,0.01
+2022-12,China Ferry Terminal,air_sea_longhaul,Sea,557,287,237,1560,0.7,1.4,0.0
+2022-12,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,239,126,118,698,0.3,0.7,0.0
+2023-01,Lo Wu,land_rail_northbound,Rail,76620,42476,8634,165718,25.51,14.08,-0.03
+2023-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,64502,35722,8033,141442,21.47,13.1,0.02
+2023-01,Shenzhen Bay,land_rail_northbound,Land Road,43716,24180,6484,97530,14.55,10.57,0.07
+2023-01,Heung Yuen Wai,land_rail_northbound,Land Road,28581,15847,2855,60968,9.52,4.66,-0.01
+2023-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,25573,14151,7983,65435,8.51,13.02,0.0
+2023-01,Airport,air_sea_longhaul,Air,25395,13977,19284,87736,8.45,31.45,-0.09
+2023-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,20993,11561,4157,49097,6.99,6.78,0.02
+2023-01,Lok Ma Chau,land_rail_northbound,Land Road,7491,4139,1296,17146,2.49,2.11,0.0
+2023-01,Macau Ferry Terminal,air_sea_longhaul,Sea,4490,2470,1295,11294,1.49,2.11,-0.01
+2023-01,China Ferry Terminal,air_sea_longhaul,Sea,2107,1165,881,5837,0.7,1.44,0.0
+2023-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,905,499,420,2583,0.3,0.68,0.0
+2023-02,Lo Wu,land_rail_northbound,Rail,864441,454201,273968,2267794,25.31,14.65,-0.17
+2023-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,736719,389764,257939,1968129,21.57,13.79,-0.07
+2023-02,Shenzhen Bay,land_rail_northbound,Land Road,495803,261835,207681,1399167,14.51,11.1,0.05
+2023-02,Heung Yuen Wai,land_rail_northbound,Land Road,325631,171331,90746,828022,9.53,4.85,0.02
+2023-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,293494,156335,257820,1092690,8.59,13.78,0.14
+2023-02,Airport,air_sea_longhaul,Air,290804,152795,526959,1635417,8.51,28.17,0.06
+2023-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,238994,126272,131431,738487,7.0,7.03,-0.02
+2023-02,Lok Ma Chau,land_rail_northbound,Land Road,85150,44381,41321,252308,2.49,2.21,-0.02
+2023-02,Macau Ferry Terminal,air_sea_longhaul,Sea,50814,26947,41407,183953,1.49,2.21,0.01
+2023-02,China Ferry Terminal,air_sea_longhaul,Sea,23810,12470,28192,103868,0.7,1.51,0.0
+2023-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,10248,5413,13132,46801,0.3,0.7,0.0
+2023-03,Lo Wu,land_rail_northbound,Rail,1268406,685301,396179,3341722,25.42,14.6,-0.07
+2023-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1073566,589535,371168,2903481,21.52,13.68,0.06
+2023-03,Shenzhen Bay,land_rail_northbound,Land Road,726113,394137,300347,2058704,14.55,11.07,0.06
+2023-03,Heung Yuen Wai,land_rail_northbound,Land Road,474400,256822,132009,1216276,9.51,4.87,0.04
+2023-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,423363,229119,373500,1601419,8.49,13.77,-0.07
+2023-03,Airport,air_sea_longhaul,Air,423349,230353,768565,2389372,8.49,28.33,-0.04
+2023-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,350203,191300,191485,1086908,7.02,7.06,0.02
+2023-03,Lok Ma Chau,land_rail_northbound,Land Road,125027,67860,59630,372032,2.51,2.2,0.02
+2023-03,Macau Ferry Terminal,air_sea_longhaul,Sea,75019,40838,59801,270528,1.5,2.2,0.0
+2023-03,China Ferry Terminal,air_sea_longhaul,Sea,34753,18879,41117,151903,0.7,1.52,0.0
+2023-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,14953,8130,19125,68591,0.3,0.7,0.0
+2023-04,Lo Wu,land_rail_northbound,Rail,1534498,1039418,446417,3884792,25.19,14.81,-0.11
+2023-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1290412,872945,417116,3336707,21.18,13.84,-0.1
+2023-04,Shenzhen Bay,land_rail_northbound,Land Road,877660,593139,338400,2372053,14.41,11.23,0.1
+2023-04,Airport,air_sea_longhaul,Air,574650,407629,829554,2777312,9.43,27.52,0.19
+2023-04,Heung Yuen Wai,land_rail_northbound,Land Road,573685,389553,147649,1408210,9.42,4.9,-0.04
+2023-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,514009,348926,419042,1839132,8.44,13.9,-0.02
+2023-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,422523,285218,214435,1256872,6.94,7.11,-0.06
+2023-04,Lok Ma Chau,land_rail_northbound,Land Road,152037,102987,66978,429098,2.5,2.22,0.03
+2023-04,Macau Ferry Terminal,air_sea_longhaul,Sea,91047,61560,67501,311501,1.49,2.24,0.0
+2023-04,China Ferry Terminal,air_sea_longhaul,Sea,42855,28972,46117,174835,0.7,1.53,0.0
+2023-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,18074,12170,21464,78046,0.3,0.71,0.0
+2023-05,Lo Wu,land_rail_northbound,Rail,1534041,861326,464781,3978073,25.44,14.84,0.0
+2023-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1303151,730960,431357,3459715,21.61,13.77,0.09
+2023-05,Shenzhen Bay,land_rail_northbound,Land Road,873692,491191,348251,2436886,14.49,11.12,-0.01
+2023-05,Heung Yuen Wai,land_rail_northbound,Land Road,572158,321037,154940,1448199,9.49,4.95,-0.06
+2023-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,512639,286510,432517,1880542,8.5,13.81,-0.02
+2023-05,Airport,air_sea_longhaul,Air,510872,285735,865702,2750461,8.47,27.64,-0.03
+2023-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,422665,236182,224115,1290589,7.01,7.15,0.05
+2023-05,Lok Ma Chau,land_rail_northbound,Land Road,151071,84590,70141,440849,2.5,2.24,-0.02
+2023-05,Macau Ferry Terminal,air_sea_longhaul,Sea,90109,50380,70501,320383,1.49,2.25,-0.01
+2023-05,China Ferry Terminal,air_sea_longhaul,Sea,42172,23644,47729,178331,0.7,1.52,0.0
+2023-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,18211,10232,22420,80893,0.3,0.72,0.0
+2023-06,Lo Wu,land_rail_northbound,Rail,1509730,881489,440358,3888479,25.48,14.58,0.0
+2023-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1274301,744653,415979,3362315,21.5,13.77,0.14
+2023-06,Shenzhen Bay,land_rail_northbound,Land Road,858249,497536,333798,2379701,14.48,11.05,-0.12
+2023-06,Heung Yuen Wai,land_rail_northbound,Land Road,561938,326742,147194,1407420,9.48,4.87,0.0
+2023-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,505150,295186,416331,1833967,8.52,13.78,0.0
+2023-06,Airport,air_sea_longhaul,Air,502871,292674,852627,2705328,8.49,28.23,-0.04
+2023-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,417736,244879,213727,1257859,7.05,7.08,0.03
+2023-06,Lok Ma Chau,land_rail_northbound,Land Road,148352,86600,66751,428477,2.5,2.21,0.0
+2023-06,Macau Ferry Terminal,air_sea_longhaul,Sea,88358,51567,66953,310045,1.49,2.22,-0.02
+2023-06,China Ferry Terminal,air_sea_longhaul,Sea,41482,24284,45709,173823,0.7,1.51,0.0
+2023-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,17826,10363,21278,78339,0.3,0.7,-0.01
+2023-07,Lo Wu,land_rail_northbound,Rail,1623388,960620,484124,4208592,25.36,14.58,-0.16
+2023-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1383457,825492,456678,3673764,21.61,13.75,0.17
+2023-07,Shenzhen Bay,land_rail_northbound,Land Road,927485,549976,369218,2589754,14.49,11.12,-0.1
+2023-07,Heung Yuen Wai,land_rail_northbound,Land Road,604930,356834,161476,1531948,9.45,4.86,0.0
+2023-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,546355,324415,455208,1998175,8.54,13.71,0.07
+2023-07,Airport,air_sea_longhaul,Air,544047,323412,939067,2948623,8.5,28.28,-0.01
+2023-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,450872,267918,233780,1365964,7.04,7.04,0.02
+2023-07,Lok Ma Chau,land_rail_northbound,Land Road,160798,95703,73663,466993,2.51,2.22,0.01
+2023-07,Macau Ferry Terminal,air_sea_longhaul,Sea,95676,56471,73418,337939,1.49,2.21,0.0
+2023-07,China Ferry Terminal,air_sea_longhaul,Sea,44800,26658,49885,189211,0.7,1.5,0.0
+2023-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,19139,11367,23755,85778,0.3,0.72,0.0
+2023-08,Lo Wu,land_rail_northbound,Rail,1617108,842665,511128,4241946,25.54,14.68,-0.03
+2023-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1365070,705561,478505,3671037,21.56,13.74,-0.11
+2023-08,Shenzhen Bay,land_rail_northbound,Land Road,918469,477769,387258,2617239,14.5,11.12,0.19
+2023-08,Heung Yuen Wai,land_rail_northbound,Land Road,601481,312446,170200,1545898,9.5,4.89,0.0
+2023-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,538481,278554,476789,2030853,8.5,13.69,-0.01
+2023-08,Airport,air_sea_longhaul,Air,533986,275927,980908,3036030,8.43,28.17,0.0
+2023-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,442310,230018,246440,1383525,6.98,7.08,-0.03
+2023-08,Lok Ma Chau,land_rail_northbound,Land Road,157546,81684,77171,468920,2.49,2.22,0.0
+2023-08,Macau Ferry Terminal,air_sea_longhaul,Sea,94847,48805,77171,344178,1.5,2.22,0.0
+2023-08,China Ferry Terminal,air_sea_longhaul,Sea,44545,23300,52240,193607,0.7,1.5,0.0
+2023-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,18985,9891,24645,87353,0.3,0.71,0.0
+2023-09,Lo Wu,land_rail_northbound,Rail,1625152,947933,533817,4248437,25.61,14.67,0.06
+2023-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1358163,797469,503629,3668251,21.4,13.84,-0.02
+2023-09,Shenzhen Bay,land_rail_northbound,Land Road,916196,535024,406351,2599329,14.44,11.17,0.01
+2023-09,Heung Yuen Wai,land_rail_northbound,Land Road,608289,354577,178305,1542486,9.58,4.9,0.07
+2023-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,541601,315776,502032,2063403,8.53,13.8,0.02
+2023-09,Airport,air_sea_longhaul,Air,538120,312841,1011597,3077490,8.48,27.8,-0.05
+2023-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,442755,257793,259664,1386485,6.98,7.14,-0.08
+2023-09,Lok Ma Chau,land_rail_northbound,Land Road,157466,91678,81215,472032,2.48,2.23,-0.01
+2023-09,Macau Ferry Terminal,air_sea_longhaul,Sea,95075,55375,81479,348301,1.5,2.24,0.0
+2023-09,China Ferry Terminal,air_sea_longhaul,Sea,44582,26084,55197,197709,0.7,1.52,0.0
+2023-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,19198,11248,25923,89255,0.3,0.71,0.0
+2023-10,Lo Wu,land_rail_northbound,Rail,1730460,1053240,647335,4779082,25.52,14.86,-0.01
+2023-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1451129,879610,604025,4145026,21.4,13.87,-0.07
+2023-10,Shenzhen Bay,land_rail_northbound,Land Road,982062,591596,494408,2959470,14.48,11.35,-0.04
+2023-10,Heung Yuen Wai,land_rail_northbound,Land Road,649249,391999,215638,1737133,9.58,4.95,0.1
+2023-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,580309,350555,599909,2367130,8.56,13.78,0.05
+2023-10,Airport,air_sea_longhaul,Air,573292,348261,1186578,3533889,8.45,27.25,-0.08
+2023-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,475726,288400,313506,1580986,7.02,7.2,0.04
+2023-10,Lok Ma Chau,land_rail_northbound,Land Road,169207,101819,98110,537133,2.5,2.25,0.0
+2023-10,Macau Ferry Terminal,air_sea_longhaul,Sea,101463,61001,98059,401189,1.5,2.25,0.01
+2023-10,China Ferry Terminal,air_sea_longhaul,Sea,47439,28696,66045,228643,0.7,1.52,0.0
+2023-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20259,12141,31216,103567,0.3,0.72,0.0
+2023-11,Lo Wu,land_rail_northbound,Rail,1701697,893102,569816,4541410,25.41,14.65,-0.14
+2023-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1441001,754004,537142,3933546,21.52,13.81,-0.01
+2023-11,Shenzhen Bay,land_rail_northbound,Land Road,974183,514875,433912,2810972,14.55,11.16,0.09
+2023-11,Heung Yuen Wai,land_rail_northbound,Land Road,635345,333970,189670,1647743,9.49,4.88,-0.02
+2023-11,Airport,air_sea_longhaul,Air,571788,300624,1092765,3321823,8.54,28.1,0.08
+2023-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,568743,299312,532238,2201900,8.49,13.69,0.0
+2023-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,468654,246180,274837,1491799,7.0,7.07,0.0
+2023-11,Lok Ma Chau,land_rail_northbound,Land Road,166719,87493,85982,506371,2.49,2.21,-0.01
+2023-11,Macau Ferry Terminal,air_sea_longhaul,Sea,100584,52443,86185,372515,1.5,2.22,0.01
+2023-11,China Ferry Terminal,air_sea_longhaul,Sea,47052,24638,58430,210287,0.7,1.5,0.0
+2023-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20128,10679,27608,95200,0.3,0.71,-0.01
+2023-12,Lo Wu,land_rail_northbound,Rail,1981140,1339519,606639,5087700,25.38,14.7,0.17
+2023-12,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1653632,1118203,568517,4394257,21.19,13.77,-0.11
+2023-12,Shenzhen Bay,land_rail_northbound,Land Road,1125401,762633,455189,3127450,14.42,11.03,0.05
+2023-12,Heung Yuen Wai,land_rail_northbound,Land Road,736410,497398,201624,1851143,9.43,4.89,0.03
+2023-12,Airport,air_sea_longhaul,Air,730028,506537,1161941,3775157,9.35,28.15,0.05
+2023-12,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,653447,440630,566296,2431383,8.37,13.72,-0.1
+2023-12,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,539557,364319,293068,1647963,6.91,7.1,-0.05
+2023-12,Lok Ma Chau,land_rail_northbound,Land Road,193184,130113,91599,563936,2.47,2.22,-0.02
+2023-12,Macau Ferry Terminal,air_sea_longhaul,Sea,115592,78017,91459,411993,1.48,2.22,-0.02
+2023-12,China Ferry Terminal,air_sea_longhaul,Sea,54010,36398,61890,231736,0.69,1.5,-0.01
+2023-12,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23205,15770,29087,104391,0.3,0.7,0.0
+2024-01,Lo Wu,land_rail_northbound,Rail,1740742,948185,562232,4607256,24.85,14.53,-0.66
+2024-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1496982,818151,524865,4057151,21.37,13.56,-0.1
+2024-01,Shenzhen Bay,land_rail_northbound,Land Road,1043914,569654,436195,2956571,14.9,11.27,0.35
+2024-01,Heung Yuen Wai,land_rail_northbound,Land Road,685052,372464,190711,1757279,9.78,4.93,0.26
+2024-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,607673,329303,543497,2302079,8.68,14.05,0.17
+2024-01,Airport,air_sea_longhaul,Air,592611,323240,1087772,3362174,8.46,28.11,0.01
+2024-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,487974,265352,270386,1520875,6.97,6.99,-0.02
+2024-01,Lok Ma Chau,land_rail_northbound,Land Road,174672,95754,84324,518603,2.49,2.18,0.0
+2024-01,Macau Ferry Terminal,air_sea_longhaul,Sea,104921,57184,84592,379234,1.5,2.19,0.01
+2024-01,China Ferry Terminal,air_sea_longhaul,Sea,48680,26431,57617,213346,0.7,1.49,0.0
+2024-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20840,11349,27216,96204,0.3,0.7,0.0
+2024-02,Lo Wu,land_rail_northbound,Rail,1740830,1057901,640720,4717298,24.68,14.8,-0.63
+2024-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1509827,912922,603839,4164806,21.4,13.95,-0.17
+2024-02,Shenzhen Bay,land_rail_northbound,Land Road,1052946,639565,497884,3066356,14.93,11.5,0.42
+2024-02,Heung Yuen Wai,land_rail_northbound,Land Road,690442,419387,219535,1795279,9.79,5.07,0.26
+2024-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,616420,375320,617550,2435991,8.74,14.26,0.15
+2024-02,Airport,air_sea_longhaul,Air,599231,362035,1151500,3468214,8.49,26.59,-0.02
+2024-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,491473,297640,309383,1583161,6.97,7.15,-0.03
+2024-02,Lok Ma Chau,land_rail_northbound,Land Road,175972,107364,96376,539359,2.49,2.23,0.0
+2024-02,Macau Ferry Terminal,air_sea_longhaul,Sea,106450,64800,96660,402156,1.51,2.23,0.02
+2024-02,China Ferry Terminal,air_sea_longhaul,Sea,49554,30076,65686,228415,0.7,1.52,0.0
+2024-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,21217,12862,30904,103059,0.3,0.71,0.0
+2024-03,Lo Wu,land_rail_northbound,Rail,2000445,1273999,557269,5010318,24.82,14.64,-0.6
+2024-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1697657,1075384,515377,4356781,21.06,13.54,-0.46
+2024-03,Shenzhen Bay,land_rail_northbound,Land Road,1191690,757034,431836,3183616,14.79,11.34,0.24
+2024-03,Heung Yuen Wai,land_rail_northbound,Land Road,781462,499746,189594,1899256,9.7,4.98,0.19
+2024-03,Airport,air_sea_longhaul,Air,741956,496767,1062451,3574331,9.21,27.9,0.72
+2024-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,694935,442243,533631,2431322,8.62,14.01,0.13
+2024-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,555081,351959,266330,1618091,6.89,6.99,-0.13
+2024-03,Lok Ma Chau,land_rail_northbound,Land Road,197677,125130,83519,552605,2.45,2.19,-0.06
+2024-03,Macau Ferry Terminal,air_sea_longhaul,Sea,119398,75434,84156,400335,1.48,2.21,-0.02
+2024-03,China Ferry Terminal,air_sea_longhaul,Sea,55646,35259,56740,222035,0.69,1.49,-0.01
+2024-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23907,15155,26673,100338,0.3,0.7,0.0
+2024-04,Lo Wu,land_rail_northbound,Rail,1740720,1006050,508930,4504830,24.84,14.52,-0.35
+2024-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1491219,859503,475123,3948944,21.28,13.55,0.1
+2024-04,Shenzhen Bay,land_rail_northbound,Land Road,1039178,599851,394032,2873248,14.83,11.24,0.42
+2024-04,Heung Yuen Wai,land_rail_northbound,Land Road,685803,396804,173627,1722583,9.79,4.95,0.37
+2024-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,609414,352264,490645,2206539,8.7,13.99,0.26
+2024-04,Airport,air_sea_longhaul,Air,605828,354556,987192,3181715,8.65,28.16,-0.78
+2024-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,487222,280658,246111,1470354,6.95,7.02,0.01
+2024-04,Lok Ma Chau,land_rail_northbound,Land Road,173335,100590,76695,500758,2.47,2.19,-0.03
+2024-04,Macau Ferry Terminal,air_sea_longhaul,Sea,104178,60349,76630,363046,1.49,2.19,0.0
+2024-04,China Ferry Terminal,air_sea_longhaul,Sea,48550,27916,52668,202199,0.69,1.5,-0.01
+2024-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20928,12056,24578,91084,0.3,0.7,0.0
+2024-05,Lo Wu,land_rail_northbound,Rail,1819238,1100371,574804,4738074,25.03,14.54,-0.41
+2024-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1539967,927356,549065,4160735,21.19,13.89,-0.42
+2024-05,Shenzhen Bay,land_rail_northbound,Land Road,1076424,645480,454449,3039760,14.81,11.49,0.32
+2024-05,Heung Yuen Wai,land_rail_northbound,Land Road,707120,425109,199272,1800877,9.73,5.04,0.24
+2024-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,646490,388982,561335,2388745,8.9,14.2,0.4
+2024-05,Airport,air_sea_longhaul,Air,612682,367533,1068368,3352160,8.43,27.02,-0.04
+2024-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,505844,303004,280973,1562786,6.96,7.11,-0.05
+2024-05,Lok Ma Chau,land_rail_northbound,Land Road,179797,108866,88496,533229,2.47,2.24,-0.03
+2024-05,Macau Ferry Terminal,air_sea_longhaul,Sea,107990,64891,88438,390244,1.49,2.24,0.0
+2024-05,China Ferry Terminal,air_sea_longhaul,Sea,50593,30404,60428,220254,0.7,1.53,0.0
+2024-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,21494,12917,28392,99257,0.3,0.72,0.0
+2024-06,Lo Wu,land_rail_northbound,Rail,1882677,1198186,511157,4768357,24.56,14.57,-0.92
+2024-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1640560,1054318,478397,4207232,21.4,13.63,-0.1
+2024-06,Shenzhen Bay,land_rail_northbound,Land Road,1150120,739495,398531,3057455,15.01,11.36,0.53
+2024-06,Heung Yuen Wai,land_rail_northbound,Land Road,746876,477962,173161,1827595,9.74,4.94,0.26
+2024-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,672786,431966,486758,2304417,8.78,13.87,0.26
+2024-06,Airport,air_sea_longhaul,Air,653671,420950,982311,3240640,8.53,28.0,0.04
+2024-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,536067,343319,247331,1553949,6.99,7.05,-0.06
+2024-06,Lok Ma Chau,land_rail_northbound,Land Road,190172,121680,77100,528447,2.48,2.2,-0.02
+2024-06,Macau Ferry Terminal,air_sea_longhaul,Sea,115139,73857,76705,381251,1.5,2.19,0.01
+2024-06,China Ferry Terminal,air_sea_longhaul,Sea,53392,34284,52617,210861,0.7,1.5,0.0
+2024-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22996,14835,24619,94843,0.3,0.7,0.0
+2024-07,Lo Wu,land_rail_northbound,Rail,1767248,953640,536075,4669645,24.79,14.52,-0.57
+2024-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1516632,816187,503977,4088873,21.27,13.65,-0.34
+2024-07,Shenzhen Bay,land_rail_northbound,Land Road,1060818,570071,416504,2987437,14.88,11.28,0.39
+2024-07,Heung Yuen Wai,land_rail_northbound,Land Road,694497,373672,183272,1784206,9.74,4.96,0.29
+2024-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,629081,341777,516719,2298228,8.82,13.99,0.28
+2024-07,Airport,air_sea_longhaul,Air,605939,327760,1034466,3285070,8.5,28.01,0.0
+2024-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,499290,270545,258452,1523947,7.0,7.0,-0.04
+2024-07,Lok Ma Chau,land_rail_northbound,Land Road,177949,95381,80966,523246,2.5,2.19,-0.01
+2024-07,Macau Ferry Terminal,air_sea_longhaul,Sea,106974,58309,81393,379134,1.5,2.2,0.01
+2024-07,China Ferry Terminal,air_sea_longhaul,Sea,49976,26947,55316,210757,0.7,1.5,0.0
+2024-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,21240,11298,25925,95102,0.3,0.7,0.0
+2024-08,Lo Wu,land_rail_northbound,Rail,1884979,1116698,572432,4864377,24.85,14.6,-0.69
+2024-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1624704,961050,534919,4285498,21.42,13.64,-0.14
+2024-08,Shenzhen Bay,land_rail_northbound,Land Road,1135740,674598,444085,3123551,14.97,11.33,0.47
+2024-08,Heung Yuen Wai,land_rail_northbound,Land Road,740298,437501,195371,1856114,9.76,4.98,0.26
+2024-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,659099,386872,549955,2417087,8.69,14.02,0.19
+2024-08,Airport,air_sea_longhaul,Air,638761,378049,1089320,3469373,8.42,27.78,-0.01
+2024-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,527275,310998,275848,1597244,6.95,7.03,-0.03
+2024-08,Lok Ma Chau,land_rail_northbound,Land Road,186793,109794,86590,543749,2.46,2.21,-0.03
+2024-08,Macau Ferry Terminal,air_sea_longhaul,Sea,112543,66127,86377,396051,1.48,2.2,-0.02
+2024-08,China Ferry Terminal,air_sea_longhaul,Sea,52835,31178,58917,223237,0.7,1.5,0.0
+2024-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22705,13355,27462,100295,0.3,0.7,0.0
+2024-09,Lo Wu,land_rail_northbound,Rail,1699895,1003744,519078,4466305,25.01,14.4,-0.6
+2024-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1453613,854956,493103,3910200,21.39,13.68,-0.01
+2024-09,Shenzhen Bay,land_rail_northbound,Land Road,1008431,591850,404879,2857420,14.84,11.23,0.4
+2024-09,Heung Yuen Wai,land_rail_northbound,Land Road,660332,386300,177783,1693795,9.72,4.93,0.14
+2024-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,590727,346053,503230,2208336,8.69,13.96,0.16
+2024-09,Airport,air_sea_longhaul,Air,572273,333547,1016250,3191755,8.42,28.2,-0.06
+2024-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,473802,279663,252399,1464917,6.97,7.0,-0.01
+2024-09,Lok Ma Chau,land_rail_northbound,Land Road,168872,99502,79008,499009,2.48,2.19,0.0
+2024-09,Macau Ferry Terminal,air_sea_longhaul,Sea,101065,59453,79421,362806,1.49,2.2,-0.01
+2024-09,China Ferry Terminal,air_sea_longhaul,Sea,47411,27748,53689,203262,0.7,1.49,0.0
+2024-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20297,11979,25410,91689,0.3,0.71,0.0
+2024-10,Lo Wu,land_rail_northbound,Rail,1906734,1058143,717570,5174926,24.85,14.74,-0.67
+2024-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1633535,908746,670321,4555382,21.29,13.77,-0.11
+2024-10,Shenzhen Bay,land_rail_northbound,Land Road,1140406,633187,559011,3350872,14.87,11.48,0.39
+2024-10,Heung Yuen Wai,land_rail_northbound,Land Road,751487,417754,245387,1959336,9.8,5.04,0.22
+2024-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,671713,374780,692681,2706673,8.76,14.23,0.2
+2024-10,Airport,air_sea_longhaul,Air,648151,360057,1309100,3888992,8.45,26.89,0.0
+2024-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,538251,298507,348313,1743351,7.02,7.15,0.0
+2024-10,Lok Ma Chau,land_rail_northbound,Land Road,190337,105745,108361,590935,2.48,2.23,-0.02
+2024-10,Macau Ferry Terminal,air_sea_longhaul,Sea,114377,63687,108863,442242,1.49,2.24,-0.01
+2024-10,China Ferry Terminal,air_sea_longhaul,Sea,53591,29681,73914,252769,0.7,1.52,0.0
+2024-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22930,12727,34906,114369,0.3,0.72,0.0
+2024-11,Lo Wu,land_rail_northbound,Rail,1843700,1151003,582533,4765746,24.9,14.54,-0.51
+2024-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1588718,994371,547551,4202696,21.45,13.66,-0.07
+2024-11,Shenzhen Bay,land_rail_northbound,Land Road,1109595,689726,453528,3079299,14.98,11.32,0.43
+2024-11,Heung Yuen Wai,land_rail_northbound,Land Road,719495,448492,201541,1819570,9.72,5.03,0.23
+2024-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,642401,400749,562907,2394079,8.67,14.05,0.18
+2024-11,Airport,air_sea_longhaul,Air,622017,387082,1110879,3460141,8.4,27.72,-0.14
+2024-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,512432,318540,283240,1580422,6.92,7.07,-0.08
+2024-11,Lok Ma Chau,land_rail_northbound,Land Road,183472,114082,88384,537841,2.48,2.21,-0.01
+2024-11,Macau Ferry Terminal,air_sea_longhaul,Sea,110363,68745,88346,393963,1.49,2.2,-0.01
+2024-11,China Ferry Terminal,air_sea_longhaul,Sea,51484,32012,60225,221613,0.7,1.5,0.0
+2024-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22008,13649,28383,100161,0.3,0.71,0.0
+2024-12,Lo Wu,land_rail_northbound,Rail,1880965,1121143,693936,5174834,24.64,14.66,-0.74
+2024-12,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1618166,972408,653416,4568866,21.2,13.8,0.01
+2024-12,Shenzhen Bay,land_rail_northbound,Land Road,1131989,684333,540321,3349982,14.83,11.41,0.41
+2024-12,Heung Yuen Wai,land_rail_northbound,Land Road,729704,437521,240458,1953723,9.56,5.08,0.13
+2024-12,Airport,air_sea_longhaul,Air,713810,436837,1273259,3978712,9.35,26.89,0.0
+2024-12,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,658322,394276,676269,2674692,8.62,14.28,0.25
+2024-12,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,526856,315846,338527,1733836,6.9,7.15,-0.01
+2024-12,Lok Ma Chau,land_rail_northbound,Land Road,188045,112732,105671,590425,2.46,2.23,-0.01
+2024-12,Macau Ferry Terminal,air_sea_longhaul,Sea,111639,66800,106047,437986,1.46,2.24,-0.02
+2024-12,China Ferry Terminal,air_sea_longhaul,Sea,52468,31545,72528,250398,0.69,1.53,0.0
+2024-12,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22579,13625,34032,113689,0.3,0.72,0.0
+2025-01,Lo Wu,land_rail_northbound,Rail,1882050,1181495,744920,5201015,24.21,14.86,-0.64
+2025-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1659159,1051661,699000,4664998,21.34,13.94,-0.03
+2025-01,Shenzhen Bay,land_rail_northbound,Land Road,1181693,747174,589159,3528368,15.2,11.75,0.3
+2025-01,Heung Yuen Wai,land_rail_northbound,Land Road,778792,491762,259203,2059694,10.02,5.17,0.24
+2025-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,696851,442591,730695,2841520,8.96,14.57,0.28
+2025-01,Airport,air_sea_longhaul,Air,654796,414489,1299212,3901171,8.42,25.91,-0.04
+2025-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,535537,338424,356289,1775245,6.89,7.11,-0.08
+2025-01,Lok Ma Chau,land_rail_northbound,Land Road,191989,121534,112132,602114,2.47,2.24,-0.02
+2025-01,Macau Ferry Terminal,air_sea_longhaul,Sea,115852,73160,111392,451437,1.49,2.22,-0.01
+2025-01,China Ferry Terminal,air_sea_longhaul,Sea,54044,34389,76274,258833,0.7,1.52,0.0
+2025-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23072,14644,35813,117358,0.3,0.71,0.0
+2025-02,Lo Wu,land_rail_northbound,Rail,1711837,970424,659055,4720400,24.17,14.7,-0.51
+2025-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1511134,856987,620650,4233571,21.33,13.84,-0.07
+2025-02,Shenzhen Bay,land_rail_northbound,Land Road,1081668,613487,527533,3206466,15.27,11.77,0.34
+2025-02,Heung Yuen Wai,land_rail_northbound,Land Road,708220,403122,234033,1880601,10.0,5.22,0.21
+2025-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,639173,365075,652762,2575693,9.02,14.56,0.28
+2025-02,Airport,air_sea_longhaul,Air,595065,339440,1166335,3494924,8.4,26.01,-0.09
+2025-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,488276,277607,321775,1616927,6.89,7.18,-0.08
+2025-02,Lok Ma Chau,land_rail_northbound,Land Road,173733,98379,101228,546540,2.45,2.26,-0.04
+2025-02,Macau Ferry Terminal,air_sea_longhaul,Sea,104617,59624,100369,408571,1.48,2.24,-0.03
+2025-02,China Ferry Terminal,air_sea_longhaul,Sea,48978,27924,67655,232825,0.69,1.51,-0.01
+2025-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,20905,11804,32019,105419,0.3,0.71,0.0
+2025-03,Lo Wu,land_rail_northbound,Rail,1894932,1097723,661020,5082366,24.17,14.64,-0.65
+2025-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1673657,976742,622475,4576610,21.34,13.78,0.28
+2025-03,Shenzhen Bay,land_rail_northbound,Land Road,1204054,695017,527716,3448191,15.36,11.69,0.57
+2025-03,Heung Yuen Wai,land_rail_northbound,Land Road,781282,449629,230543,2026188,9.96,5.11,0.26
+2025-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,702311,406847,652253,2708592,8.96,14.44,0.34
+2025-03,Airport,air_sea_longhaul,Air,658924,380597,1202996,3701568,8.4,26.64,-0.81
+2025-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,539155,312872,319061,1719668,6.88,7.07,-0.01
+2025-03,Lok Ma Chau,land_rail_northbound,Land Road,193258,112216,99722,587176,2.46,2.21,0.01
+2025-03,Macau Ferry Terminal,air_sea_longhaul,Sea,115998,67119,100147,432995,1.48,2.22,0.0
+2025-03,China Ferry Terminal,air_sea_longhaul,Sea,54311,31449,67845,243297,0.69,1.5,0.0
+2025-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23287,13535,32028,110395,0.3,0.71,0.0
+2025-04,Lo Wu,land_rail_northbound,Rail,1980471,1194784,606602,5060207,23.69,14.63,-1.15
+2025-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1741025,1057415,569244,4514656,20.83,13.73,-0.45
+2025-04,Shenzhen Bay,land_rail_northbound,Land Road,1253980,760423,482818,3402885,15.0,11.65,0.17
+2025-04,Airport,air_sea_longhaul,Air,855457,582607,1105225,3855393,10.23,26.66,1.58
+2025-04,Heung Yuen Wai,land_rail_northbound,Land Road,822157,497526,214117,2018317,9.84,5.17,0.05
+2025-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,735551,444794,598928,2622135,8.8,14.45,0.1
+2025-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,566908,341395,293401,1684290,6.78,7.08,-0.17
+2025-04,Lok Ma Chau,land_rail_northbound,Land Road,201186,120680,91925,574834,2.41,2.22,-0.06
+2025-04,Macau Ferry Terminal,air_sea_longhaul,Sea,120928,72871,91410,418642,1.45,2.21,-0.04
+2025-04,China Ferry Terminal,air_sea_longhaul,Sea,56544,34098,61974,234183,0.68,1.5,-0.01
+2025-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,24330,14583,29491,106311,0.29,0.71,-0.01
+2025-05,Lo Wu,land_rail_northbound,Rail,1953207,1247609,696789,5264986,24.18,14.78,-0.85
+2025-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1710529,1093200,654462,4701056,21.17,13.88,-0.02
+2025-05,Shenzhen Bay,land_rail_northbound,Land Road,1237495,787949,557500,3557488,15.32,11.83,0.51
+2025-05,Heung Yuen Wai,land_rail_northbound,Land Road,814069,520116,245840,2093128,10.08,5.21,0.35
+2025-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,730442,467408,691365,2822052,9.04,14.67,0.14
+2025-05,Airport,air_sea_longhaul,Air,679290,434747,1214685,3775861,8.41,25.77,-0.02
+2025-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,554074,353200,338246,1776767,6.86,7.17,-0.1
+2025-05,Lok Ma Chau,land_rail_northbound,Land Road,200574,127955,104778,603957,2.48,2.22,0.01
+2025-05,Macau Ferry Terminal,air_sea_longhaul,Sea,120144,76593,105418,447814,1.49,2.24,0.0
+2025-05,China Ferry Terminal,air_sea_longhaul,Sea,55661,35488,71442,254066,0.69,1.52,-0.01
+2025-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23932,15226,33800,115190,0.3,0.72,0.0
+2025-06,Lo Wu,land_rail_northbound,Rail,1814810,1010938,595335,4868093,24.19,14.62,-0.37
+2025-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1586640,876817,560643,4339369,21.15,13.77,-0.25
+2025-06,Shenzhen Bay,land_rail_northbound,Land Road,1152955,637668,478607,3279508,15.37,11.75,0.36
+2025-06,Heung Yuen Wai,land_rail_northbound,Land Road,756960,419632,210461,1948314,10.09,5.17,0.35
+2025-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,668999,368759,588536,2530480,8.92,14.45,0.14
+2025-06,Airport,air_sea_longhaul,Air,634185,349077,1077603,3433090,8.45,26.46,-0.08
+2025-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,516329,285860,290936,1626331,6.88,7.14,-0.11
+2025-06,Lok Ma Chau,land_rail_northbound,Land Road,185377,102717,90456,555064,2.47,2.22,-0.01
+2025-06,Macau Ferry Terminal,air_sea_longhaul,Sea,110848,61296,90205,405822,1.48,2.21,-0.02
+2025-06,China Ferry Terminal,air_sea_longhaul,Sea,51856,28667,61132,227777,0.69,1.5,-0.01
+2025-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22153,12253,29031,102604,0.3,0.71,0.0
+2025-07,Lo Wu,land_rail_northbound,Rail,1855725,975027,611540,4835172,24.13,14.67,-0.66
+2025-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1630675,851010,573807,4341926,21.2,13.76,-0.07
+2025-07,Shenzhen Bay,land_rail_northbound,Land Road,1178537,620486,485181,3271911,15.32,11.64,0.44
+2025-07,Heung Yuen Wai,land_rail_northbound,Land Road,772652,405726,213881,1928674,10.05,5.13,0.31
+2025-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,688680,363416,603801,2543090,8.95,14.48,0.13
+2025-07,Airport,air_sea_longhaul,Air,650391,340127,1108867,3478350,8.46,26.6,-0.04
+2025-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,531002,279675,295024,1629133,6.9,7.08,-0.1
+2025-07,Lok Ma Chau,land_rail_northbound,Land Road,192628,101012,92136,558447,2.5,2.21,0.0
+2025-07,Macau Ferry Terminal,air_sea_longhaul,Sea,114210,60074,92089,406683,1.49,2.21,-0.01
+2025-07,China Ferry Terminal,air_sea_longhaul,Sea,53455,28241,63058,229101,0.7,1.51,0.0
+2025-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22829,12055,29609,103274,0.3,0.71,0.0
+2025-08,Lo Wu,land_rail_northbound,Rail,1948142,1205777,648003,5121917,24.33,14.54,-0.52
+2025-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1697408,1051082,610763,4570408,21.2,13.71,-0.22
+2025-08,Shenzhen Bay,land_rail_northbound,Land Road,1219354,758519,521170,3442724,15.23,11.7,0.26
+2025-08,Heung Yuen Wai,land_rail_northbound,Land Road,800165,495528,227870,2041191,9.99,5.11,0.23
+2025-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,717793,446197,649793,2704407,8.96,14.58,0.27
+2025-08,Airport,air_sea_longhaul,Air,677767,421284,1183771,3679687,8.46,26.56,0.04
+2025-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,551513,341903,317207,1719516,6.89,7.12,-0.06
+2025-08,Lok Ma Chau,land_rail_northbound,Land Road,198409,123312,99380,588555,2.48,2.23,0.02
+2025-08,Macau Ferry Terminal,air_sea_longhaul,Sea,118514,73495,99355,432325,1.48,2.23,0.0
+2025-08,China Ferry Terminal,air_sea_longhaul,Sea,54884,34093,67092,242708,0.69,1.51,-0.01
+2025-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23838,14827,31754,109765,0.3,0.71,0.0
+2025-09,Lo Wu,land_rail_northbound,Rail,1775788,944359,643169,4817403,24.23,14.72,-0.78
+2025-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1556556,829316,601162,4306273,21.24,13.76,-0.15
+2025-09,Shenzhen Bay,land_rail_northbound,Land Road,1120836,600009,510213,3251349,15.29,11.67,0.45
+2025-09,Heung Yuen Wai,land_rail_northbound,Land Road,732676,390978,224754,1912452,10.0,5.14,0.28
+2025-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,660652,353601,633742,2575338,9.01,14.5,0.32
+2025-09,Airport,air_sea_longhaul,Air,614273,328929,1157633,3540547,8.38,26.49,-0.04
+2025-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,506187,268611,308736,1627130,6.91,7.06,-0.06
+2025-09,Lok Ma Chau,land_rail_northbound,Land Road,180994,96201,97696,554319,2.47,2.24,-0.01
+2025-09,Macau Ferry Terminal,air_sea_longhaul,Sea,108577,57766,96492,408989,1.48,2.21,-0.01
+2025-09,China Ferry Terminal,air_sea_longhaul,Sea,50616,26844,65644,231651,0.69,1.5,-0.01
+2025-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,21867,11721,31146,105439,0.3,0.71,0.0
+2025-10,Lo Wu,land_rail_northbound,Rail,1900938,1179982,858638,5483824,24.06,14.85,-0.79
+2025-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1678917,1043279,810954,4941221,21.25,14.03,-0.04
+2025-10,Shenzhen Bay,land_rail_northbound,Land Road,1208738,753709,683835,3772021,15.3,11.83,0.43
+2025-10,Heung Yuen Wai,land_rail_northbound,Land Road,797544,501333,301545,2169620,10.09,5.22,0.29
+2025-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,714834,447359,849463,3107797,9.05,14.69,0.29
+2025-10,Airport,air_sea_longhaul,Air,663740,413318,1469549,4256403,8.4,25.42,-0.05
+2025-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,545699,339950,417648,1911429,6.91,7.22,-0.11
+2025-10,Lok Ma Chau,land_rail_northbound,Land Road,194635,121323,130213,644435,2.46,2.25,-0.02
+2025-10,Macau Ferry Terminal,air_sea_longhaul,Sea,117376,73382,129262,490733,1.49,2.24,0.0
+2025-10,China Ferry Terminal,air_sea_longhaul,Sea,54674,34250,88682,284872,0.69,1.53,-0.01
+2025-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23527,14753,41347,129349,0.3,0.72,0.0
+2025-11,Lo Wu,land_rail_northbound,Rail,1917487,1148059,722714,5261134,24.23,14.56,-0.67
+2025-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1688994,1006149,689179,4739564,21.34,13.89,-0.11
+2025-11,Shenzhen Bay,land_rail_northbound,Land Road,1204257,719352,582330,3560823,15.22,11.74,0.24
+2025-11,Heung Yuen Wai,land_rail_northbound,Land Road,789030,471404,255368,2090210,9.97,5.15,0.25
+2025-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,708031,423893,721745,2851338,8.95,14.55,0.28
+2025-11,Airport,air_sea_longhaul,Air,666706,396670,1306309,3939064,8.43,26.33,0.03
+2025-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,546391,325075,352958,1795369,6.9,7.11,-0.02
+2025-11,Lok Ma Chau,land_rail_northbound,Land Road,196826,117495,110248,610215,2.49,2.22,0.01
+2025-11,Macau Ferry Terminal,air_sea_longhaul,Sea,116921,69957,110558,454469,1.48,2.23,-0.01
+2025-11,China Ferry Terminal,air_sea_longhaul,Sea,54872,32625,75264,259231,0.69,1.52,-0.01
+2025-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23625,14087,35379,117409,0.3,0.71,0.0
+2025-12,Lo Wu,land_rail_northbound,Rail,1963723,1100488,718619,5295142,23.92,14.7,-0.72
+2025-12,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1734693,978590,674115,4739236,21.13,13.79,-0.07
+2025-12,Shenzhen Bay,land_rail_northbound,Land Road,1249356,706595,571691,3598146,15.22,11.69,0.39
+2025-12,Heung Yuen Wai,land_rail_northbound,Land Road,813394,455989,253051,2098275,9.91,5.18,0.35
+2025-12,Airport,air_sea_longhaul,Air,747078,412445,1287079,4064935,9.1,26.33,-0.25
+2025-12,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,732194,410372,711094,2861397,8.92,14.55,0.3
+2025-12,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,567658,321157,346614,1802243,6.91,7.09,0.01
+2025-12,Lok Ma Chau,land_rail_northbound,Land Road,201185,112903,108148,613221,2.45,2.21,-0.01
+2025-12,Macau Ferry Terminal,air_sea_longhaul,Sea,121098,67838,109029,455933,1.47,2.23,0.01
+2025-12,China Ferry Terminal,air_sea_longhaul,Sea,56439,31545,74286,258971,0.69,1.52,0.0
+2025-12,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,24182,13557,34651,117274,0.29,0.71,-0.01
+2026-01,Lo Wu,land_rail_northbound,Rail,1959936,1196981,719915,5289630,23.54,14.58,-0.67
+2026-01,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1769806,1084997,673934,4831572,21.26,13.64,-0.08
+2026-01,Shenzhen Bay,land_rail_northbound,Land Road,1295842,791808,589567,3735327,15.56,11.94,0.36
+2026-01,Heung Yuen Wai,land_rail_northbound,Land Road,849797,519257,260963,2197094,10.21,5.28,0.19
+2026-01,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,767600,471391,731016,2969962,9.22,14.8,0.26
+2026-01,Airport,air_sea_longhaul,Air,696622,426430,1288053,3942015,8.37,26.08,-0.05
+2026-01,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,576667,352713,349216,1827014,6.93,7.07,0.04
+2026-01,Lok Ma Chau,land_rail_northbound,Land Road,204448,125091,108808,619789,2.46,2.2,-0.01
+2026-01,Macau Ferry Terminal,air_sea_longhaul,Sea,122757,75145,108626,458109,1.47,2.2,-0.02
+2026-01,China Ferry Terminal,air_sea_longhaul,Sea,57463,35076,74137,261378,0.69,1.5,-0.01
+2026-01,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,24550,15051,35046,117932,0.29,0.71,-0.01
+2026-02,Lo Wu,land_rail_northbound,Rail,1721509,1112370,768731,4997817,23.58,14.8,-0.59
+2026-02,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1540679,990500,723380,4528000,21.1,13.93,-0.23
+2026-02,Shenzhen Bay,land_rail_northbound,Land Road,1139725,737189,633379,3551440,15.61,12.2,0.34
+2026-02,Heung Yuen Wai,land_rail_northbound,Land Road,749675,485500,275863,2058741,10.27,5.31,0.27
+2026-02,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,676938,438461,776303,2908959,9.27,14.95,0.25
+2026-02,Airport,air_sea_longhaul,Air,610360,394738,1288438,3802366,8.36,24.81,-0.04
+2026-02,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,503206,325694,376601,1762914,6.89,7.25,0.0
+2026-02,Lok Ma Chau,land_rail_northbound,Land Road,180950,116479,116737,597379,2.48,2.25,0.03
+2026-02,Macau Ferry Terminal,air_sea_longhaul,Sea,107599,69395,116544,450023,1.47,2.24,-0.01
+2026-02,China Ferry Terminal,air_sea_longhaul,Sea,50129,32369,79771,259780,0.69,1.54,0.0
+2026-02,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,21472,13928,37677,118029,0.29,0.73,-0.01
+2026-03,Lo Wu,land_rail_northbound,Rail,1874585,1027972,655792,5096962,23.62,14.47,-0.55
+2026-03,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1678103,916675,622387,4629270,21.14,13.73,-0.2
+2026-03,Shenzhen Bay,land_rail_northbound,Land Road,1247873,682394,539482,3601987,15.72,11.9,0.36
+2026-03,Heung Yuen Wai,land_rail_northbound,Land Road,812910,448004,236338,2118682,10.24,5.21,0.28
+2026-03,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,726081,399062,669987,2815169,9.15,14.78,0.19
+2026-03,Airport,air_sea_longhaul,Air,658397,361664,1188435,3709765,8.29,26.22,-0.11
+2026-03,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,546945,299947,319902,1742226,6.89,7.06,0.01
+2026-03,Lok Ma Chau,land_rail_northbound,Land Road,196367,107780,100206,595954,2.47,2.21,0.01
+2026-03,Macau Ferry Terminal,air_sea_longhaul,Sea,117917,64953,99460,437614,1.49,2.19,0.01
+2026-03,China Ferry Terminal,air_sea_longhaul,Sea,54820,30107,68614,247537,0.69,1.51,0.0
+2026-03,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23483,12881,31957,111418,0.3,0.71,0.0
+2026-04,Lo Wu,land_rail_northbound,Rail,1975753,1209013,603814,5038603,23.26,14.55,-0.43
+2026-04,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1775297,1091741,569682,4573683,20.9,13.73,0.07
+2026-04,Shenzhen Bay,land_rail_northbound,Land Road,1320498,812247,495985,3549694,15.54,11.95,0.54
+2026-04,Heung Yuen Wai,land_rail_northbound,Land Road,855207,523423,218336,2108327,10.07,5.26,0.23
+2026-04,Airport,air_sea_longhaul,Air,806951,536430,1082212,3736313,9.5,26.08,-0.73
+2026-04,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,771747,472220,615136,2725191,9.08,14.82,0.28
+2026-04,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,578082,353245,290633,1706816,6.8,7.0,0.02
+2026-04,Lok Ma Chau,land_rail_northbound,Land Road,206335,126780,91200,583909,2.43,2.2,0.02
+2026-04,Macau Ferry Terminal,air_sea_longhaul,Sea,123551,76097,91419,423738,1.45,2.2,0.0
+2026-04,China Ferry Terminal,air_sea_longhaul,Sea,57550,35156,62529,237004,0.68,1.51,0.0
+2026-04,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,24469,14997,29118,106422,0.29,0.7,0.0
+2026-05,Lo Wu,land_rail_northbound,Rail,2072540,1374163,732973,5569001,23.53,14.78,-0.65
+2026-05,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1850710,1225802,686294,5044097,21.01,13.84,-0.16
+2026-05,Shenzhen Bay,land_rail_northbound,Land Road,1395008,931608,594827,3945776,15.83,12.0,0.51
+2026-05,Heung Yuen Wai,land_rail_northbound,Land Road,909252,603160,265068,2324167,10.32,5.35,0.24
+2026-05,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,814713,542442,737243,3083449,9.25,14.87,0.21
+2026-05,Airport,air_sea_longhaul,Air,730512,483654,1257553,3971092,8.29,25.36,-0.12
+2026-05,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,602394,398861,352528,1903902,6.84,7.11,-0.02
+2026-05,Lok Ma Chau,land_rail_northbound,Land Road,217894,144998,110314,649846,2.47,2.22,-0.01
+2026-05,Macau Ferry Terminal,air_sea_longhaul,Sea,130387,86037,110435,477195,1.48,2.23,-0.01
+2026-05,China Ferry Terminal,air_sea_longhaul,Sea,60138,39935,75404,270364,0.68,1.52,-0.01
+2026-05,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,26126,17233,35379,122268,0.3,0.71,0.0
+2026-06,Lo Wu,land_rail_northbound,Rail,1901483,1038411,597296,4916755,23.59,14.49,-0.6
+2026-06,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1703209,926097,561756,4469314,21.13,13.63,-0.02
+2026-06,Shenzhen Bay,land_rail_northbound,Land Road,1252669,677951,488533,3448647,15.54,11.85,0.17
+2026-06,Heung Yuen Wai,land_rail_northbound,Land Road,827609,449809,216551,2046877,10.27,5.25,0.18
+2026-06,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,743945,404875,607259,2664245,9.23,14.73,0.31
+2026-06,Airport,air_sea_longhaul,Air,672123,362818,1086628,3482118,8.34,26.36,-0.11
+2026-06,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,559924,305418,291217,1674220,6.95,7.06,0.07
+2026-06,Lok Ma Chau,land_rail_northbound,Land Road,201298,110285,90830,573279,2.5,2.2,0.03
+2026-06,Macau Ferry Terminal,air_sea_longhaul,Sea,119141,64553,91205,415439,1.48,2.21,0.0
+2026-06,China Ferry Terminal,air_sea_longhaul,Sea,55456,30178,61682,231720,0.69,1.5,0.0
+2026-06,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23841,13019,29017,104299,0.3,0.7,0.0
+2026-07,Lo Wu,land_rail_northbound,Rail,1877500,1076363,625211,4982156,23.4,14.51,-0.73
+2026-07,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1699991,974762,583116,4534930,21.18,13.54,-0.02
+2026-07,Shenzhen Bay,land_rail_northbound,Land Road,1260517,718851,510054,3516606,15.71,11.84,0.39
+2026-07,Heung Yuen Wai,land_rail_northbound,Land Road,828915,473792,227085,2097463,10.33,5.27,0.28
+2026-07,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,739152,422531,638787,2736295,9.21,14.83,0.26
+2026-07,Airport,air_sea_longhaul,Air,668921,382125,1138047,3596232,8.34,26.42,-0.12
+2026-07,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,553801,318321,301995,1702234,6.9,7.01,0.0
+2026-07,Lok Ma Chau,land_rail_northbound,Land Road,197085,112432,94487,578133,2.46,2.19,-0.04
+2026-07,Macau Ferry Terminal,air_sea_longhaul,Sea,119385,68742,94939,424688,1.49,2.2,0.0
+2026-07,China Ferry Terminal,air_sea_longhaul,Sea,55649,31983,63940,238715,0.69,1.48,-0.01
+2026-07,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23723,13666,30478,107794,0.3,0.71,0.0
+2026-08,Lo Wu,land_rail_northbound,Rail,1883226,1073925,655093,5089680,23.55,14.51,-0.78
+2026-08,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1688848,958396,618584,4632335,21.12,13.7,-0.08
+2026-08,Shenzhen Bay,land_rail_northbound,Land Road,1251761,713299,540217,3597299,15.65,11.97,0.42
+2026-08,Heung Yuen Wai,land_rail_northbound,Land Road,820621,468659,236594,2126709,10.26,5.24,0.27
+2026-08,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,739839,421530,667096,2823954,9.25,14.78,0.29
+2026-08,Airport,air_sea_longhaul,Air,668705,382450,1179272,3719642,8.36,26.12,-0.1
+2026-08,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,549478,310239,319117,1748246,6.87,7.07,-0.02
+2026-08,Lok Ma Chau,land_rail_northbound,Land Road,198249,112654,99685,598319,2.48,2.21,0.0
+2026-08,Macau Ferry Terminal,air_sea_longhaul,Sea,117714,67370,99463,436953,1.47,2.2,-0.01
+2026-08,China Ferry Terminal,air_sea_longhaul,Sea,55286,31687,67629,247036,0.69,1.5,0.0
+2026-08,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23709,13452,31835,111588,0.3,0.71,0.0
+2026-09,Lo Wu,land_rail_northbound,Rail,1819839,941007,648774,4876927,23.47,14.49,-0.76
+2026-09,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1647833,855839,614391,4470242,21.25,13.72,0.01
+2026-09,Shenzhen Bay,land_rail_northbound,Land Road,1213214,626339,533298,3468860,15.64,11.91,0.35
+2026-09,Heung Yuen Wai,land_rail_northbound,Land Road,798406,411332,234813,2042612,10.29,5.25,0.29
+2026-09,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,711049,366277,655383,2722294,9.17,14.64,0.16
+2026-09,Airport,air_sea_longhaul,Air,652005,335573,1178119,3639943,8.41,26.32,0.03
+2026-09,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,531728,271656,315292,1683020,6.86,7.04,-0.05
+2026-09,Lok Ma Chau,land_rail_northbound,Land Road,191835,99282,98397,573484,2.47,2.2,0.0
+2026-09,Macau Ferry Terminal,air_sea_longhaul,Sea,113874,58997,98908,423166,1.47,2.21,-0.01
+2026-09,China Ferry Terminal,air_sea_longhaul,Sea,52893,27263,67446,239054,0.68,1.51,-0.01
+2026-09,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,22834,11754,31739,108247,0.29,0.71,-0.01
+2026-10,Lo Wu,land_rail_northbound,Rail,2045706,1312733,887405,5771165,23.53,14.81,-0.53
+2026-10,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1828136,1182200,829515,5237248,21.03,13.85,-0.22
+2026-10,Shenzhen Bay,land_rail_northbound,Land Road,1365490,882965,724979,4112961,15.71,12.1,0.41
+2026-10,Heung Yuen Wai,land_rail_northbound,Land Road,900110,581848,320186,2393230,10.35,5.34,0.26
+2026-10,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,799437,517267,899616,3354076,9.2,15.02,0.15
+2026-10,Airport,air_sea_longhaul,Air,728323,471722,1499526,4430177,8.38,25.03,-0.02
+2026-10,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,599854,385718,427354,2023145,6.9,7.13,-0.01
+2026-10,Lok Ma Chau,land_rail_northbound,Land Road,213070,137451,134291,686492,2.45,2.24,-0.01
+2026-10,Macau Ferry Terminal,air_sea_longhaul,Sea,128408,82701,134032,517452,1.48,2.24,-0.01
+2026-10,China Ferry Terminal,air_sea_longhaul,Sea,59678,38621,91307,298673,0.69,1.52,0.0
+2026-10,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,25761,16628,42781,135478,0.3,0.71,0.0
+2026-11,Lo Wu,land_rail_northbound,Rail,1912283,1083050,705259,5201984,23.52,14.59,-0.71
+2026-11,Lok Ma Chau Spur Line,land_rail_northbound,Rail,1723014,973000,661881,4741655,21.2,13.69,-0.14
+2026-11,Shenzhen Bay,land_rail_northbound,Land Road,1267892,715579,576806,3680590,15.6,11.93,0.38
+2026-11,Heung Yuen Wai,land_rail_northbound,Land Road,839461,478052,252489,2178753,10.33,5.22,0.36
+2026-11,Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail,750997,426401,714435,2915069,9.24,14.77,0.29
+2026-11,Airport,air_sea_longhaul,Air,675003,381620,1260080,3879182,8.3,26.06,-0.13
+2026-11,Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge,560232,318964,344716,1798773,6.89,7.13,-0.01
+2026-11,Lok Ma Chau,land_rail_northbound,Land Road,200770,113526,106153,610921,2.47,2.2,-0.02
+2026-11,Macau Ferry Terminal,air_sea_longhaul,Sea,119273,67611,106908,451420,1.47,2.21,-0.01
+2026-11,China Ferry Terminal,air_sea_longhaul,Sea,55902,31494,72560,255976,0.69,1.5,0.0
+2026-11,Kai Tak Cruise Terminal,air_sea_longhaul,Sea,23929,13407,34175,115882,0.29,0.71,-0.01

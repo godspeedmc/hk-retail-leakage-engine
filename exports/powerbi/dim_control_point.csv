@@ -1,0 +1,12 @@
+control_point,corridor_group,transport_mode
+Lo Wu,land_rail_northbound,Rail
+Lok Ma Chau Spur Line,land_rail_northbound,Rail
+Shenzhen Bay,land_rail_northbound,Land Road
+Express Rail Link West Kowloon,land_rail_northbound,High-Speed Rail
+Heung Yuen Wai,land_rail_northbound,Land Road
+Hong Kong-Zhuhai-Macao Bridge,land_rail_northbound,Bridge
+Lok Ma Chau,land_rail_northbound,Land Road
+Airport,air_sea_longhaul,Air
+Macau Ferry Terminal,air_sea_longhaul,Sea
+China Ferry Terminal,air_sea_longhaul,Sea
+Kai Tak Cruise Terminal,air_sea_longhaul,Sea

@@ -1,0 +1,857 @@
+year_month,retail_category,sales_value_hkd_m,value_index,volume_index
+2018-01,Supermarkets,5240.6,99.88,103.61
+2018-01,"Food, Alcohol & Tobacco",4206.4,108.13,112.17
+2018-01,Department Stores,4211.6,115.55,119.87
+2018-01,Apparel & Footwear,5779.9,128.89,133.7
+2018-01,Consumer Durables & Electronics,6552.9,137.82,142.97
+2018-01,"Jewellery, Watches & Luxury",8109.3,171.48,177.88
+2018-01,Medicines & Cosmetics,4596.3,147.19,152.69
+2018-01,All Retail Outlets,46049.4,133.86,138.86
+2018-02,Supermarkets,4390.0,83.8,86.79
+2018-02,"Food, Alcohol & Tobacco",3807.2,98.03,101.53
+2018-02,Department Stores,3878.6,106.58,110.39
+2018-02,Apparel & Footwear,5207.3,116.3,120.46
+2018-02,Consumer Durables & Electronics,5950.1,125.34,129.82
+2018-02,"Jewellery, Watches & Luxury",7022.1,148.72,154.03
+2018-02,Medicines & Cosmetics,4198.6,134.67,139.48
+2018-02,All Retail Outlets,41000.1,119.45,123.72
+2018-03,Supermarkets,4569.6,87.36,90.34
+2018-03,"Food, Alcohol & Tobacco",3693.0,95.23,98.48
+2018-03,Department Stores,3813.0,104.94,108.52
+2018-03,Apparel & Footwear,5214.4,116.64,120.62
+2018-03,Consumer Durables & Electronics,5511.4,116.28,120.25
+2018-03,"Jewellery, Watches & Luxury",6940.8,147.23,152.25
+2018-03,Medicines & Cosmetics,4134.8,132.83,137.36
+2018-03,All Retail Outlets,40313.6,117.22,121.22
+2018-04,Supermarkets,4661.4,89.26,92.16
+2018-04,"Food, Alcohol & Tobacco",3758.5,97.07,100.23
+2018-04,Department Stores,3882.5,107.02,110.5
+2018-04,Apparel & Footwear,5139.1,115.14,118.88
+2018-04,Consumer Durables & Electronics,5662.4,119.65,123.54
+2018-04,"Jewellery, Watches & Luxury",6428.2,136.57,141.01
+2018-04,Medicines & Cosmetics,4131.5,132.93,137.25
+2018-04,All Retail Outlets,40059.7,115.64,119.4
+2018-05,Supermarkets,4388.7,84.17,86.77
+2018-05,"Food, Alcohol & Tobacco",3704.8,95.83,98.79
+2018-05,Department Stores,3654.0,100.88,104.0
+2018-05,Apparel & Footwear,5168.2,115.96,119.55
+2018-05,Consumer Durables & Electronics,5897.9,124.82,128.68
+2018-05,"Jewellery, Watches & Luxury",6823.7,145.19,149.68
+2018-05,Medicines & Cosmetics,4204.5,135.48,139.67
+2018-05,All Retail Outlets,40271.7,117.86,121.51
+2018-06,Supermarkets,4200.2,80.67,83.04
+2018-06,"Food, Alcohol & Tobacco",3613.0,93.6,96.35
+2018-06,Department Stores,3544.7,98.01,100.89
+2018-06,Apparel & Footwear,5031.8,113.08,116.4
+2018-06,Consumer Durables & Electronics,5762.1,122.14,125.72
+2018-06,"Jewellery, Watches & Luxury",6614.2,140.95,145.09
+2018-06,Medicines & Cosmetics,3831.3,123.65,127.28
+2018-06,All Retail Outlets,38790.8,113.61,116.94
+2018-07,Supermarkets,4512.5,86.8,89.21
+2018-07,"Food, Alcohol & Tobacco",3773.6,97.91,100.63
+2018-07,Department Stores,3676.3,101.8,104.63
+2018-07,Apparel & Footwear,4772.7,107.42,110.4
+2018-07,Consumer Durables & Electronics,5265.8,111.79,114.89
+2018-07,"Jewellery, Watches & Luxury",6511.9,138.98,142.84
+2018-07,Medicines & Cosmetics,3987.3,128.88,132.46
+2018-07,All Retail Outlets,38675.1,112.48,115.6
+2018-08,Supermarkets,4414.9,85.05,87.28
+2018-08,"Food, Alcohol & Tobacco",3685.2,95.76,98.27
+2018-08,Department Stores,3715.9,103.06,105.76
+2018-08,Apparel & Footwear,5266.5,118.72,121.83
+2018-08,Consumer Durables & Electronics,5628.6,119.68,122.81
+2018-08,"Jewellery, Watches & Luxury",6488.8,138.7,142.33
+2018-08,Medicines & Cosmetics,4229.0,136.91,140.49
+2018-08,All Retail Outlets,39780.4,116.35,119.39
+2018-09,Supermarkets,4607.5,88.9,91.09
+2018-09,"Food, Alcohol & Tobacco",3901.4,101.54,104.04
+2018-09,Department Stores,3597.7,99.94,102.4
+2018-09,Apparel & Footwear,5141.3,116.08,118.93
+2018-09,Consumer Durables & Electronics,5698.7,121.36,124.34
+2018-09,"Jewellery, Watches & Luxury",6456.4,138.23,141.63
+2018-09,Medicines & Cosmetics,4114.0,133.39,136.67
+2018-09,All Retail Outlets,39885.2,116.21,119.07
+2018-10,Supermarkets,4749.9,91.8,93.91
+2018-10,"Food, Alcohol & Tobacco",3775.1,98.4,100.67
+2018-10,Department Stores,3852.2,107.17,109.64
+2018-10,Apparel & Footwear,5159.1,116.65,119.34
+2018-10,Consumer Durables & Electronics,5636.0,120.2,122.97
+2018-10,"Jewellery, Watches & Luxury",6817.5,146.18,149.54
+2018-10,Medicines & Cosmetics,4123.4,133.9,136.98
+2018-10,All Retail Outlets,40594.7,118.68,121.41
+2018-11,Supermarkets,4648.9,89.98,91.91
+2018-11,"Food, Alcohol & Tobacco",3693.1,96.41,98.48
+2018-11,Department Stores,3861.2,107.59,109.9
+2018-11,Apparel & Footwear,5245.4,118.79,121.34
+2018-11,Consumer Durables & Electronics,5898.3,125.99,128.69
+2018-11,"Jewellery, Watches & Luxury",7452.8,160.05,163.48
+2018-11,Medicines & Cosmetics,4267.9,138.8,141.78
+2018-11,All Retail Outlets,41730.4,123.79,126.45
+2018-12,Supermarkets,4773.0,92.52,94.36
+2018-12,"Food, Alcohol & Tobacco",4038.0,105.58,107.68
+2018-12,Department Stores,4464.3,124.58,127.06
+2018-12,Apparel & Footwear,5830.0,132.23,134.86
+2018-12,Consumer Durables & Electronics,6351.7,135.88,138.58
+2018-12,"Jewellery, Watches & Luxury",7814.7,168.08,171.42
+2018-12,Medicines & Cosmetics,4619.1,150.46,153.45
+2018-12,All Retail Outlets,45090.1,133.71,136.37
+2019-01,Supermarkets,5055.1,98.14,99.94
+2019-01,"Food, Alcohol & Tobacco",4018.6,105.23,107.16
+2019-01,Department Stores,4014.7,112.2,114.26
+2019-01,Apparel & Footwear,5468.6,124.22,126.5
+2019-01,Consumer Durables & Electronics,6392.9,136.97,139.48
+2019-01,"Jewellery, Watches & Luxury",7279.6,156.81,159.68
+2019-01,Medicines & Cosmetics,4434.8,144.68,147.33
+2019-01,All Retail Outlets,43630.5,128.4,130.75
+2019-02,Supermarkets,4587.5,89.2,90.7
+2019-02,"Food, Alcohol & Tobacco",3705.7,97.19,98.82
+2019-02,Department Stores,3675.3,102.88,104.61
+2019-02,Apparel & Footwear,5102.0,116.07,118.02
+2019-02,Consumer Durables & Electronics,5797.8,124.41,126.5
+2019-02,"Jewellery, Watches & Luxury",6449.1,139.14,141.47
+2019-02,Medicines & Cosmetics,3927.2,128.31,130.46
+2019-02,All Retail Outlets,39561.1,116.17,118.12
+2019-03,Supermarkets,4479.2,87.22,88.55
+2019-03,"Food, Alcohol & Tobacco",3679.8,96.66,98.13
+2019-03,Department Stores,3558.3,99.76,101.28
+2019-03,Apparel & Footwear,4856.8,110.66,112.35
+2019-03,Consumer Durables & Electronics,5460.9,117.36,119.15
+2019-03,"Jewellery, Watches & Luxury",6629.0,143.23,145.41
+2019-03,Medicines & Cosmetics,3977.9,130.17,132.15
+2019-03,All Retail Outlets,38843.9,114.79,116.54
+2019-04,Supermarkets,4647.0,90.63,91.87
+2019-04,"Food, Alcohol & Tobacco",3462.5,91.08,92.33
+2019-04,Department Stores,3502.5,98.34,99.69
+2019-04,Apparel & Footwear,5116.8,116.76,118.36
+2019-04,Consumer Durables & Electronics,5452.7,117.36,118.97
+2019-04,"Jewellery, Watches & Luxury",6570.1,142.17,144.12
+2019-04,Medicines & Cosmetics,3881.7,127.21,128.95
+2019-04,All Retail Outlets,38833.6,114.8,116.37
+2019-05,Supermarkets,4436.6,86.66,87.71
+2019-05,"Food, Alcohol & Tobacco",3698.7,97.45,98.63
+2019-05,Department Stores,3692.1,103.82,105.08
+2019-05,Apparel & Footwear,5120.3,117.03,118.45
+2019-05,Consumer Durables & Electronics,5333.8,114.97,116.37
+2019-05,"Jewellery, Watches & Luxury",6624.5,143.57,145.31
+2019-05,Medicines & Cosmetics,3984.9,130.79,132.38
+2019-05,All Retail Outlets,39140.2,115.92,117.33
+2019-06,Supermarkets,4093.0,80.07,80.92
+2019-06,"Food, Alcohol & Tobacco",3498.6,92.32,93.3
+2019-06,Department Stores,3455.5,97.32,98.35
+2019-06,Apparel & Footwear,4546.0,104.06,105.16
+2019-06,Consumer Durables & Electronics,5218.9,112.67,113.87
+2019-06,"Jewellery, Watches & Luxury",6221.8,135.05,136.48
+2019-06,Medicines & Cosmetics,3930.4,129.2,130.57
+2019-06,All Retail Outlets,36847.4,109.68,110.84
+2019-07,Supermarkets,3616.5,70.86,71.5
+2019-07,"Food, Alcohol & Tobacco",2997.8,79.22,79.94
+2019-07,Department Stores,2785.3,78.56,79.27
+2019-07,Apparel & Footwear,3891.9,89.22,90.03
+2019-07,Consumer Durables & Electronics,4457.8,96.38,97.26
+2019-07,"Jewellery, Watches & Luxury",5170.6,112.4,113.42
+2019-07,Medicines & Cosmetics,3027.2,99.65,100.56
+2019-07,All Retail Outlets,30877.0,91.43,92.26
+2019-08,Supermarkets,3515.3,68.98,69.5
+2019-08,"Food, Alcohol & Tobacco",3008.7,79.63,80.23
+2019-08,Department Stores,2956.3,83.51,84.14
+2019-08,Apparel & Footwear,3961.9,90.96,91.65
+2019-08,Consumer Durables & Electronics,4445.3,96.26,96.99
+2019-08,"Jewellery, Watches & Luxury",5371.9,116.96,117.84
+2019-08,Medicines & Cosmetics,3314.0,109.26,110.09
+2019-08,All Retail Outlets,31622.3,94.37,95.08
+2019-09,Supermarkets,3718.3,73.07,73.51
+2019-09,"Food, Alcohol & Tobacco",3054.8,80.97,81.46
+2019-09,Department Stores,2926.5,82.79,83.29
+2019-09,Apparel & Footwear,3945.4,90.72,91.27
+2019-09,Consumer Durables & Electronics,4544.9,98.57,99.16
+2019-09,"Jewellery, Watches & Luxury",5338.6,116.41,117.11
+2019-09,Medicines & Cosmetics,3371.0,111.32,111.99
+2019-09,All Retail Outlets,32010.4,95.31,95.89
+2019-10,Supermarkets,3718.2,73.18,73.51
+2019-10,"Food, Alcohol & Tobacco",2883.4,76.54,76.89
+2019-10,Department Stores,2790.7,79.07,79.43
+2019-10,Apparel & Footwear,4179.1,96.23,96.67
+2019-10,Consumer Durables & Electronics,4754.7,103.27,103.74
+2019-10,"Jewellery, Watches & Luxury",5671.5,123.85,124.41
+2019-10,Medicines & Cosmetics,3254.9,107.64,108.13
+2019-10,All Retail Outlets,32430.5,97.59,98.03
+2019-11,Supermarkets,3936.3,77.59,77.82
+2019-11,"Food, Alcohol & Tobacco",3026.9,80.48,80.72
+2019-11,Department Stores,3173.3,90.05,90.32
+2019-11,Apparel & Footwear,4439.0,102.37,102.68
+2019-11,Consumer Durables & Electronics,4984.0,108.41,108.74
+2019-11,"Jewellery, Watches & Luxury",5738.6,125.5,125.88
+2019-11,Medicines & Cosmetics,3462.3,114.67,115.02
+2019-11,All Retail Outlets,34224.9,102.46,102.77
+2019-12,Supermarkets,3823.8,75.49,75.6
+2019-12,"Food, Alcohol & Tobacco",3302.0,87.92,88.05
+2019-12,Department Stores,3465.0,98.47,98.62
+2019-12,Apparel & Footwear,4756.1,109.85,110.02
+2019-12,Consumer Durables & Electronics,4898.7,106.72,106.88
+2019-12,"Jewellery, Watches & Luxury",6351.6,139.12,139.33
+2019-12,Medicines & Cosmetics,3674.7,121.89,122.07
+2019-12,All Retail Outlets,36023.6,108.92,109.08
+2020-01,Supermarkets,4954.6,97.95,97.95
+2020-01,"Food, Alcohol & Tobacco",3378.4,90.09,90.09
+2020-01,Department Stores,2512.1,71.5,71.5
+2020-01,Apparel & Footwear,3934.4,91.01,91.01
+2020-01,Consumer Durables & Electronics,4663.9,101.76,101.76
+2020-01,"Jewellery, Watches & Luxury",3277.6,71.89,71.89
+2020-01,Medicines & Cosmetics,2298.5,76.36,76.36
+2020-01,All Retail Outlets,29773.2,88.45,88.45
+2020-02,Supermarkets,4847.7,95.98,95.84
+2020-02,"Food, Alcohol & Tobacco",3143.5,83.96,83.83
+2020-02,Department Stores,2101.9,59.91,59.82
+2020-02,Apparel & Footwear,3679.9,85.26,85.13
+2020-02,Consumer Durables & Electronics,4290.9,93.76,93.62
+2020-02,"Jewellery, Watches & Luxury",3360.0,73.81,73.7
+2020-02,Medicines & Cosmetics,2031.7,67.59,67.49
+2020-02,All Retail Outlets,27912.2,83.41,83.29
+2020-03,Supermarkets,4750.3,94.19,93.91
+2020-03,"Food, Alcohol & Tobacco",2968.0,79.39,79.15
+2020-03,Department Stores,2296.1,65.55,65.35
+2020-03,Apparel & Footwear,3473.2,80.58,80.34
+2020-03,Consumer Durables & Electronics,4300.5,94.11,93.83
+2020-03,"Jewellery, Watches & Luxury",2996.1,65.92,65.72
+2020-03,Medicines & Cosmetics,2044.3,68.11,67.91
+2020-03,All Retail Outlets,27165.9,81.25,81.01
+2020-04,Supermarkets,4828.8,95.9,95.47
+2020-04,"Food, Alcohol & Tobacco",2945.0,78.88,78.53
+2020-04,Department Stores,2347.0,67.1,66.8
+2020-04,Apparel & Footwear,3477.8,80.81,80.45
+2020-04,Consumer Durables & Electronics,4323.8,94.76,94.34
+2020-04,"Jewellery, Watches & Luxury",3098.1,68.27,67.96
+2020-04,Medicines & Cosmetics,1897.7,63.32,63.04
+2020-04,All Retail Outlets,27272.7,81.83,81.46
+2020-05,Supermarkets,4780.8,95.09,94.52
+2020-05,"Food, Alcohol & Tobacco",2895.7,77.68,77.22
+2020-05,Department Stores,2293.5,65.67,65.28
+2020-05,Apparel & Footwear,3550.3,82.62,82.13
+2020-05,Consumer Durables & Electronics,4385.9,96.26,95.69
+2020-05,"Jewellery, Watches & Luxury",3071.0,67.76,67.36
+2020-05,Medicines & Cosmetics,2003.3,66.95,66.55
+2020-05,All Retail Outlets,27346.8,82.15,81.66
+2020-06,Supermarkets,4640.5,92.43,91.74
+2020-06,"Food, Alcohol & Tobacco",2890.4,77.66,77.08
+2020-06,Department Stores,2124.8,60.93,60.48
+2020-06,Apparel & Footwear,3885.5,90.55,89.88
+2020-06,Consumer Durables & Electronics,4275.8,93.99,93.29
+2020-06,"Jewellery, Watches & Luxury",3172.7,70.11,69.59
+2020-06,Medicines & Cosmetics,1886.6,63.14,62.67
+2020-06,All Retail Outlets,27222.8,82.1,81.49
+2020-07,Supermarkets,4796.9,95.69,94.84
+2020-07,"Food, Alcohol & Tobacco",3108.6,83.65,82.9
+2020-07,Department Stores,2246.1,64.51,63.93
+2020-07,Apparel & Footwear,3760.5,87.77,86.99
+2020-07,Consumer Durables & Electronics,4267.1,93.94,93.1
+2020-07,"Jewellery, Watches & Luxury",3031.6,67.1,66.5
+2020-07,Medicines & Cosmetics,1963.3,65.81,65.22
+2020-07,All Retail Outlets,27577.2,83.17,82.43
+2020-08,Supermarkets,4338.5,86.67,85.77
+2020-08,"Food, Alcohol & Tobacco",2799.4,75.43,74.65
+2020-08,Department Stores,2238.2,64.37,63.7
+2020-08,Apparel & Footwear,3375.7,78.91,78.09
+2020-08,Consumer Durables & Electronics,4328.9,95.44,94.45
+2020-08,"Jewellery, Watches & Luxury",2930.5,64.95,64.28
+2020-08,Medicines & Cosmetics,2068.2,69.43,68.71
+2020-08,All Retail Outlets,26274.5,79.02,78.2
+2020-09,Supermarkets,4518.5,90.4,89.33
+2020-09,"Food, Alcohol & Tobacco",3154.6,85.13,84.12
+2020-09,Department Stores,2309.9,66.53,65.74
+2020-09,Apparel & Footwear,3638.3,85.17,84.16
+2020-09,Consumer Durables & Electronics,4465.5,98.6,97.43
+2020-09,"Jewellery, Watches & Luxury",3266.3,72.51,71.65
+2020-09,Medicines & Cosmetics,2008.5,67.52,66.72
+2020-09,All Retail Outlets,27800.3,83.61,82.62
+2020-10,Supermarkets,4378.3,87.73,86.56
+2020-10,"Food, Alcohol & Tobacco",2997.7,81.02,79.94
+2020-10,Department Stores,2172.6,62.67,61.84
+2020-10,Apparel & Footwear,3493.5,81.9,80.81
+2020-10,Consumer Durables & Electronics,3858.8,85.33,84.19
+2020-10,"Jewellery, Watches & Luxury",3042.5,67.64,66.74
+2020-10,Medicines & Cosmetics,2057.3,69.26,68.34
+2020-10,All Retail Outlets,26180.8,78.49,77.44
+2020-11,Supermarkets,4761.7,95.55,94.14
+2020-11,"Food, Alcohol & Tobacco",3261.3,88.27,86.97
+2020-11,Department Stores,2357.9,68.12,67.11
+2020-11,Apparel & Footwear,3748.7,88.02,86.72
+2020-11,Consumer Durables & Electronics,4138.6,91.65,90.3
+2020-11,"Jewellery, Watches & Luxury",3220.3,71.7,70.64
+2020-11,Medicines & Cosmetics,2052.1,69.19,68.17
+2020-11,All Retail Outlets,28013.3,84.35,83.1
+2020-12,Supermarkets,4595.7,92.36,90.86
+2020-12,"Food, Alcohol & Tobacco",3159.1,85.63,84.24
+2020-12,Department Stores,2531.2,73.23,72.04
+2020-12,Apparel & Footwear,3747.6,88.12,86.69
+2020-12,Consumer Durables & Electronics,4471.3,99.16,97.55
+2020-12,"Jewellery, Watches & Luxury",3553.9,79.25,77.96
+2020-12,Medicines & Cosmetics,2151.5,72.65,71.47
+2020-12,All Retail Outlets,28810.3,86.4,85.0
+2021-01,Supermarkets,5356.2,107.8,105.89
+2021-01,"Food, Alcohol & Tobacco",3249.1,88.2,86.64
+2021-01,Department Stores,2371.6,68.72,67.5
+2021-01,Apparel & Footwear,3916.0,92.22,90.59
+2021-01,Consumer Durables & Electronics,4662.8,103.56,101.73
+2021-01,"Jewellery, Watches & Luxury",3513.5,78.46,77.07
+2021-01,Medicines & Cosmetics,2317.2,78.37,76.98
+2021-01,All Retail Outlets,30209.8,91.71,90.09
+2021-02,Supermarkets,4858.0,97.91,96.04
+2021-02,"Food, Alcohol & Tobacco",2999.0,81.53,79.97
+2021-02,Department Stores,2411.4,69.97,68.63
+2021-02,Apparel & Footwear,3737.4,88.15,86.46
+2021-02,Consumer Durables & Electronics,4362.9,97.05,95.19
+2021-02,"Jewellery, Watches & Luxury",3183.8,71.2,69.84
+2021-02,Medicines & Cosmetics,2028.3,68.69,67.38
+2021-02,All Retail Outlets,28061.2,85.14,83.51
+2021-03,Supermarkets,4135.5,83.48,81.76
+2021-03,"Food, Alcohol & Tobacco",3067.3,83.51,81.79
+2021-03,Department Stores,2205.1,64.08,62.76
+2021-03,Apparel & Footwear,3601.9,85.07,83.32
+2021-03,Consumer Durables & Electronics,4354.5,97.01,95.01
+2021-03,"Jewellery, Watches & Luxury",3170.9,71.02,69.56
+2021-03,Medicines & Cosmetics,1889.0,64.07,62.75
+2021-03,All Retail Outlets,26684.8,81.06,79.39
+2021-04,Supermarkets,4726.1,95.54,93.44
+2021-04,"Food, Alcohol & Tobacco",2922.3,79.68,77.93
+2021-04,Department Stores,2117.7,61.63,60.27
+2021-04,Apparel & Footwear,3513.5,83.11,81.28
+2021-04,Consumer Durables & Electronics,4438.6,99.02,96.84
+2021-04,"Jewellery, Watches & Luxury",3292.6,73.84,72.22
+2021-04,Medicines & Cosmetics,2043.3,69.41,67.88
+2021-04,All Retail Outlets,27434.4,83.77,81.93
+2021-05,Supermarkets,4677.5,94.69,92.47
+2021-05,"Food, Alcohol & Tobacco",2977.8,81.32,79.41
+2021-05,Department Stores,2313.1,67.41,65.83
+2021-05,Apparel & Footwear,3523.3,83.46,81.5
+2021-05,Consumer Durables & Electronics,4146.3,92.63,90.46
+2021-05,"Jewellery, Watches & Luxury",3164.7,71.09,69.42
+2021-05,Medicines & Cosmetics,1995.6,67.88,66.29
+2021-05,All Retail Outlets,27130.0,82.44,80.51
+2021-06,Supermarkets,4475.1,90.73,88.47
+2021-06,"Food, Alcohol & Tobacco",3210.6,87.8,85.62
+2021-06,Department Stores,2256.0,65.85,64.21
+2021-06,Apparel & Footwear,3382.3,80.24,78.24
+2021-06,Consumer Durables & Electronics,4329.4,96.87,94.46
+2021-06,"Jewellery, Watches & Luxury",3046.3,68.52,66.82
+2021-06,Medicines & Cosmetics,1992.1,67.87,66.18
+2021-06,All Retail Outlets,27003.2,82.46,80.41
+2021-07,Supermarkets,4573.4,92.86,90.42
+2021-07,"Food, Alcohol & Tobacco",3114.8,85.3,83.06
+2021-07,Department Stores,2171.3,63.47,61.8
+2021-07,Apparel & Footwear,3667.5,87.13,84.84
+2021-07,Consumer Durables & Electronics,4146.3,92.91,90.47
+2021-07,"Jewellery, Watches & Luxury",3060.2,68.94,67.13
+2021-07,Medicines & Cosmetics,1985.2,67.73,65.95
+2021-07,All Retail Outlets,27035.3,82.68,80.51
+2021-08,Supermarkets,4709.7,95.76,93.11
+2021-08,"Food, Alcohol & Tobacco",2861.6,78.48,76.31
+2021-08,Department Stores,2171.0,63.55,61.79
+2021-08,Apparel & Footwear,3829.4,91.1,88.58
+2021-08,Consumer Durables & Electronics,4529.0,101.64,98.82
+2021-08,"Jewellery, Watches & Luxury",3236.0,73.0,70.98
+2021-08,Medicines & Cosmetics,2007.4,68.59,66.69
+2021-08,All Retail Outlets,27779.5,85.53,83.16
+2021-09,Supermarkets,4656.5,94.82,92.06
+2021-09,"Food, Alcohol & Tobacco",3130.8,85.99,83.49
+2021-09,Department Stores,2064.5,60.52,58.76
+2021-09,Apparel & Footwear,3594.3,85.64,83.15
+2021-09,Consumer Durables & Electronics,4230.4,95.07,92.3
+2021-09,"Jewellery, Watches & Luxury",3274.4,73.98,71.83
+2021-09,Medicines & Cosmetics,2106.0,72.06,69.96
+2021-09,All Retail Outlets,27437.7,84.13,81.68
+2021-10,Supermarkets,4772.0,97.31,94.34
+2021-10,"Food, Alcohol & Tobacco",3017.5,83.0,80.47
+2021-10,Department Stores,2339.6,68.69,66.59
+2021-10,Apparel & Footwear,3490.5,83.29,80.75
+2021-10,Consumer Durables & Electronics,4168.4,93.81,90.95
+2021-10,"Jewellery, Watches & Luxury",3126.8,70.75,68.59
+2021-10,Medicines & Cosmetics,2046.9,70.14,68.0
+2021-10,All Retail Outlets,27324.4,83.71,81.15
+2021-11,Supermarkets,4677.5,95.52,92.47
+2021-11,"Food, Alcohol & Tobacco",3053.9,84.13,81.44
+2021-11,Department Stores,2198.2,64.63,62.57
+2021-11,Apparel & Footwear,3511.8,83.92,81.24
+2021-11,Consumer Durables & Electronics,4352.7,98.1,94.97
+2021-11,"Jewellery, Watches & Luxury",3225.8,73.1,70.76
+2021-11,Medicines & Cosmetics,2056.0,70.55,68.3
+2021-11,All Retail Outlets,27460.3,84.44,81.74
+2021-12,Supermarkets,4597.9,94.04,90.9
+2021-12,"Food, Alcohol & Tobacco",3332.3,91.93,88.86
+2021-12,Department Stores,2598.1,76.5,73.95
+2021-12,Apparel & Footwear,3773.3,90.3,87.29
+2021-12,Consumer Durables & Electronics,4555.8,102.83,99.4
+2021-12,"Jewellery, Watches & Luxury",3520.0,79.87,77.21
+2021-12,Medicines & Cosmetics,2256.2,77.54,74.95
+2021-12,All Retail Outlets,29314.0,89.42,86.44
+2022-01,Supermarkets,5115.8,104.78,101.14
+2022-01,"Food, Alcohol & Tobacco",3184.6,87.98,84.92
+2022-01,Department Stores,2500.1,73.72,71.16
+2022-01,Apparel & Footwear,3981.6,95.42,92.1
+2022-01,Consumer Durables & Electronics,4802.0,108.54,104.77
+2022-01,"Jewellery, Watches & Luxury",3323.7,75.53,72.91
+2022-01,Medicines & Cosmetics,2289.9,78.81,76.07
+2022-01,All Retail Outlets,29985.3,92.6,89.38
+2022-02,Supermarkets,4677.0,95.93,92.46
+2022-02,"Food, Alcohol & Tobacco",2960.0,81.89,78.93
+2022-02,Department Stores,2281.1,67.35,64.92
+2022-02,Apparel & Footwear,3468.9,83.25,80.24
+2022-02,Consumer Durables & Electronics,4377.6,99.09,95.51
+2022-02,"Jewellery, Watches & Luxury",3322.0,75.6,72.87
+2022-02,Medicines & Cosmetics,2229.7,76.85,74.07
+2022-02,All Retail Outlets,27746.4,85.33,82.25
+2022-03,Supermarkets,4383.6,90.05,86.67
+2022-03,"Food, Alcohol & Tobacco",2914.3,80.74,77.71
+2022-03,Department Stores,2127.0,62.9,60.54
+2022-03,Apparel & Footwear,3423.5,82.28,79.19
+2022-03,Consumer Durables & Electronics,4179.8,94.76,91.2
+2022-03,"Jewellery, Watches & Luxury",3260.3,74.31,71.52
+2022-03,Medicines & Cosmetics,1924.3,66.42,63.93
+2022-03,All Retail Outlets,26433.2,81.56,78.5
+2022-04,Supermarkets,4750.8,97.72,93.92
+2022-04,"Food, Alcohol & Tobacco",2966.6,82.31,79.11
+2022-04,Department Stores,2192.6,64.93,62.4
+2022-04,Apparel & Footwear,3615.4,87.02,83.63
+2022-04,Consumer Durables & Electronics,3944.0,89.54,86.05
+2022-04,"Jewellery, Watches & Luxury",3244.8,74.06,71.18
+2022-04,Medicines & Cosmetics,2003.3,69.25,66.55
+2022-04,All Retail Outlets,27033.8,83.53,80.28
+2022-05,Supermarkets,4658.0,95.96,92.09
+2022-05,"Food, Alcohol & Tobacco",2904.4,80.7,77.45
+2022-05,Department Stores,2203.5,65.34,62.71
+2022-05,Apparel & Footwear,3559.3,85.79,82.33
+2022-05,Consumer Durables & Electronics,4408.1,100.22,96.18
+2022-05,"Jewellery, Watches & Luxury",3150.4,72.0,69.1
+2022-05,Medicines & Cosmetics,2018.2,69.86,67.04
+2022-05,All Retail Outlets,27253.3,84.73,81.31
+2022-06,Supermarkets,4491.4,92.66,88.8
+2022-06,"Food, Alcohol & Tobacco",3112.5,86.61,83.0
+2022-06,Department Stores,2149.4,63.83,61.17
+2022-06,Apparel & Footwear,3493.4,84.33,80.81
+2022-06,Consumer Durables & Electronics,4275.0,97.33,93.27
+2022-06,"Jewellery, Watches & Luxury",3282.8,75.14,72.01
+2022-06,Medicines & Cosmetics,1923.0,66.66,63.88
+2022-06,All Retail Outlets,27045.7,83.97,80.47
+2022-07,Supermarkets,4823.6,99.65,95.36
+2022-07,"Food, Alcohol & Tobacco",2947.2,82.13,78.59
+2022-07,Department Stores,2239.4,66.61,63.74
+2022-07,Apparel & Footwear,3399.0,82.17,78.63
+2022-07,Consumer Durables & Electronics,4239.0,96.65,92.49
+2022-07,"Jewellery, Watches & Luxury",3331.8,76.37,73.08
+2022-07,Medicines & Cosmetics,1914.6,66.47,63.61
+2022-07,All Retail Outlets,27244.6,84.85,81.2
+2022-08,Supermarkets,4689.2,97.02,92.71
+2022-08,"Food, Alcohol & Tobacco",2966.3,82.78,79.1
+2022-08,Department Stores,2225.9,66.3,63.35
+2022-08,Apparel & Footwear,3438.2,83.23,79.53
+2022-08,Consumer Durables & Electronics,4391.0,100.25,95.8
+2022-08,"Jewellery, Watches & Luxury",3074.2,70.57,67.43
+2022-08,Medicines & Cosmetics,1902.6,66.15,63.21
+2022-08,All Retail Outlets,26998.0,84.5,80.75
+2022-09,Supermarkets,4624.9,95.83,91.44
+2022-09,"Food, Alcohol & Tobacco",2910.8,81.35,77.62
+2022-09,Department Stores,2314.6,69.04,65.88
+2022-09,Apparel & Footwear,3537.8,85.77,81.84
+2022-09,Consumer Durables & Electronics,4514.6,103.23,98.5
+2022-09,"Jewellery, Watches & Luxury",3233.4,74.33,70.93
+2022-09,Medicines & Cosmetics,2002.7,69.72,66.53
+2022-09,All Retail Outlets,27535.2,85.97,82.03
+2022-10,Supermarkets,4655.1,96.59,92.03
+2022-10,"Food, Alcohol & Tobacco",3026.2,84.69,80.7
+2022-10,Department Stores,2312.3,69.07,65.81
+2022-10,Apparel & Footwear,3804.7,92.37,88.01
+2022-10,Consumer Durables & Electronics,4431.5,101.48,96.69
+2022-10,"Jewellery, Watches & Luxury",3326.0,76.57,72.96
+2022-10,Medicines & Cosmetics,1905.1,66.42,63.29
+2022-10,All Retail Outlets,27918.5,87.3,83.18
+2022-11,Supermarkets,5074.4,105.44,100.32
+2022-11,"Food, Alcohol & Tobacco",2991.4,83.84,79.77
+2022-11,Department Stores,2394.7,71.64,68.16
+2022-11,Apparel & Footwear,3746.7,91.09,86.67
+2022-11,Consumer Durables & Electronics,4383.3,100.52,95.64
+2022-11,"Jewellery, Watches & Luxury",3269.7,75.38,71.72
+2022-11,Medicines & Cosmetics,2125.9,74.22,70.62
+2022-11,All Retail Outlets,28543.5,89.37,85.03
+2022-12,Supermarkets,5081.1,105.72,100.45
+2022-12,"Food, Alcohol & Tobacco",3260.1,91.5,86.94
+2022-12,Department Stores,2433.5,72.9,69.26
+2022-12,Apparel & Footwear,3614.0,87.99,83.6
+2022-12,Consumer Durables & Electronics,4629.4,106.31,101.01
+2022-12,"Jewellery, Watches & Luxury",3607.0,83.27,79.12
+2022-12,Medicines & Cosmetics,2037.8,71.25,67.7
+2022-12,All Retail Outlets,29348.9,91.99,87.4
+2023-01,Supermarkets,4757.4,99.13,94.05
+2023-01,"Food, Alcohol & Tobacco",3150.6,88.56,84.02
+2023-01,Department Stores,2500.4,75.0,71.16
+2023-01,Apparel & Footwear,3991.6,97.33,92.34
+2023-01,Consumer Durables & Electronics,4788.1,110.11,104.47
+2023-01,"Jewellery, Watches & Luxury",3391.6,78.42,74.4
+2023-01,Medicines & Cosmetics,2328.1,81.52,77.34
+2023-01,All Retail Outlets,29640.3,92.72,87.97
+2023-02,Supermarkets,5582.0,116.48,110.36
+2023-02,"Food, Alcohol & Tobacco",3987.4,112.23,106.33
+2023-02,Department Stores,2773.7,83.32,78.94
+2023-02,Apparel & Footwear,4232.3,103.33,97.9
+2023-02,Consumer Durables & Electronics,5423.3,124.9,118.33
+2023-02,"Jewellery, Watches & Luxury",3974.0,92.01,87.17
+2023-02,Medicines & Cosmetics,2598.4,91.11,86.32
+2023-02,All Retail Outlets,33999.6,106.61,101.0
+2023-03,Supermarkets,4940.7,103.25,97.68
+2023-03,"Food, Alcohol & Tobacco",3627.3,102.24,96.73
+2023-03,Department Stores,2687.8,80.86,76.5
+2023-03,Apparel & Footwear,4085.9,99.91,94.52
+2023-03,Consumer Durables & Electronics,4873.0,112.38,106.32
+2023-03,"Jewellery, Watches & Luxury",4213.3,97.69,92.42
+2023-03,Medicines & Cosmetics,2715.9,95.36,90.22
+2023-03,All Retail Outlets,32301.2,100.38,94.97
+2023-04,Supermarkets,4537.0,94.95,89.7
+2023-04,"Food, Alcohol & Tobacco",3572.9,100.85,95.28
+2023-04,Department Stores,2542.6,76.6,72.37
+2023-04,Apparel & Footwear,4148.0,101.56,95.95
+2023-04,Consumer Durables & Electronics,4852.2,112.06,105.87
+2023-04,"Jewellery, Watches & Luxury",4432.4,102.92,97.23
+2023-04,Medicines & Cosmetics,2784.4,97.91,92.5
+2023-04,All Retail Outlets,31974.7,99.73,94.22
+2023-05,Supermarkets,4456.5,93.4,88.11
+2023-05,"Food, Alcohol & Tobacco",3508.4,99.17,93.56
+2023-05,Department Stores,2565.1,77.39,73.01
+2023-05,Apparel & Footwear,4205.2,103.12,97.28
+2023-05,Consumer Durables & Electronics,4856.0,112.31,105.95
+2023-05,"Jewellery, Watches & Luxury",4275.8,99.42,93.79
+2023-05,Medicines & Cosmetics,2736.4,96.35,90.9
+2023-05,All Retail Outlets,31658.0,98.88,93.28
+2023-06,Supermarkets,4288.0,89.98,84.77
+2023-06,"Food, Alcohol & Tobacco",3332.3,94.32,88.86
+2023-06,Department Stores,2465.0,74.47,70.16
+2023-06,Apparel & Footwear,3694.3,90.72,85.46
+2023-06,Consumer Durables & Electronics,4648.3,107.66,101.42
+2023-06,"Jewellery, Watches & Luxury",3897.2,90.75,85.49
+2023-06,Medicines & Cosmetics,2549.7,89.91,84.7
+2023-06,All Retail Outlets,29601.0,92.55,87.19
+2023-07,Supermarkets,4173.2,87.71,82.51
+2023-07,"Food, Alcohol & Tobacco",3157.1,89.49,84.19
+2023-07,Department Stores,2318.1,70.14,65.98
+2023-07,Apparel & Footwear,3719.2,91.46,86.04
+2023-07,Consumer Durables & Electronics,4677.0,108.47,102.04
+2023-07,"Jewellery, Watches & Luxury",4014.6,93.61,88.06
+2023-07,Medicines & Cosmetics,2538.3,89.63,84.32
+2023-07,All Retail Outlets,29271.0,91.96,86.51
+2023-08,Supermarkets,4483.6,94.36,88.64
+2023-08,"Food, Alcohol & Tobacco",3543.3,100.58,94.49
+2023-08,Department Stores,2587.3,78.39,73.64
+2023-08,Apparel & Footwear,4081.1,100.5,94.41
+2023-08,Consumer Durables & Electronics,4920.1,114.27,107.35
+2023-08,"Jewellery, Watches & Luxury",4367.0,101.97,95.79
+2023-08,Medicines & Cosmetics,2839.2,100.4,94.32
+2023-08,All Retail Outlets,31917.7,100.11,94.04
+2023-09,Supermarkets,4040.7,85.15,79.88
+2023-09,"Food, Alcohol & Tobacco",3083.5,87.66,82.23
+2023-09,Department Stores,2290.9,69.5,65.2
+2023-09,Apparel & Footwear,3367.9,83.05,77.91
+2023-09,Consumer Durables & Electronics,4500.9,104.68,98.2
+2023-09,"Jewellery, Watches & Luxury",4024.3,94.11,88.28
+2023-09,Medicines & Cosmetics,2546.6,90.18,84.6
+2023-09,All Retail Outlets,28387.2,89.41,83.87
+2023-10,Supermarkets,3909.4,82.51,77.29
+2023-10,"Food, Alcohol & Tobacco",3088.9,87.93,82.37
+2023-10,Department Stores,2311.5,70.23,65.79
+2023-10,Apparel & Footwear,3679.5,90.87,85.12
+2023-10,Consumer Durables & Electronics,4718.8,109.91,102.96
+2023-10,"Jewellery, Watches & Luxury",4381.6,102.6,96.11
+2023-10,Medicines & Cosmetics,2790.5,98.96,92.7
+2023-10,All Retail Outlets,29607.4,93.85,87.92
+2023-11,Supermarkets,4759.4,100.58,94.09
+2023-11,"Food, Alcohol & Tobacco",3812.6,108.69,101.67
+2023-11,Department Stores,2860.0,87.02,81.4
+2023-11,Apparel & Footwear,4439.6,109.79,102.7
+2023-11,Consumer Durables & Electronics,5378.4,125.45,117.35
+2023-11,"Jewellery, Watches & Luxury",4804.0,112.65,105.38
+2023-11,Medicines & Cosmetics,3098.5,110.03,102.93
+2023-11,All Retail Outlets,34691.5,109.29,102.24
+2023-12,Supermarkets,4420.3,93.55,87.39
+2023-12,"Food, Alcohol & Tobacco",3750.4,107.06,100.01
+2023-12,Department Stores,3186.1,97.07,90.68
+2023-12,Apparel & Footwear,4880.5,120.86,112.9
+2023-12,Consumer Durables & Electronics,5705.6,133.27,124.49
+2023-12,"Jewellery, Watches & Luxury",5570.1,130.79,122.18
+2023-12,Medicines & Cosmetics,3421.2,121.66,113.65
+2023-12,All Retail Outlets,36811.7,117.01,109.3
+2024-01,Supermarkets,5076.1,107.59,100.36
+2024-01,"Food, Alcohol & Tobacco",3932.7,112.42,104.87
+2024-01,Department Stores,3027.5,92.37,86.17
+2024-01,Apparel & Footwear,4627.6,114.76,107.05
+2024-01,Consumer Durables & Electronics,5527.6,129.28,120.6
+2024-01,"Jewellery, Watches & Luxury",5283.9,124.24,115.9
+2024-01,Medicines & Cosmetics,3274.9,116.62,108.79
+2024-01,All Retail Outlets,36592.9,115.51,107.75
+2024-02,Supermarkets,4665.9,99.03,92.25
+2024-02,"Food, Alcohol & Tobacco",3585.7,102.65,95.62
+2024-02,Department Stores,2781.3,84.98,79.16
+2024-02,Apparel & Footwear,4551.6,113.03,105.29
+2024-02,Consumer Durables & Electronics,5206.4,121.95,113.6
+2024-02,"Jewellery, Watches & Luxury",5181.7,122.01,113.66
+2024-02,Medicines & Cosmetics,3208.4,114.41,106.58
+2024-02,All Retail Outlets,34725.4,110.18,102.64
+2024-03,Supermarkets,4336.3,92.16,85.73
+2024-03,"Food, Alcohol & Tobacco",3292.3,94.37,87.79
+2024-03,Department Stores,2511.6,76.84,71.48
+2024-03,Apparel & Footwear,4060.9,100.99,93.94
+2024-03,Consumer Durables & Electronics,4936.6,115.79,107.71
+2024-03,"Jewellery, Watches & Luxury",4399.5,103.74,96.5
+2024-03,Medicines & Cosmetics,2833.6,101.19,94.13
+2024-03,All Retail Outlets,31381.3,99.66,92.71
+2024-04,Supermarkets,4330.9,92.17,85.62
+2024-04,"Food, Alcohol & Tobacco",3526.9,101.24,94.05
+2024-04,Department Stores,2643.0,80.97,75.22
+2024-04,Apparel & Footwear,4082.4,101.66,94.44
+2024-04,Consumer Durables & Electronics,5008.1,117.63,109.27
+2024-04,"Jewellery, Watches & Luxury",4483.4,105.87,98.35
+2024-04,Medicines & Cosmetics,2908.9,104.02,96.63
+2024-04,All Retail Outlets,32110.5,101.98,94.73
+2024-05,Supermarkets,4279.9,91.21,84.61
+2024-05,"Food, Alcohol & Tobacco",3454.6,99.31,92.12
+2024-05,Department Stores,2570.3,78.86,73.15
+2024-05,Apparel & Footwear,4283.8,106.82,99.09
+2024-05,Consumer Durables & Electronics,5075.6,119.38,110.74
+2024-05,"Jewellery, Watches & Luxury",4780.9,113.05,104.87
+2024-05,Medicines & Cosmetics,2991.1,107.12,99.37
+2024-05,All Retail Outlets,32649.1,104.26,96.72
+2024-06,Supermarkets,4057.3,86.59,80.21
+2024-06,"Food, Alcohol & Tobacco",3191.9,91.89,85.12
+2024-06,Department Stores,2354.6,72.35,67.02
+2024-06,Apparel & Footwear,3711.2,92.68,85.85
+2024-06,Consumer Durables & Electronics,4672.1,110.04,101.94
+2024-06,"Jewellery, Watches & Luxury",4064.4,96.25,89.16
+2024-06,Medicines & Cosmetics,2593.7,93.01,86.16
+2024-06,All Retail Outlets,29327.8,93.55,86.66
+2024-07,Supermarkets,4308.2,92.07,85.17
+2024-07,"Food, Alcohol & Tobacco",3319.6,95.69,88.52
+2024-07,Department Stores,2500.3,76.92,71.16
+2024-07,Apparel & Footwear,3913.6,97.86,90.53
+2024-07,Consumer Durables & Electronics,4697.0,110.78,102.48
+2024-07,"Jewellery, Watches & Luxury",4290.5,101.73,94.11
+2024-07,Medicines & Cosmetics,2666.9,95.78,88.6
+2024-07,All Retail Outlets,30578.4,97.37,90.07
+2024-08,Supermarkets,4235.6,90.65,83.74
+2024-08,"Food, Alcohol & Tobacco",3499.7,101.03,93.33
+2024-08,Department Stores,2670.4,82.27,76.0
+2024-08,Apparel & Footwear,4179.0,104.65,96.67
+2024-08,Consumer Durables & Electronics,4890.5,115.5,106.7
+2024-08,"Jewellery, Watches & Luxury",4627.6,109.88,101.51
+2024-08,Medicines & Cosmetics,2901.2,104.33,96.38
+2024-08,All Retail Outlets,32134.8,102.6,94.78
+2024-09,Supermarkets,4109.7,88.08,81.25
+2024-09,"Food, Alcohol & Tobacco",3125.5,90.35,83.35
+2024-09,Department Stores,2371.7,73.17,67.5
+2024-09,Apparel & Footwear,3562.8,89.34,82.42
+2024-09,Consumer Durables & Electronics,4469.3,105.7,97.51
+2024-09,"Jewellery, Watches & Luxury",4058.7,96.51,89.03
+2024-09,Medicines & Cosmetics,2528.3,91.05,83.99
+2024-09,All Retail Outlets,28828.9,92.07,84.94
+2024-10,Supermarkets,4491.3,96.38,88.79
+2024-10,"Food, Alcohol & Tobacco",3462.8,100.24,92.34
+2024-10,Department Stores,2767.3,85.49,78.76
+2024-10,Apparel & Footwear,4520.8,113.52,104.58
+2024-10,Consumer Durables & Electronics,5212.9,123.46,113.74
+2024-10,"Jewellery, Watches & Luxury",5194.9,123.69,113.95
+2024-10,Medicines & Cosmetics,3302.2,119.08,109.7
+2024-10,All Retail Outlets,34453.1,110.84,102.11
+2024-11,Supermarkets,4328.1,93.01,85.57
+2024-11,"Food, Alcohol & Tobacco",3354.8,97.24,89.46
+2024-11,Department Stores,2481.1,76.76,70.62
+2024-11,Apparel & Footwear,3826.1,96.21,88.51
+2024-11,Consumer Durables & Electronics,4934.4,117.03,107.66
+2024-11,"Jewellery, Watches & Luxury",4428.2,105.59,97.14
+2024-11,Medicines & Cosmetics,2802.8,101.21,93.11
+2024-11,All Retail Outlets,31125.0,100.03,92.02
+2024-12,Supermarkets,4435.4,95.45,87.69
+2024-12,"Food, Alcohol & Tobacco",3863.1,112.14,103.02
+2024-12,Department Stores,3150.3,97.59,89.66
+2024-12,Apparel & Footwear,5117.3,128.86,118.38
+2024-12,Consumer Durables & Electronics,5623.4,133.55,122.69
+2024-12,"Jewellery, Watches & Luxury",5726.5,136.73,125.61
+2024-12,Medicines & Cosmetics,3466.0,125.33,115.14
+2024-12,All Retail Outlets,37344.6,120.82,111.0
+2025-01,Supermarkets,5087.5,109.63,100.58
+2025-01,"Food, Alcohol & Tobacco",3846.5,111.8,102.57
+2025-01,Department Stores,2984.5,92.58,84.94
+2025-01,Apparel & Footwear,4955.9,124.96,114.64
+2025-01,Consumer Durables & Electronics,5938.9,141.24,129.58
+2025-01,"Jewellery, Watches & Luxury",5816.8,139.08,127.6
+2025-01,Medicines & Cosmetics,3617.7,131.0,120.18
+2025-01,All Retail Outlets,38374.9,124.19,113.94
+2025-02,Supermarkets,4621.0,99.72,91.36
+2025-02,"Food, Alcohol & Tobacco",3784.0,110.14,100.91
+2025-02,Department Stores,2749.0,85.4,78.24
+2025-02,Apparel & Footwear,4494.8,113.49,103.98
+2025-02,Consumer Durables & Electronics,5176.7,123.28,112.95
+2025-02,"Jewellery, Watches & Luxury",4919.9,117.79,107.92
+2025-02,Medicines & Cosmetics,3183.7,115.44,105.76
+2025-02,All Retail Outlets,34425.6,110.89,101.59
+2025-03,Supermarkets,4320.8,93.36,85.42
+2025-03,"Food, Alcohol & Tobacco",3469.1,101.11,92.51
+2025-03,Department Stores,2677.9,83.31,76.22
+2025-03,Apparel & Footwear,4296.6,108.63,99.39
+2025-03,Consumer Durables & Electronics,5161.1,123.08,112.61
+2025-03,"Jewellery, Watches & Luxury",4802.1,115.14,105.34
+2025-03,Medicines & Cosmetics,3045.6,110.59,101.18
+2025-03,All Retail Outlets,33050.1,106.9,97.8
+2025-04,Supermarkets,4256.0,92.09,84.14
+2025-04,"Food, Alcohol & Tobacco",3463.5,101.09,92.36
+2025-04,Department Stores,2524.2,78.63,71.84
+2025-04,Apparel & Footwear,4153.3,105.16,96.08
+2025-04,Consumer Durables & Electronics,4928.6,117.69,107.53
+2025-04,"Jewellery, Watches & Luxury",4461.8,107.12,97.87
+2025-04,Medicines & Cosmetics,2939.1,106.87,97.64
+2025-04,All Retail Outlets,31804.5,102.87,93.99
+2025-05,Supermarkets,4284.4,92.83,84.7
+2025-05,"Food, Alcohol & Tobacco",3543.7,103.57,94.5
+2025-05,Department Stores,2645.1,82.51,75.28
+2025-05,Apparel & Footwear,4245.0,107.63,98.2
+2025-05,Consumer Durables & Electronics,5037.2,120.45,109.9
+2025-05,"Jewellery, Watches & Luxury",4815.9,115.78,105.64
+2025-05,Medicines & Cosmetics,3130.4,113.97,103.99
+2025-05,All Retail Outlets,32965.0,106.89,97.53
+2025-06,Supermarkets,4040.5,87.67,79.88
+2025-06,"Food, Alcohol & Tobacco",3253.8,95.23,86.77
+2025-06,Department Stores,2459.6,76.84,70.01
+2025-06,Apparel & Footwear,3834.9,97.36,88.71
+2025-06,Consumer Durables & Electronics,4636.0,111.01,101.15
+2025-06,"Jewellery, Watches & Luxury",4373.8,105.29,95.94
+2025-06,Medicines & Cosmetics,2808.0,102.37,93.28
+2025-06,All Retail Outlets,30233.9,97.97,89.27
+2025-07,Supermarkets,3908.5,84.92,77.27
+2025-07,"Food, Alcohol & Tobacco",2966.5,86.94,79.11
+2025-07,Department Stores,2267.2,70.92,64.53
+2025-07,Apparel & Footwear,3420.6,86.96,79.13
+2025-07,Consumer Durables & Electronics,4573.5,109.67,99.79
+2025-07,"Jewellery, Watches & Luxury",4044.1,97.49,88.71
+2025-07,Medicines & Cosmetics,2697.9,98.5,89.63
+2025-07,All Retail Outlets,28415.2,92.54,84.2
+2025-08,Supermarkets,3999.2,87.02,79.07
+2025-08,"Food, Alcohol & Tobacco",3213.1,94.29,85.68
+2025-08,Department Stores,2352.8,73.69,66.96
+2025-08,Apparel & Footwear,3764.7,95.84,87.09
+2025-08,Consumer Durables & Electronics,4808.6,115.45,104.91
+2025-08,"Jewellery, Watches & Luxury",4369.8,105.48,95.85
+2025-08,Medicines & Cosmetics,2809.1,102.7,93.32
+2025-08,All Retail Outlets,30127.6,98.34,89.36
+2025-09,Supermarkets,4052.7,88.29,80.12
+2025-09,"Food, Alcohol & Tobacco",3182.7,93.53,84.87
+2025-09,Department Stores,2439.3,76.51,69.43
+2025-09,Apparel & Footwear,3784.3,96.47,87.54
+2025-09,Consumer Durables & Electronics,4727.0,113.65,103.13
+2025-09,"Jewellery, Watches & Luxury",4417.6,106.78,96.9
+2025-09,Medicines & Cosmetics,2813.8,103.0,93.47
+2025-09,All Retail Outlets,30246.7,98.6,89.47
+2025-10,Supermarkets,4394.4,95.87,86.88
+2025-10,"Food, Alcohol & Tobacco",3512.9,103.38,93.68
+2025-10,Department Stores,2743.7,86.17,78.09
+2025-10,Apparel & Footwear,4652.4,118.76,107.62
+2025-10,Consumer Durables & Electronics,5079.1,122.29,110.82
+2025-10,"Jewellery, Watches & Luxury",5538.5,134.06,121.49
+2025-10,Medicines & Cosmetics,3390.2,124.28,112.62
+2025-10,All Retail Outlets,34880.3,114.58,103.83
+2025-11,Supermarkets,4642.8,101.43,91.79
+2025-11,"Food, Alcohol & Tobacco",3773.0,111.17,100.61
+2025-11,Department Stores,2843.0,89.42,80.92
+2025-11,Apparel & Footwear,4549.5,116.29,105.24
+2025-11,Consumer Durables & Electronics,5222.2,125.9,113.94
+2025-11,"Jewellery, Watches & Luxury",5083.7,123.22,111.51
+2025-11,Medicines & Cosmetics,3177.9,116.65,105.57
+2025-11,All Retail Outlets,34857.6,113.63,102.83
+2025-12,Supermarkets,4467.6,97.74,88.33
+2025-12,"Food, Alcohol & Tobacco",3809.7,112.41,101.59
+2025-12,Department Stores,3112.0,98.0,88.57
+2025-12,Apparel & Footwear,4868.8,124.63,112.63
+2025-12,Consumer Durables & Electronics,5429.1,131.06,118.45
+2025-12,"Jewellery, Watches & Luxury",5845.1,141.88,128.22
+2025-12,Medicines & Cosmetics,3396.7,124.86,112.84
+2025-12,All Retail Outlets,36805.5,120.97,109.33
+2026-01,Supermarkets,4725.1,103.51,93.42
+2026-01,"Food, Alcohol & Tobacco",3945.0,116.56,105.2
+2026-01,Department Stores,2888.5,91.09,82.21
+2026-01,Apparel & Footwear,4851.7,124.35,112.23
+2026-01,Consumer Durables & Electronics,5722.2,138.33,124.85
+2026-01,"Jewellery, Watches & Luxury",5529.4,134.39,121.29
+2026-01,Medicines & Cosmetics,3574.5,131.58,118.75
+2026-01,All Retail Outlets,37171.3,122.3,110.38
+2026-02,Supermarkets,4720.9,103.55,93.33
+2026-02,"Food, Alcohol & Tobacco",3804.4,112.56,101.45
+2026-02,Department Stores,2821.5,89.09,80.3
+2026-02,Apparel & Footwear,4807.3,123.38,111.2
+2026-02,Consumer Durables & Electronics,5310.5,128.56,115.87
+2026-02,"Jewellery, Watches & Luxury",5574.7,135.67,122.28
+2026-02,Medicines & Cosmetics,3452.2,127.24,114.68
+2026-02,All Retail Outlets,36284.9,119.37,107.59
+2026-03,Supermarkets,4357.3,95.7,86.14
+2026-03,"Food, Alcohol & Tobacco",3291.6,97.52,87.78
+2026-03,Department Stores,2604.2,82.35,74.12
+2026-03,Apparel & Footwear,4120.0,105.89,95.31
+2026-03,Consumer Durables & Electronics,5120.4,124.12,111.72
+2026-03,"Jewellery, Watches & Luxury",4888.1,119.12,107.22
+2026-03,Medicines & Cosmetics,3049.0,112.53,101.29
+2026-03,All Retail Outlets,32642.4,107.53,96.79
+2026-04,Supermarkets,4215.3,92.72,83.34
+2026-04,"Food, Alcohol & Tobacco",3248.4,96.36,86.62
+2026-04,Department Stores,2432.8,77.03,69.24
+2026-04,Apparel & Footwear,4021.5,103.5,93.03
+2026-04,Consumer Durables & Electronics,4868.8,118.18,106.23
+2026-04,"Jewellery, Watches & Luxury",4477.7,109.27,98.22
+2026-04,Medicines & Cosmetics,2852.7,105.43,94.77
+2026-04,All Retail Outlets,31079.5,102.34,91.99
+2026-05,Supermarkets,4151.8,91.44,82.08
+2026-05,"Food, Alcohol & Tobacco",3444.5,102.32,91.85
+2026-05,Department Stores,2518.5,79.85,71.68
+2026-05,Apparel & Footwear,4300.8,110.83,99.49
+2026-05,Consumer Durables & Electronics,4989.3,121.27,108.86
+2026-05,"Jewellery, Watches & Luxury",4984.9,121.82,109.35
+2026-05,Medicines & Cosmetics,3155.8,116.79,104.84
+2026-05,All Retail Outlets,32779.3,108.57,97.46
+2026-06,Supermarkets,3999.3,88.2,79.07
+2026-06,"Food, Alcohol & Tobacco",3177.5,94.52,84.73
+2026-06,Department Stores,2407.2,76.42,68.51
+2026-06,Apparel & Footwear,3770.5,97.29,87.22
+2026-06,Consumer Durables & Electronics,4534.2,110.36,98.93
+2026-06,"Jewellery, Watches & Luxury",4193.9,102.61,91.99
+2026-06,Medicines & Cosmetics,2726.0,101.02,90.56
+2026-06,All Retail Outlets,29522.2,97.15,87.09
+2026-07,Supermarkets,4082.2,90.15,80.71
+2026-07,"Food, Alcohol & Tobacco",3170.6,94.44,84.55
+2026-07,Department Stores,2363.4,75.14,67.27
+2026-07,Apparel & Footwear,3724.5,96.24,86.16
+2026-07,Consumer Durables & Electronics,4670.7,113.83,101.91
+2026-07,"Jewellery, Watches & Luxury",4250.1,104.14,93.23
+2026-07,Medicines & Cosmetics,2760.5,102.44,91.71
+2026-07,All Retail Outlets,29776.2,98.34,88.04
+2026-08,Supermarkets,4149.2,91.75,82.03
+2026-08,"Food, Alcohol & Tobacco",3180.7,94.87,84.82
+2026-08,Department Stores,2385.2,75.93,67.89
+2026-08,Apparel & Footwear,3775.0,97.67,87.32
+2026-08,Consumer Durables & Electronics,4873.6,118.93,106.33
+2026-08,"Jewellery, Watches & Luxury",4288.6,105.22,94.07
+2026-08,Medicines & Cosmetics,2785.1,103.48,92.52
+2026-08,All Retail Outlets,30270.5,100.3,89.67
+2026-09,Supermarkets,4039.0,89.43,79.85
+2026-09,"Food, Alcohol & Tobacco",3206.7,95.77,85.51
+2026-09,Department Stores,2405.1,76.66,68.45
+2026-09,Apparel & Footwear,3958.1,102.55,91.56
+2026-09,Consumer Durables & Electronics,4793.8,117.14,104.59
+2026-09,"Jewellery, Watches & Luxury",4463.0,109.65,97.9
+2026-09,Medicines & Cosmetics,2861.8,106.48,95.07
+2026-09,All Retail Outlets,30615.7,101.62,90.73
+2026-10,Supermarkets,4338.3,96.19,85.77
+2026-10,"Food, Alcohol & Tobacco",3508.3,104.92,93.55
+2026-10,Department Stores,2640.2,84.27,75.14
+2026-10,Apparel & Footwear,4514.1,117.11,104.42
+2026-10,Consumer Durables & Electronics,5140.4,125.78,112.15
+2026-10,"Jewellery, Watches & Luxury",5345.3,131.5,117.25
+2026-10,Medicines & Cosmetics,3442.2,128.24,114.35
+2026-10,All Retail Outlets,34425.3,115.02,102.56
+2026-11,Supermarkets,4332.3,96.18,85.65
+2026-11,"Food, Alcohol & Tobacco",3632.1,108.77,96.86
+2026-11,Department Stores,2728.5,87.21,77.66
+2026-11,Apparel & Footwear,4602.0,119.55,106.46
+2026-11,Consumer Durables & Electronics,5175.5,126.81,112.92
+2026-11,"Jewellery, Watches & Luxury",5086.5,125.3,111.58
+2026-11,Medicines & Cosmetics,3279.9,122.36,108.96
+2026-11,All Retail Outlets,34315.8,114.27,101.75

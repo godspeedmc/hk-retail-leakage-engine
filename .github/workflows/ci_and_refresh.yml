@@ -2,7 +2,7 @@ name: CI & Live HK Open Data Refresh
 
 on:
   push:
-    branches: [main]
+    branches: [main, "feat/**"]
   pull_request:
     branches: [main]
   schedule:
