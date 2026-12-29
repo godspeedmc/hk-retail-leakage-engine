@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HK Cross-Border Flow &amp; Retail Leakage Engine</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --card: #ffffff;
+      --sidebar: #f1f5f9;
+      --border: #e2e8f0;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --success: #10b981;
+      --warning: #d97706;
+      --error: #ef4444;
+      --chart-1: #2563eb;
+      --chart-2: #10b981;
+      --chart-3: #f59e0b;
+      --chart-4: #8b5cf6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1120;
+        --card: #111827;
+        --sidebar: #0f172a;
+        --border: #1f2937;
+        --card-border: #1f2937;
+        --foreground: #f8fafc;
+        --muted-foreground: #94a3b8;
+        --primary: #3b82f6;
+        --primary-foreground: #ffffff;
+        --success: #34d399;
+        --warning: #fbbf24;
+        --error: #f87171;
+        --chart-1: #60a5fa;
+        --chart-2: #34d399;
+        --chart-3: #fbbf24;
+        --chart-4: #a78bfa;
+      }
+    }
+    svg { display: block; width: 100%; height: auto; }
+    .tab-btn[aria-selected="true"] {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+    <!-- Top Header & Provenance Bar -->
+    <header class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 pb-4 border-b border-[var(--border)]">
+      <div class="space-y-1 min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <h1 data-i18n="pageTitle" class="text-xl sm:text-2xl font-bold tracking-tight">Hong Kong Cross-Border Flow &amp; Retail Leakage Engine</h1>
+          <span id="modeBadge" data-i18n="modeBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border border-[var(--warning)] text-[var(--warning)] bg-[var(--card)]">
+            Calibrated Demo Snapshot
+          </span>
+        </div>
+        <p id="pageSubtitle" class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+          Interactive portfolio dashboard mirroring <code>app/streamlit_app.py</code> — backed by embedded warehouse marts, 4 daily causal shock studies, 8 category elasticity models, and live What-If simulator math.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5 text-xs shrink-0">
+        <button id="langToggle" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-semibold border border-[var(--primary)] text-[var(--primary)] bg-[var(--card)] hover:bg-[var(--primary)] hover:text-[var(--primary-foreground)] transition-colors">
+          繁體中文
+        </button>
+        <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--card)] p-0.5">
+          <button id="btnPost" data-i18n="btnPost" type="button" class="px-3 py-1.5 rounded-md font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">Post-Reopening (2023–26)</button>
+          <button id="btnFull" data-i18n="btnFull" type="button" class="px-3 py-1.5 rounded-md font-semibold text-[var(--muted-foreground)]">Full History (2018–26)</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Tab Bar -->
+    <nav class="flex gap-1 border-b border-[var(--border)] overflow-x-auto whitespace-nowrap" role="tablist">
+      <button data-i18n="tab1" class="tab-btn px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)]" data-tab="tab1" aria-selected="true" role="tab">1. Executive Brief</button>
+      <button data-i18n="tab2" class="tab-btn px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)]" data-tab="tab2" aria-selected="false" role="tab">2. Border Flow &amp; Checkpoint Radar</button>
+      <button data-i18n="tab3" class="tab-btn px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)]" data-tab="tab3" aria-selected="false" role="tab">3. Causal Shock Lab</button>
+      <button data-i18n="tab4" class="tab-btn px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)]" data-tab="tab4" aria-selected="false" role="tab">4. Store Staffing &amp; Inventory Simulator</button>
+    </nav>
+
+    <!-- TAB 1: EXECUTIVE BRIEF -->
+    <section id="tab1" class="tab-panel active space-y-5">
+      <div id="execKpis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 data-i18n="retailChartTitle" class="text-sm font-semibold">Structural Shift: Monthly Retail Sales vs. 2018–19 Pre-COVID Baseline</h2>
+            <div class="flex flex-wrap gap-3 text-xs text-[var(--muted-foreground)]">
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-[var(--chart-1)] inline-block"></span><span data-i18n="legActual">Actual (HK$M)</span></span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 border-t-2 border-dashed border-[var(--muted-foreground)] inline-block"></span><span data-i18n="legBench">2018–19 Benchmark</span></span>
+            </div>
+          </div>
+          <div id="retailShiftChart" class="w-full overflow-x-auto"></div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 data-i18n="quadTitle" class="text-sm font-semibold">Category Vulnerability Quadrant</h2>
+            <div class="flex flex-wrap gap-2.5 text-xs text-[var(--muted-foreground)]">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-[var(--error)] inline-block"></span><span data-i18n="legLocal">Local Mass</span></span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-[var(--warning)] inline-block"></span><span data-i18n="legMixed">Mixed</span></span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-[var(--success)] inline-block"></span><span data-i18n="legTourism">Tourism</span></span>
+            </div>
+          </div>
+          <div id="quadrantChart" class="w-full overflow-x-auto"></div>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] border-l-4 border-l-[var(--primary)] rounded-xl p-4 text-xs sm:text-sm space-y-1">
+        <div data-i18n="insightTitle" class="font-semibold">Key Executive Insight &amp; NCPI Spend Weights</div>
+        <p id="insightBody" class="text-[var(--muted-foreground)]"></p>
+      </div>
+    </section>
+
+    <!-- TAB 2: BORDER FLOW & CHECKPOINT RADAR -->
+    <section id="tab2" class="tab-panel space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 data-i18n="ncpiChartTitle" class="text-sm font-semibold">Daily Spending-Weighted Net Consumption Pressure Index (NCPI) &amp; Rolling Baselines</h2>
+          <div class="flex flex-wrap gap-3 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--success)] inline-block"></span><span data-i18n="legPosNcpi">Positive NCPI</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--error)] inline-block"></span><span data-i18n="legNegNcpi">Negative NCPI</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-[var(--chart-1)] inline-block"></span><span data-i18n="leg7d">7d MA</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-[var(--warning)] inline-block"></span><span data-i18n="leg30d">30d MA</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 border-t-2 border-dashed border-[var(--chart-4)] inline-block"></span><span data-i18n="legIvs">Dec 1, 2024 IVS</span></span>
+          </div>
+        </div>
+        <div id="ncpiChart" class="w-full overflow-x-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
+          <h2 data-i18n="cpTitle" class="text-sm font-semibold">Checkpoint Corridor Share (Post-Reopening Resident Departures)</h2>
+          <div id="checkpointChart" class="w-full overflow-x-auto"></div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
+          <h2 data-i18n="hmTitle" class="text-sm font-semibold">Day-of-Week Northbound Leakage Intensity Heatmap (Avg Daily Departures)</h2>
+          <div id="heatmapBox" class="w-full overflow-x-auto"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CAUSAL SHOCK LAB -->
+    <section id="tab3" class="tab-panel space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div class="space-y-1 flex-1 max-w-xl">
+            <label for="shockSelect" data-i18n="shockLabel" class="block text-xs font-semibold text-[var(--muted-foreground)]">Flagship Hong Kong Causal Shock Case Study</label>
+            <select id="shockSelect" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          </div>
+          <div class="flex flex-wrap gap-3 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-[var(--chart-1)] inline-block"></span><span data-i18n="legShockAct">Actual</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 border-t-2 border-dashed border-[var(--muted-foreground)] inline-block"></span><span data-i18n="legShockCf">Counterfactual</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--muted-foreground)] opacity-30 inline-block"></span><span data-i18n="legShockCi">90% CI</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--error)] opacity-25 inline-block"></span><span data-i18n="legShockWin">Shock Window</span></span>
+          </div>
+        </div>
+
+        <div id="shockKpis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        <p id="shockNarrative" class="text-xs sm:text-sm text-[var(--muted-foreground)]"></p>
+        <div id="shockChart" class="w-full overflow-x-auto"></div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 data-i18n="forestTitle" class="text-sm font-semibold">Monthly Category Elasticity Forest Plot (HAC OLS 90% CI)</h2>
+          <div class="flex flex-wrap gap-3 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[var(--error)] inline-block"></span><span data-i18n="legNbElast">Northbound Leakage Elasticity</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rotate-45 bg-[var(--success)] inline-block"></span><span data-i18n="legVisElast">Inbound Visitor Elasticity</span></span>
+          </div>
+        </div>
+        <div id="forestChart" class="w-full overflow-x-auto"></div>
+        <div class="overflow-x-auto pt-2 border-t border-[var(--border)]">
+          <table id="elastTable" class="w-full text-xs border-collapse"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: STORE STAFFING & INVENTORY SIMULATOR -->
+    <section id="tab4" class="tab-panel">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3.5">
+          <h2 data-i18n="simParamsTitle" class="text-sm font-semibold">Store-Profile What-If Parameters</h2>
+
+          <div class="space-y-1">
+            <label for="simCat" data-i18n="simCatLbl" class="block text-xs font-semibold text-[var(--muted-foreground)]">Retail Category</label>
+            <select id="simCat" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          </div>
+
+          <div class="space-y-1">
+            <label for="simPeriod" data-i18n="simPeriodLbl" class="block text-xs font-semibold text-[var(--muted-foreground)]">Upcoming Period / Calendar Event</label>
+            <select id="simPeriod" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          </div>
+
+          <div class="space-y-1">
+            <label for="simWeather" data-i18n="simWeatherLbl" class="block text-xs font-semibold text-[var(--muted-foreground)]">Forecast Weather Scenario</label>
+            <select id="simWeather" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          </div>
+
+          <div class="space-y-1">
+            <label for="simPolicy" data-i18n="simPolicyLbl" class="block text-xs font-semibold text-[var(--muted-foreground)]">Cross-Border Policy Regime</label>
+            <select id="simPolicy" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]"></select>
+          </div>
+
+          <div class="pt-2 border-t border-[var(--border)] space-y-3">
+            <div class="space-y-1">
+              <label for="simRev" data-i18n="simRevLbl" class="block text-xs font-semibold text-[var(--muted-foreground)]">Baseline Weekly Store Revenue (HK$)</label>
+              <input id="simRev" type="number" value="450000" min="50000" max="20000000" step="25000" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]" />
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs">
+                <label for="simStaff" data-i18n="simStaffLbl" class="font-semibold text-[var(--muted-foreground)]">Baseline Shift Headcount</label>
+                <span id="simStaffVal" class="font-mono font-semibold">12 staff</span>
+              </div>
+              <input id="simStaff" type="range" min="3" max="60" value="12" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs">
+                <label for="simPerish" data-i18n="simPerishLbl" class="font-semibold text-[var(--muted-foreground)]">Perishable SKU Share</label>
+                <span id="simPerishVal" class="font-mono font-semibold">35%</span>
+              </div>
+              <input id="simPerish" type="range" min="0" max="100" value="35" class="w-full accent-[var(--primary)]" />
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-2">
+            <button id="presetEaster" data-i18n="presetEaster" type="button" class="px-2.5 py-1.5 text-xs font-semibold rounded-md border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]">Easter Supermarket</button>
+            <button id="presetGold" data-i18n="presetGold" type="button" class="px-2.5 py-1.5 text-xs font-semibold rounded-md border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]">Golden Week Luxury</button>
+            <button id="presetT8" data-i18n="presetT8" type="button" class="px-2.5 py-1.5 text-xs font-semibold rounded-md border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]">T8+ Typhoon</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-4 min-w-0">
+          <div id="simKpis" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3"></div>
+          <div id="simPlaybook" class="bg-[var(--card)] border border-[var(--border)] border-l-4 border-l-[var(--success)] rounded-xl p-3.5 text-xs sm:text-sm"></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 data-i18n="waterfallTitle" class="text-sm font-semibold">Predicted Sales Variance Decomposition (%)</h2>
+              <button id="downloadCsvBtn" data-i18n="downloadCsv" type="button" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]">
+                Download Scenario CSV
+              </button>
+            </div>
+            <div id="waterfallChart" class="w-full overflow-x-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+<script>
+const DATA = {"data_mode":"calibrated_demo","kpis":{"avg_wknd_nb":315055,"wknd_delta_pct":3.3,"avg_ncpi":2870,"offset_ratio":1.07,"latest_ym":"2026-11","latest_sales":34316,"latest_rec_pct":90.4},"retail":[["2018-01","pre_covid",46049,44840,1.027],["2018-02","pre_covid",41000,40281,1.0179],["2018-03","pre_covid",40314,39579,1.0186],["2018-04","pre_covid",40060,39447,1.0155],["2018-05","pre_covid",40272,39706,1.0142],["2018-06","pre_covid",38791,37819,1.0257],["2018-07","pre_covid",38675,34776,1.1121],["2018-08","pre_covid",39780,35701,1.1143],["2018-09","pre_covid",39885,35948,1.1095],["2018-10","pre_covid",40595,36513,1.1118],["2018-11","pre_covid",41730,37978,1.0988],["2018-12","pre_covid",45090,40557,1.1118],["2019-01","pre_covid",43630,44840,0.973],["2019-02","pre_covid",39561,40281,0.9821],["2019-03","pre_covid",38844,39579,0.9814],["2019-04","pre_covid",38834,39447,0.9845],["2019-05","pre_covid",39140,39706,0.9858],["2019-06","pre_covid",36847,37819,0.9743],["2019-07","pre_covid",30877,34776,0.8879],["2019-08","pre_covid",31622,35701,0.8857],["2019-09","pre_covid",32010,35948,0.8905],["2019-10","pre_covid",32430,36513,0.8882],["2019-11","pre_covid",34225,37978,0.9012],["2019-12","pre_covid",36024,40557,0.8882],["2020-01","covid_closed",29773,44840,0.664],["2020-02","covid_closed",27912,40281,0.6929],["2020-03","covid_closed",27166,39579,0.6864],["2020-04","covid_closed",27273,39447,0.6914],["2020-05","covid_closed",27347,39706,0.6887],["2020-06","covid_closed",27223,37819,0.7198],["2020-07","covid_closed",27577,34776,0.793],["2020-08","covid_closed",26274,35701,0.736],["2020-09","covid_closed",27800,35948,0.7734],["2020-10","covid_closed",26181,36513,0.717],["2020-11","covid_closed",28013,37978,0.7376],["2020-12","covid_closed",28810,40557,0.7104],["2021-01","covid_closed",30210,44840,0.6737],["2021-02","covid_closed",28061,40281,0.6966],["2021-03","covid_closed",26685,39579,0.6742],["2021-04","covid_closed",27434,39447,0.6955],["2021-05","covid_closed",27130,39706,0.6833],["2021-06","covid_closed",27003,37819,0.714],["2021-07","covid_closed",27035,34776,0.7774],["2021-08","covid_closed",27780,35701,0.7781],["2021-09","covid_closed",27438,35948,0.7633],["2021-10","covid_closed",27324,36513,0.7484],["2021-11","covid_closed",27460,37978,0.7231],["2021-12","covid_closed",29314,40557,0.7228],["2022-01","covid_closed",29985,44840,0.6687],["2022-02","covid_closed",27746,40281,0.6888],["2022-03","covid_closed",26433,39579,0.6679],["2022-04","covid_closed",27034,39447,0.6853],["2022-05","covid_closed",27253,39706,0.6864],["2022-06","covid_closed",27046,37819,0.7151],["2022-07","covid_closed",27245,34776,0.7834],["2022-08","covid_closed",26998,35701,0.7562],["2022-09","covid_closed",27535,35948,0.766],["2022-10","covid_closed",27918,36513,0.7646],["2022-11","covid_closed",28544,37978,0.7516],["2022-12","covid_closed",29349,40557,0.7236],["2023-01","covid_closed",29640,44840,0.661],["2023-02","post_reopening",34000,40281,0.8441],["2023-03","post_reopening",32301,39579,0.8161],["2023-04","post_reopening",31975,39447,0.8106],["2023-05","post_reopening",31658,39706,0.7973],["2023-06","post_reopening",29601,37819,0.7827],["2023-07","post_reopening",29271,34776,0.8417],["2023-08","post_reopening",31918,35701,0.894],["2023-09","post_reopening",28387,35948,0.7897],["2023-10","post_reopening",29607,36513,0.8109],["2023-11","post_reopening",34692,37978,0.9135],["2023-12","post_reopening",36812,40557,0.9077],["2024-01","post_reopening",36593,44840,0.8161],["2024-02","post_reopening",34725,40281,0.8621],["2024-03","post_reopening",31381,39579,0.7929],["2024-04","post_reopening",32110,39447,0.814],["2024-05","post_reopening",32649,39706,0.8223],["2024-06","post_reopening",29328,37819,0.7755],["2024-07","post_reopening",30578,34776,0.8793],["2024-08","post_reopening",32135,35701,0.9001],["2024-09","post_reopening",28829,35948,0.802],["2024-10","post_reopening",34453,36513,0.9436],["2024-11","post_reopening",31125,37978,0.8196],["2024-12","post_reopening",37345,40557,0.9208],["2025-01","post_reopening",38375,44840,0.8558],["2025-02","post_reopening",34426,40281,0.8546],["2025-03","post_reopening",33050,39579,0.835],["2025-04","post_reopening",31804,39447,0.8063],["2025-05","post_reopening",32965,39706,0.8302],["2025-06","post_reopening",30234,37819,0.7994],["2025-07","post_reopening",28415,34776,0.8171],["2025-08","post_reopening",30128,35701,0.8439],["2025-09","post_reopening",30247,35948,0.8414],["2025-10","post_reopening",34880,36513,0.9553],["2025-11","post_reopening",34858,37978,0.9178],["2025-12","post_reopening",36806,40557,0.9075],["2026-01","post_reopening",37171,44840,0.829],["2026-02","post_reopening",36285,40281,0.9008],["2026-03","post_reopening",32642,39579,0.8247],["2026-04","post_reopening",31080,39447,0.7879],["2026-05","post_reopening",32779,39706,0.8256],["2026-06","post_reopening",29522,37819,0.7806],["2026-07","post_reopening",29776,34776,0.8562],["2026-08","post_reopening",30270,35701,0.8479],["2026-09","post_reopening",30616,35948,0.8517],["2026-10","post_reopening",34425,36513,0.9428],["2026-11","post_reopening",34316,37978,0.9036]],"ncpi_series":[["2023-02-06",6968,-1433,-2239],["2023-02-11",-26913,-4846,-3147],["2023-02-16",3575,-4807,-2755],["2023-02-21",2377,-4256,-3390],["2023-02-26",-9721,-5230,-4353],["2023-03-03",-9931,-6767,-4151],["2023-03-08",-3057,-7496,-5323],["2023-03-13",894,-6118,-5376],["2023-03-18",-12631,-3742,-6393],["2023-03-23",2932,-3197,-5063],["2023-03-28",-2085,-7501,-5546],["2023-04-02",5024,-2017,-5820],["2023-04-07",-68759,-15495,-7456],["2023-04-12",-2944,-35950,-12003],["2023-04-17",-5696,-12466,-13799],["2023-04-22",-36870,-11793,-16231],["2023-04-27",-484,-11917,-15139],["2023-04-29",-35507,-10757,-16646],["2023-04-30",38204,-4141,-15713],["2023-05-01",25488,-307,-14066],["2023-05-02",39124,6371,-12929],["2023-05-03",30751,11578,-11915],["2023-05-07",-14163,260,-12037],["2023-05-12",-20829,-13016,-7048],["2023-05-17",-5871,-15619,-6979],["2023-05-22",5486,-7662,-6240],["2023-05-27",-78255,-20042,-10207],["2023-06-01",-8055,-23097,-13065],["2023-06-06",1234,-12341,-13470],["2023-06-11",-4916,-12137,-15276],["2023-06-16",-21911,-9781,-13487],["2023-06-21",-4871,-11807,-13977],["2023-06-26",-1275,-13072,-12116],["2023-07-01",-32583,-11278,-13294],["2023-07-06",3722,-7648,-10770],["2023-07-11",5988,-4667,-9363],["2023-07-16",-13422,-8930,-10766],["2023-07-21",-18760,-10069,-9761],["2023-07-26",3208,-8199,-7999],["2023-07-31",-5562,-10046,-8043],["2023-08-05",-34339,-6118,-9330],["2023-08-10",-2656,-8222,-8294],["2023-08-15",3135,-8908,-7816],["2023-08-20",-6490,-8678,-8950],["2023-08-25",-17191,-9126,-8397],["2023-08-30",-3501,-7656,-7414],["2023-09-04",3898,-4285,-6835],["2023-09-09",-61115,-7695,-8497],["2023-09-14",-209,-8854,-6467],["2023-09-19",-512,-3615,-5362],["2023-09-24",10527,-4289,-5969],["2023-09-29",35055,5214,-2777],["2023-09-30",-10879,7613,-3237],["2023-10-01",95659,19775,291],["2023-10-02",42130,25038,2265],["2023-10-03",38277,29810,3542],["2023-10-04",58027,37463,5346],["2023-10-05",62864,45876,7448],["2023-10-06",60881,49566,9141],["2023-10-09",-3204,27485,10474],["2023-10-14",-38517,-4657,9311],["2023-10-19",6591,-2999,11102],["2023-10-24",5859,-11069,9397],["2023-10-29",3884,-4453,6352],["2023-11-03",-18374,-6651,-1539],["2023-11-08",1626,-4090,-5017],["2023-11-13",3965,-7567,-5889],["2023-11-18",-43481,-8780,-8579],["2023-11-23",9195,-6944,-5288],["2023-11-28",-4709,-4051,-5423],["2023-12-03",21280,-5363,-6120],["2023-12-08",-6583,-551,-5028],["2023-12-13",3377,2117,-2794],["2023-12-18",9477,527,-1331],["2023-12-23",-81630,-7482,-3984],["2023-12-28",11305,-13334,-2761],["2024-01-02",3389,-12828,-5348],["2024-01-07",6129,-8727,-8055],["2024-01-12",-12139,-6632,-8915],["2024-01-17",3406,-6548,-9659],["2024-01-22",3553,-7438,-9328],["2024-01-27",-56254,-10308,-11699],["2024-02-01",2038,-10149,-7737],["2024-02-06",-4147,-13682,-9356],["2024-02-10",-15880,-7033,-10543],["2024-02-11",34301,-2052,-8995],["2024-02-12",39664,4695,-6420],["2024-02-13",38828,10834,-5090],["2024-02-14",42149,17287,-3624],["2024-02-15",39660,23771,-2361],["2024-02-16",27642,29481,-1553],["2024-02-17",22183,34918,-971],["2024-02-21",137,10093,467],["2024-02-26",-9443,-11225,487],["2024-03-02",-56929,-15469,-2948],["2024-03-07",-1161,-15923,-128],["2024-03-12",-8714,-14348,-3301],["2024-03-17",-6737,-18528,-13328],["2024-03-22",-29568,-18140,-15220],["2024-03-27",-5762,-21570,-16492],["2024-04-01",-30747,-42250,-22742],["2024-04-06",-17499,-18110,-24219],["2024-04-11",-9393,-9986,-22134],["2024-04-16",-9668,-21637,-22699],["2024-04-21",-18674,-20235,-25084],["2024-04-26",-35455,-18275,-23009],["2024-05-01",72784,-2480,-12977],["2024-05-02",35853,2523,-11482],["2024-05-03",21826,10706,-10508],["2024-05-04",32438,21270,-8961],["2024-05-05",46504,28466,-6840],["2024-05-06",183,29369,-6251],["2024-05-11",-64951,-7548,-8392],["2024-05-16",-3617,-15570,-4821],["2024-05-21",-5291,-15835,-4168],["2024-05-26",-15914,-20709,-7002],["2024-05-31",-24301,-16264,-8655],["2024-06-05",-4792,-16613,-16185],["2024-06-10",-9688,-23990,-17978],["2024-06-15",-67702,-20836,-21200],["2024-06-20",-14006,-19210,-19264],["2024-06-25",-3215,-16188,-17831],["2024-06-30",-22877,-23463,-22151],["2024-07-05",-30548,-26228,-21029],["2024-07-10",-3906,-12913,-17842],["2024-07-15",-4196,-13902,-16735],["2024-07-20",-55659,-14847,-18158],["2024-07-25",-10002,-14386,-15786],["2024-07-30",-2321,-11527,-12567],["2024-08-04",-2622,-12316,-13445],["2024-08-09",-21207,-8195,-12021],["2024-08-14",6146,-5386,-10084],["2024-08-19",-282,-10446,-9713],["2024-08-24",-40484,-10435,-11204],["2024-08-29",-1185,-7923,-8861],["2024-09-03",685,-13383,-9290],["2024-09-08",-15011,-12750,-11838],["2024-09-13",-24250,-13628,-11874],["2024-09-18",3729,-10018,-10739],["2024-09-23",-4768,-14004,-11910],["2024-09-28",-42523,-9646,-14160],["2024-10-01",79654,3031,-8296],["2024-10-02",55848,11677,-6484],["2024-10-03",57880,19536,-4577],["2024-10-04",56440,29538,-2295],["2024-10-05",47292,42369,-549],["2024-10-06",66652,51454,1940],["2024-10-07",62690,60922,5739],["2024-10-08",2439,49892,6321],["2024-10-13",-10877,-14306,1781],["2024-10-18",-17327,-15998,3190],["2024-10-23",3205,-4691,5765],["2024-10-28",1240,-9508,5456],["2024-11-02",-43305,-11262,-3083],["2024-11-07",-7398,-10325,-11111],["2024-11-12",2585,-10313,-7898],["2024-11-17",-5823,-8936,-9786],["2024-11-22",-30096,-9040,-9881],["2024-11-27",2095,-12867,-9382],["2024-12-02",4484,-5831,-8729],["2024-12-07",-39569,411,-9239],["2024-12-12",11469,2741,-4469],["2024-12-17",21361,4331,-2535],["2024-12-22",4388,2144,-2382],["2024-12-27",-1139,-3151,344],["2025-01-01",1025,5944,3064],["2025-01-06",2485,-1954,2354],["2025-01-11",-33920,-1950,-787],["2025-01-16",2851,-1612,213],["2025-01-21",4282,-5867,-788],["2025-01-26",1583,-1025,-2388],["2025-01-28",63235,7364,257],["2025-01-29",66868,15468,2009],["2025-01-30",53897,21941,2898],["2025-01-31",30302,28341,3874],["2025-02-01",4499,33113,3982],["2025-02-02",46855,39580,5774],["2025-02-03",52174,45404,8934],["2025-02-04",62217,45259,10879],["2025-02-05",3994,36277,10929],["2025-02-10",-1606,-1476,9044],["2025-02-15",-40976,-8291,6182],["2025-02-20",-7453,-12233,7231],["2025-02-25",-1581,-11723,5731],["2025-03-02",-7112,-1518,-2378],["2025-03-07",-18593,-5177,-8735],["2025-03-12",6312,-11457,-8248],["2025-03-17",289,-10131,-8755],["2025-03-22",-42827,-9040,-10187],["2025-03-27",370,-8076,-7517],["2025-04-01",-1668,881,-6791],["2025-04-06",-28556,-42236,-16023],["2025-04-11",3274,-24818,-13348],["2025-04-16",1625,-5381,-11998],["2025-04-21",-20319,-43791,-20090],["2025-04-26",-55020,-17560,-22832],["2025-05-01",53060,-5999,-21814],["2025-05-02",55498,5030,-20090],["2025-05-03",-14731,10785,-20125],["2025-05-04",57719,19551,-15002],["2025-05-05",45558,26922,-8034],["2025-05-06",-6328,26353,-7293],["2025-05-11",-14117,-3823,-10103],["2025-05-16",-14757,-11395,-9976],["2025-05-21",-1193,-7798,-925],["2025-05-26",2307,-14134,-1486],["2025-05-31",-45051,-11401,-5027],["2025-06-05",-14071,-14928,-10818],["2025-06-10",-1867,-14388,-11575],["2025-06-15",-2808,-12777,-13417],["2025-06-20",-22955,-13104,-13496],["2025-06-25",-11516,-12639,-12703],["2025-06-30",-8130,-16030,-13701],["2025-07-05",-53927,-15249,-15529],["2025-07-10",-291,-12197,-12881],["2025-07-15",-5778,-12739,-12972],["2025-07-20",-3558,-13658,-14637],["2025-07-25",-24621,-15509,-14365],["2025-07-30",1772,-13245,-12929],["2025-08-04",1660,-11197,-12509],["2025-08-09",-53359,-12258,-14931],["2025-08-14",5608,-10603,-11908],["2025-08-19",-5904,-13393,-12215],["2025-08-24",-3230,-12681,-13187],["2025-08-29",-29075,-13095,-12207],["2025-09-03",-474,-11615,-11334],["2025-09-08",4348,-3704,-9590],["2025-09-13",-43429,-3906,-11350],["2025-09-18",-10369,-8224,-8129],["2025-09-23",12615,-6363,-6527],["2025-09-28",9078,-634,-6157],["2025-10-01",117150,15854,-102],["2025-10-02",72051,24715,2163],["2025-10-03",70548,36712,4530],["2025-10-04",63526,48740,6291],["2025-10-05",91320,60489,10307],["2025-10-06",87935,72908,14299],["2025-10-07",68879,81630,16049],["2025-10-08",64607,74124,18058],["2025-10-13",4318,16958,19168],["2025-10-18",-50548,-2704,17755],["2025-10-23",1001,-1448,20950],["2025-10-28",8468,895,21389],["2025-11-02",-8503,-5300,10657],["2025-11-07",-18526,-8196,-2353],["2025-11-12",-1948,-2174,-1748],["2025-11-17",1319,-152,-745],["2025-11-22",-33587,-1633,-3551],["2025-11-27",-486,-4395,-2801],["2025-12-02",7734,-3918,-1930],["2025-12-07",3692,-1962,-2383],["2025-12-12",-12015,174,-1737],["2025-12-17",17007,5227,-31],["2025-12-22",8283,2,-155],["2025-12-27",-100857,-21985,-6056],["2026-01-01",1450,-14806,-3453],["2026-01-06",8646,203,-3549],["2026-01-11",11752,-2269,-5080],["2026-01-16",-1687,1897,-5409],["2026-01-21",3661,-861,-4911],["2026-01-26",10276,-3312,-761],["2026-01-31",-62317,-9314,-5231],["2026-02-05",7526,-11611,-3730],["2026-02-10",7336,-4787,-4515],["2026-02-15",94187,5737,-4676],["2026-02-16",60300,12989,-1317],["2026-02-17",41645,17890,-54],["2026-02-18",39580,23514,871],["2026-02-19",56869,32168,2503],["2026-02-20",52579,42615,4134],["2026-02-21",61661,58117,5833],["2026-02-22",75865,55500,8878],["2026-02-23",64557,56108,12631],["2026-02-25",-2759,43032,11685],["2026-03-02",4831,-12201,11958],["2026-03-07",-51403,-9308,9401],["2026-03-12",-912,-10819,10753],["2026-03-17",-5099,-13347,6925],["2026-03-22",-9081,-12207,-4191],["2026-03-27",5337,-7088,-10373],["2026-04-01",-6178,-2173,-8597],["2026-04-06",-30650,-54134,-18697],["2026-04-11",-51234,-32457,-23379],["2026-04-16",3955,-15369,-20832],["2026-04-21",-3051,-13435,-21172],["2026-04-26",-2795,-15509,-24601],["2026-05-01",29174,-8168,-23719],["2026-05-02",4969,976,-23871],["2026-05-03",62640,10324,-18169],["2026-05-04",68009,21792,-9710],["2026-05-05",46034,28664,-6514],["2026-05-06",406,30022,-5478],["2026-05-11",7791,-4743,-3244],["2026-05-16",-68131,-8886,-5248],["2026-05-21",-16,-14836,-2791],["2026-05-26",-1182,-17778,-3697],["2026-05-31",-11878,-14964,-7167],["2026-06-05",-31444,-19784,-15451],["2026-06-10",688,-16005,-15223],["2026-06-15",2324,-13426,-15551],["2026-06-20",-120787,-30812,-21988],["2026-06-25",-4345,-33699,-18918],["2026-06-30",-7398,-18479,-19530],["2026-07-05",-6699,-14742,-20149],["2026-07-10",-16660,-10606,-18426],["2026-07-15",-10057,-13717,-18246],["2026-07-20",-2519,-11938,-13674],["2026-07-25",-74982,-19820,-16762],["2026-07-30",1394,-17923,-13325],["2026-08-04",2965,-11235,-12880],["2026-08-09",85,-6661,-13772],["2026-08-14",-17520,-6758,-11459],["2026-08-19",4371,-3842,-9254],["2026-08-24",138,-10672,-7823],["2026-08-29",-41723,-5907,-9086],["2026-09-03",-4065,-7317,-6585],["2026-09-08",5939,-6421,-6223],["2026-09-13",6722,-598,-6579],["2026-09-18",-14474,-3459,-6208],["2026-09-23",-3102,-10590,-5488],["2026-09-28",4748,-4977,-4902],["2026-10-01",101151,10116,-1480],["2026-10-02",55968,20527,514],["2026-10-03",96584,40018,3869],["2026-10-04",130577,57404,9000],["2026-10-05",85322,68914,13553],["2026-10-06",82785,81244,15618],["2026-10-07",72859,89321,17686],["2026-10-08",6006,75729,17689],["2026-10-13",8162,6233,17212],["2026-10-18",-3233,-8519,14718],["2026-10-23",-10650,-9673,17183],["2026-10-28",14025,3829,19506],["2026-11-02",14410,0,9617],["2026-11-07",-51474,-2347,-3785],["2026-11-12",6999,-4627,-1614],["2026-11-17",4894,-4972,-928],["2026-11-22",14455,-6589,-3319],["2026-11-27",-27858,-6294,-4805],["2026-11-30",2079,-5974,-4343]],"checkpoints":[["Lo Wu",24.4],["Lok Ma Chau Spur Line",21.3],["Shenzhen Bay",15.1],["Heung Yuen Wai",9.9],["Express Rail Link West Kowloon",8.9],["Airport",8.6],["Hong Kong-Zhuhai-Macao Bridge",6.9],["Lok Ma Chau",2.5]],"heatmap":{"2023":{"Mon":134329,"Tue":133755,"Wed":136488,"Thu":144512,"Fri":209891,"Sat":317603,"Sun":185186},"2024":{"Mon":164647,"Tue":158492,"Wed":160278,"Thu":167759,"Fri":253853,"Sat":379721,"Sun":218291},"2025":{"Wed":172466,"Thu":184210,"Fri":275586,"Sat":395721,"Sun":230736,"Mon":174064,"Tue":165504},"2026":{"Thu":187729,"Fri":284776,"Sat":414397,"Sun":242735,"Mon":182070,"Tue":175709,"Wed":181793}},"shocks":[{"shock_id":"easter_ching_ming_exodus","title":"Easter & Ching Ming 4-Day Resident Exodus (2024)","category":"Recurring HK Long Weekend","metric":"northbound_res_dep","metric_label":"Northbound HK Resident Departures (Land/Rail)","window_start":"2024-03-28","window_end":"2024-04-04","shock_days":8,"method":"offline_ols_hac_its","daily_avg_actual":253340.8,"daily_avg_counterfactual":208132.1,"daily_avg_effect":45208.6,"cumulative_effect":361668.8,"pct_effect":21.72,"ci_90_low":37175.5,"ci_90_high":53241.7,"p_value":0.0,"narrative":"Consecutive Good Friday, Easter Monday, and Ching Ming holidays triggered a multi-day northbound exodus through Lo Wu, Lok Ma Chau Spur Line, Shenzhen Bay, and West Kowloon HSR.","series":[["2024-01-15",162829,164083,141362,186804,0],["2024-01-16",150946,150648,127926,173369,0],["2024-01-17",170939,157954,135233,180675,0],["2024-01-18",159366,161502,138781,184223,0],["2024-01-19",246649,244814,222093,267535,0],["2024-01-20",350848,366218,343497,388939,0],["2024-01-21",206927,214392,191671,237113,0],["2024-01-22",154515,164606,141885,187327,0],["2024-01-23",151108,151171,128450,173892,0],["2024-01-24",153111,158477,135756,181198,0],["2024-01-25",176907,162025,139304,184746,0],["2024-01-26",244903,245337,222616,268058,0],["2024-01-27",383803,366741,344020,389462,0],["2024-01-28",208348,214915,192194,237636,0],["2024-01-29",157300,165129,142408,187850,0],["2024-01-30",158240,151694,128973,174415,0],["2024-01-31",148621,159000,136279,181721,0],["2024-02-01",159160,162548,139828,185270,0],["2024-02-02",257916,245860,223139,268581,0],["2024-02-03",381878,367264,344543,389985,0],["2024-02-04",207500,215438,192717,238159,0],["2024-02-05",171617,165652,142931,188374,0],["2024-02-06",157919,152217,129496,174938,0],["2024-02-07",167091,159523,136802,182244,0],["2024-02-08",171633,163072,140351,185793,0],["2024-02-09",229048,246383,223662,269104,0],["2024-02-10",461090,393954,371232,416674,0],["2024-02-11",264648,242128,219407,264849,0],["2024-02-12",181850,192342,169621,215063,0],["2024-02-13",171325,178906,156185,201628,0],["2024-02-14",175096,186213,163492,208934,0],["2024-02-15",171083,189761,167040,212482,0],["2024-02-16",254953,273072,250352,295794,0],["2024-02-17",373424,394477,371756,417198,0],["2024-02-18",235060,216485,193764,239206,0],["2024-02-19",159300,166699,143978,189420,0],["2024-02-20",152017,153263,130542,175984,0],["2024-02-21",162167,160570,137848,183291,0],["2024-02-22",159439,164118,141397,186839,0],["2024-02-23",264691,247429,224708,270150,0],["2024-02-24",325996,368834,346112,391555,0],["2024-02-25",200720,217008,194287,239729,0],["2024-02-26",171899,167222,144501,189943,0],["2024-02-27",154887,153786,131065,176508,0],["2024-02-28",165244,161093,138372,183814,0],["2024-02-29",169259,164641,141920,187362,0],["2024-03-01",259492,247953,225232,270674,0],["2024-03-02",357206,369357,346636,392078,0],["2024-03-03",212000,217531,194810,240252,0],["2024-03-04",169464,167745,145024,190466,0],["2024-03-05",159047,154310,131589,177031,0],["2024-03-06",159960,161616,138895,184337,0],["2024-03-07",159940,165164,142443,187885,0],["2024-03-08",243087,248476,225755,271197,0],["2024-03-09",345214,369880,347159,392601,0],["2024-03-10",218213,218054,195333,240775,0],["2024-03-11",165668,168268,145547,190989,0],["2024-03-12",156658,154833,132112,177554,0],["2024-03-13",161629,162139,139418,184860,0],["2024-03-14",164112,165688,142966,188408,0],["2024-03-15",256977,248999,226278,271720,0],["2024-03-16",389746,370403,347682,393124,0],["2024-03-17",212651,218577,195856,241298,0],["2024-03-18",161027,168791,146070,191512,0],["2024-03-19",141976,155356,132635,178077,0],["2024-03-20",163096,162662,139941,185383,0],["2024-03-21",173551,166211,143490,188932,0],["2024-03-22",248172,249522,226801,272243,0],["2024-03-23",389023,370926,348205,393647,0],["2024-03-24",232547,219100,196379,241821,0],["2024-03-25",173437,169314,146593,192036,0],["2024-03-26",156589,155879,133158,178600,0],["2024-03-27",164850,163185,140464,185906,0],["2024-03-28",162448,166734,144013,189455,1],["2024-03-29",354376,250045,227324,272766,1],["2024-03-30",557999,371449,348728,394170,1],["2024-03-31",248792,219624,196902,242345,1],["2024-04-01",194085,169838,147117,192559,1],["2024-04-02",161429,156402,133681,179123,1],["2024-04-03",169342,163708,140988,186430,1],["2024-04-04",178255,167257,144536,189978,1]]},{"shock_id":"mainland_golden_week","title":"Mainland National Day Golden Week Surge (Oct 2024)","category":"Mainland Inbound Holiday Shock","metric":"ncpi_raw","metric_label":"Daily Net Consumption Pressure Index (NCPI)","window_start":"2024-10-01","window_end":"2024-10-07","shock_days":7,"method":"offline_ols_hac_its","daily_avg_actual":60922.3,"daily_avg_counterfactual":-11431.6,"daily_avg_effect":72353.9,"cumulative_effect":506477.1,"pct_effect":632.93,"ci_90_low":68415.4,"ci_90_high":76292.3,"p_value":0.0,"narrative":"Mainland Golden Week inbound arrivals temporarily flip Hong Kong's spending-weighted NCPI strongly positive, driving retail uplift in jewellery, cosmetics, and luxury flagship corridors.","series":[["2024-07-15",-4196,-1069,-11489,9352,0],["2024-07-16",1604,-240,-10660,10180,0],["2024-07-17",-7624,-2001,-12421,8419,0],["2024-07-18",-5697,-1084,-11504,9336,0],["2024-07-19",-22682,-22224,-32645,-11804,0],["2024-07-20",-55659,-49682,-60102,-39262,0],["2024-07-21",-7784,-3650,-14070,6770,0],["2024-07-22",-4658,-1053,-11473,9367,0],["2024-07-23",5416,-224,-10644,10196,0],["2024-07-24",-5336,-2629,-13049,7791,0],["2024-07-25",-10002,-1069,-11489,9351,0],["2024-07-26",-17906,-22209,-32629,-11789,0],["2024-07-27",-41878,-49666,-60086,-39246,0],["2024-07-28",-1131,-4278,-14698,6142,0],["2024-07-29",-2114,-1037,-11458,9383,0],["2024-07-30",-2321,-209,-10629,10211,0],["2024-07-31",-5198,-2613,-13034,7807,0],["2024-08-01",-1103,-1053,-11473,9367,0],["2024-08-02",-33062,-22193,-32613,-11773,0],["2024-08-03",-39793,-49651,-60071,-39230,0],["2024-08-04",-2622,-4263,-14683,6158,0],["2024-08-05",-5579,-1022,-11442,9398,0],["2024-08-06",-1633,-193,-10613,10227,0],["2024-08-07",1952,-2598,-13018,7822,0],["2024-08-08",11518,-1038,-11458,9382,0],["2024-08-09",-21207,-22178,-32598,-11758,0],["2024-08-10",-34856,-49635,-60055,-39215,0],["2024-08-11",-229,-4247,-14667,6173,0],["2024-08-12",1258,-1006,-11426,9414,0],["2024-08-13",-330,-178,-10598,10243,0],["2024-08-14",6146,-2582,-13002,7838,0],["2024-08-15",1950,-1022,-11442,9398,0],["2024-08-16",-21439,-22162,-32582,-11742,0],["2024-08-17",-53487,-49619,-60040,-39199,0],["2024-08-18",-5677,-4231,-14652,6189,0],["2024-08-19",-282,-991,-11411,9430,0],["2024-08-20",-4182,-162,-10582,10258,0],["2024-08-21",656,-2566,-12987,7854,0],["2024-08-22",-3153,-1006,-11426,9414,0],["2024-08-23",-19921,-22146,-32567,-11726,0],["2024-08-24",-40484,-49604,-60024,-39184,0],["2024-08-25",-4547,-3572,-13992,6848,0],["2024-08-26",5622,-975,-11395,9445,0],["2024-08-27",2897,-146,-10566,10274,0],["2024-08-28",2156,-2551,-12971,7869,0],["2024-08-29",-1184,-991,-11411,9429,0],["2024-08-30",-27870,-22131,-32551,-11711,0],["2024-08-31",-68253,-49588,-60008,-39168,0],["2024-09-01",-690,-3557,-13977,6864,0],["2024-09-02",1478,-959,-11380,9461,0],["2024-09-03",685,-131,-10551,10289,0],["2024-09-04",-12024,-2535,-12956,7885,0],["2024-09-05",-5073,3819,-6601,14239,0],["2024-09-06",-8014,-17321,-27742,-6901,0],["2024-09-07",-51292,-48929,-59349,-38509,0],["2024-09-08",-15011,-4185,-14605,6236,0],["2024-09-09",2029,-944,-11364,9476,0],["2024-09-10",1008,528,-9892,10948,0],["2024-09-11",-6881,-1876,-12296,8544,0],["2024-09-12",-995,-960,-11380,9460,0],["2024-09-13",-24250,-22100,-32520,-11680,0],["2024-09-14",-50157,-49557,-59977,-39137,0],["2024-09-15",-9296,-4169,-14589,6251,0],["2024-09-16",10388,-928,-11348,9492,0],["2024-09-17",458,-100,-10520,10321,0],["2024-09-18",3729,-2504,-12924,7916,0],["2024-09-19",4591,-944,-11364,9476,0],["2024-09-20",-30366,-22084,-32504,-11664,0],["2024-09-21",-71478,-49542,-59962,-39121,0],["2024-09-22",-193,-4153,-14574,6267,0],["2024-09-23",-4768,-913,-11333,9508,0],["2024-09-24",-4656,-84,-10504,10336,0],["2024-09-25",-4677,-2489,-12909,7932,0],["2024-09-26",2870,-928,-11349,9492,0],["2024-09-27",-13574,-21425,-31845,-11005,0],["2024-09-28",-42523,-49526,-59946,-39106,0],["2024-09-29",3057,-3494,-13914,6926,0],["2024-09-30",-3590,-897,-11317,9523,0],["2024-10-01",79654,-68,-10488,10352,1],["2024-10-02",55848,-2473,-12893,7947,1],["2024-10-03",57880,-913,-11333,9507,1],["2024-10-04",56440,-22053,-32473,-11633,1],["2024-10-05",47292,-49510,-59930,-39090,1],["2024-10-06",66652,-4122,-14542,6298,1],["2024-10-07",62690,-882,-11302,9539,1]]},{"shock_id":"shenzhen_ivs_resumption","title":"Shenzhen Multiple-Entry IVS Resumption (Dec 1, 2024)","category":"Structural Policy Shift (ITS)","metric":"mainland_vis_arr","metric_label":"Daily Mainland Visitor Arrivals","window_start":"2024-12-01","window_end":"2025-02-28","shock_days":90,"method":"offline_ols_hac_its","daily_avg_actual":127477.8,"daily_avg_counterfactual":117282.4,"daily_avg_effect":10195.3,"cumulative_effect":917581.1,"pct_effect":8.69,"ci_90_low":6458.6,"ci_90_high":13932.1,"p_value":1e-05,"narrative":"Resumption of Shenzhen resident multiple-entry Individual Visit Scheme endorsements on December 1, 2024 created a sustained structural level shift in inbound Mainland arrivals.","series":[["2024-12-01",138116,118390,105067,131712,1],["2024-12-02",97189,89901,76578,103223,1],["2024-12-03",97375,87347,74025,100670,1],["2024-12-04",102589,88981,75658,102304,1],["2024-12-05",116573,91667,78344,104990,1],["2024-12-06",124791,113127,99804,126450,1],["2024-12-07",146114,148624,135301,161947,1],["2024-12-08",137014,118955,105632,132278,1],["2024-12-09",109659,90466,77143,103789,1],["2024-12-10",99161,87913,74590,101235,1],["2024-12-11",112851,89546,76224,102869,1],["2024-12-12",112018,92232,78910,105555,1],["2024-12-13",133006,113692,100370,127015,1],["2024-12-14",164287,149189,135867,162512,1],["2024-12-15",131543,119520,106198,132843,1],["2024-12-16",108881,91031,77708,104354,1],["2024-12-17",105873,88478,75155,101801,1],["2024-12-18",101186,90111,76789,103434,1],["2024-12-19",103996,92798,79475,106120,1],["2024-12-20",128131,114258,100935,127580,1],["2024-12-21",177211,149755,136432,163077,1],["2024-12-22",137968,120085,106763,133408,1],["2024-12-23",105427,91596,78274,104919,1],["2024-12-24",102878,89043,75720,102366,1],["2024-12-25",105933,90677,77354,103999,1],["2024-12-26",104070,93363,80040,106686,1],["2024-12-27",121899,114823,101500,128146,1],["2024-12-28",177789,150320,136997,163643,1],["2024-12-29",138745,120651,107328,133973,1],["2024-12-30",102793,92162,78839,105484,1],["2024-12-31",114081,102236,88914,115559,1],["2025-01-01",94434,91242,77919,104565,1],["2025-01-02",104472,93928,80606,107251,1],["2025-01-03",129082,115388,102065,128711,1],["2025-01-04",166733,150885,137562,164208,1],["2025-01-05",135979,121216,107893,134539,1],["2025-01-06",98939,92727,79404,106050,1],["2025-01-07",95072,90174,76851,103496,1],["2025-01-08",99815,91807,78485,105130,1],["2025-01-09",111270,94494,81171,107816,1],["2025-01-10",135884,115953,102631,129276,1],["2025-01-11",153874,151450,138128,164773,1],["2025-01-12",140981,121781,108459,135104,1],["2025-01-13",95988,93292,79970,106615,1],["2025-01-14",99272,90739,77416,104062,1],["2025-01-15",100562,92373,79050,105695,1],["2025-01-16",99416,95059,81736,108382,1],["2025-01-17",107212,103158,89836,116481,1],["2025-01-18",156630,152016,138693,165338,1],["2025-01-19",131700,122347,109024,135669,1],["2025-01-20",106856,93858,80535,107180,1],["2025-01-21",93598,91304,77982,104627,1],["2025-01-22",107630,92938,79615,106261,1],["2025-01-23",109344,95624,82301,108947,1],["2025-01-24",134158,117084,103761,130407,1],["2025-01-25",159087,152581,139258,165904,1],["2025-01-26",136214,122912,109589,136235,1],["2025-01-27",108351,94423,81100,107746,1],["2025-01-28",189114,192924,179601,206247,1],["2025-01-29",198194,194558,181235,207880,1],["2025-01-30",196073,197244,183921,210566,1],["2025-01-31",262362,218704,205381,232026,1],["2025-02-01",315076,254201,240878,267524,1],["2025-02-02",238709,224532,211209,237854,1],["2025-02-03",184225,196043,182720,209365,1],["2025-02-04",191632,193489,180167,206812,1],["2025-02-05",102873,94068,80746,107391,1],["2025-02-06",91004,96755,83432,110077,1],["2025-02-07",112091,118215,104892,131537,1],["2025-02-08",159602,153712,140389,167034,1],["2025-02-09",135589,124042,110720,137365,1],["2025-02-10",100495,95554,82231,108876,1],["2025-02-11",93273,93000,79678,106323,1],["2025-02-12",100057,94634,81311,107956,1],["2025-02-13",94650,97320,83997,110643,1],["2025-02-14",120100,118780,105457,132103,1],["2025-02-15",156997,154277,140954,167600,1],["2025-02-16",124299,124608,111285,137930,1],["2025-02-17",90970,96119,82796,109442,1],["2025-02-18",103472,93566,80243,106888,1],["2025-02-19",101180,95199,81876,108522,1],["2025-02-20",97336,97885,84563,111208,1],["2025-02-21",122001,119345,106022,132668,1],["2025-02-22",161715,154842,141520,168165,1],["2025-02-23",116723,125173,111850,138496,1],["2025-02-24",107295,96684,83362,110007,1],["2025-02-25",93534,94131,80808,107454,1],["2025-02-26",105325,95764,82442,109087,1],["2025-02-27",103641,98451,85128,111773,1],["2025-02-28",131692,119910,106588,133233,1]]},{"shock_id":"severe_weather_t8_black_rain","title":"Super Typhoon Saola & Record Black Rainstorm (Sep 2023)","category":"Exogenous Severe Weather Shock","metric":"total_vis_arr","metric_label":"Total Daily Visitor Arrivals","window_start":"2023-09-01","window_end":"2023-09-08","shock_days":8,"method":"offline_ols_hac_its","daily_avg_actual":82582.0,"daily_avg_counterfactual":116957.8,"daily_avg_effect":-34375.8,"cumulative_effect":-275006.8,"pct_effect":-29.39,"ci_90_low":-39899.7,"ci_90_high":-28852.0,"p_value":0.0,"narrative":"Back-to-back Super Typhoon Saola (T10) and the September 7-8 historic Black Rainstorm sharply suppressed both cross-border mobility and local brick-and-mortar footfall.","series":[["2023-06-15",96010,91694,76070,107318,0],["2023-06-16",112268,109929,94305,125553,0],["2023-06-17",127039,140390,124766,156014,0],["2023-06-18",117704,114822,99198,130446,0],["2023-06-19",84736,84100,68476,99723,0],["2023-06-20",89968,86656,71032,102279,0],["2023-06-21",90608,85911,70287,101534,0],["2023-06-22",90243,92941,77317,108565,0],["2023-06-23",96609,111176,95552,126800,0],["2023-06-24",135370,141637,126013,157261,0],["2023-06-25",120178,116069,100445,131693,0],["2023-06-26",96480,85347,69723,100970,0],["2023-06-27",88775,87903,72279,103526,0],["2023-06-28",89648,87158,71534,102782,0],["2023-06-29",91991,94188,78564,109812,0],["2023-06-30",103674,112423,96799,128047,0],["2023-07-01",144457,142884,127260,158508,0],["2023-07-02",117416,117316,101692,132940,0],["2023-07-03",94723,86594,70970,102217,0],["2023-07-04",87980,89150,73526,104773,0],["2023-07-05",93110,88405,72781,104029,0],["2023-07-06",99792,95435,79811,111059,0],["2023-07-07",119889,113670,98046,129294,0],["2023-07-08",153192,144131,128507,159755,0],["2023-07-09",117620,118563,102939,134187,0],["2023-07-10",96018,87841,72217,103464,0],["2023-07-11",96021,90397,74773,106020,0],["2023-07-12",88300,89652,74028,105276,0],["2023-07-13",94934,96682,81058,112306,0],["2023-07-14",118727,114917,99293,130541,0],["2023-07-15",143435,145378,129754,161002,0],["2023-07-16",108492,119810,104186,135434,0],["2023-07-17",28548,89088,73464,104711,0],["2023-07-18",85422,91644,76020,107267,0],["2023-07-19",86474,90899,75275,106523,0],["2023-07-20",98320,97929,82305,113553,0],["2023-07-21",116783,116164,100540,131788,0],["2023-07-22",156287,146625,131002,162249,0],["2023-07-23",130033,121057,105434,136681,0],["2023-07-24",97545,90335,74711,105958,0],["2023-07-25",87245,92891,77267,108514,0],["2023-07-26",93383,92146,76522,107770,0],["2023-07-27",103061,99176,83552,114800,0],["2023-07-28",104251,117411,101787,133035,0],["2023-07-29",136733,147872,132248,163496,0],["2023-07-30",128298,122304,106680,137928,0],["2023-07-31",93783,91582,75958,107206,0],["2023-08-01",95219,94138,78514,109762,0],["2023-08-02",96677,93393,77769,109017,0],["2023-08-03",102623,100423,84800,116047,0],["2023-08-04",128947,118658,103034,134282,0],["2023-08-05",164138,149119,133496,164743,0],["2023-08-06",128027,123551,107928,139175,0],["2023-08-07",102303,92829,77205,108452,0],["2023-08-08",100777,95385,79761,111008,0],["2023-08-09",93510,94640,79016,110264,0],["2023-08-10",100317,101670,86046,117294,0],["2023-08-11",127995,119905,104282,135529,0],["2023-08-12",166335,150366,134743,165990,0],["2023-08-13",123019,124798,109175,140422,0],["2023-08-14",92284,94076,78452,109700,0],["2023-08-15",97154,96632,81008,112256,0],["2023-08-16",99171,95887,80263,111511,0],["2023-08-17",92119,102917,87294,118541,0],["2023-08-18",120258,121152,105528,136776,0],["2023-08-19",142980,151613,135990,167237,0],["2023-08-20",119663,126045,110422,141669,0],["2023-08-21",98450,95323,79699,110947,0],["2023-08-22",101805,97879,82255,113503,0],["2023-08-23",98605,97134,81510,112758,0],["2023-08-24",110274,104164,88541,119788,0],["2023-08-25",131040,122399,106776,138023,0],["2023-08-26",148576,152860,137237,168484,0],["2023-08-27",124269,127292,111669,142916,0],["2023-08-28",96207,96570,80946,112194,0],["2023-08-29",91670,99126,83502,114750,0],["2023-08-30",84265,98381,82757,114005,0],["2023-08-31",103778,105411,89788,121035,0],["2023-09-01",38273,123646,108023,139270,1],["2023-09-02",49183,154107,138484,169731,1],["2023-09-03",135716,128539,112916,144163,1],["2023-09-04",107372,97817,82193,113441,1],["2023-09-05",90760,100373,84749,115997,1],["2023-09-06",109481,99628,84004,115252,1],["2023-09-07",59158,106658,91035,122282,1],["2023-09-08",70713,124893,109270,140517,1]]}],"elasticities":[{"retail_category":"Apparel & Footwear","demand_archetype":"Mixed Local / Discretionary","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":4182.3,"precovid_recovery_ratio":0.853,"nb_leakage_elasticity":-0.4979,"nb_leakage_se":0.0809,"nb_leakage_p_value":0.0,"nb_leakage_ci90_low":-0.631,"nb_leakage_ci90_high":-0.3648,"inbound_vis_elasticity":0.3639,"inbound_vis_se":0.0269,"inbound_vis_p_value":0.0,"inbound_vis_ci90_low":0.3197,"inbound_vis_ci90_high":0.4081,"longhaul_elasticity":0.1512,"longhaul_se":0.0618,"weather_shock_elasticity":-0.0411,"weather_shock_se":0.0019,"ridge_nb_elasticity":-0.0521,"ridge_vis_elasticity":0.1707,"r2":0.9807,"adj_r2":0.9758,"oos_cv_rmse":0.0209},{"retail_category":"Supermarkets","demand_archetype":"Local Necessity & F&B","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":4352.2,"precovid_recovery_ratio":1.002,"nb_leakage_elasticity":-0.4877,"nb_leakage_se":0.0856,"nb_leakage_p_value":0.0,"nb_leakage_ci90_low":-0.6284,"nb_leakage_ci90_high":-0.3469,"inbound_vis_elasticity":0.1003,"inbound_vis_se":0.0266,"inbound_vis_p_value":0.00016,"inbound_vis_ci90_low":0.0566,"inbound_vis_ci90_high":0.144,"longhaul_elasticity":0.1359,"longhaul_se":0.061,"weather_shock_elasticity":-0.0225,"weather_shock_se":0.002,"ridge_nb_elasticity":-0.1002,"ridge_vis_elasticity":-0.0064,"r2":0.9352,"adj_r2":0.9185,"oos_cv_rmse":0.0194},{"retail_category":"Jewellery, Watches & Luxury","demand_archetype":"Tourism-Levered","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":4712.7,"precovid_recovery_ratio":0.725,"nb_leakage_elasticity":-0.3284,"nb_leakage_se":0.1519,"nb_leakage_p_value":0.0306,"nb_leakage_ci90_low":-0.5782,"nb_leakage_ci90_high":-0.0786,"inbound_vis_elasticity":0.515,"inbound_vis_se":0.0284,"inbound_vis_p_value":0.0,"inbound_vis_ci90_low":0.4683,"inbound_vis_ci90_high":0.5618,"longhaul_elasticity":0.0291,"longhaul_se":0.1351,"weather_shock_elasticity":-0.0281,"weather_shock_se":0.0023,"ridge_nb_elasticity":-0.007,"ridge_vis_elasticity":0.2939,"r2":0.9772,"adj_r2":0.9714,"oos_cv_rmse":0.0251},{"retail_category":"Medicines & Cosmetics","demand_archetype":"Tourism-Levered","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":2987.7,"precovid_recovery_ratio":0.761,"nb_leakage_elasticity":-0.3277,"nb_leakage_se":0.1082,"nb_leakage_p_value":0.00246,"nb_leakage_ci90_low":-0.5057,"nb_leakage_ci90_high":-0.1497,"inbound_vis_elasticity":0.4724,"inbound_vis_se":0.0372,"inbound_vis_p_value":0.0,"inbound_vis_ci90_low":0.4112,"inbound_vis_ci90_high":0.5335,"longhaul_elasticity":0.0838,"longhaul_se":0.0792,"weather_shock_elasticity":-0.0273,"weather_shock_se":0.002,"ridge_nb_elasticity":0.0043,"ridge_vis_elasticity":0.2679,"r2":0.9783,"adj_r2":0.9727,"oos_cv_rmse":0.022},{"retail_category":"Food, Alcohol & Tobacco","demand_archetype":"Local Necessity & F&B","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":3455.9,"precovid_recovery_ratio":0.97,"nb_leakage_elasticity":-0.2962,"nb_leakage_se":0.1318,"nb_leakage_p_value":0.02465,"nb_leakage_ci90_low":-0.513,"nb_leakage_ci90_high":-0.0793,"inbound_vis_elasticity":0.1147,"inbound_vis_se":0.0356,"inbound_vis_p_value":0.00128,"inbound_vis_ci90_low":0.0561,"inbound_vis_ci90_high":0.1733,"longhaul_elasticity":0.0379,"longhaul_se":0.1154,"weather_shock_elasticity":-0.0281,"weather_shock_se":0.0019,"ridge_nb_elasticity":-0.0672,"ridge_vis_elasticity":0.0328,"r2":0.9376,"adj_r2":0.9215,"oos_cv_rmse":0.0203},{"retail_category":"Department Stores","demand_archetype":"Mixed Local / Discretionary","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":2614.2,"precovid_recovery_ratio":0.734,"nb_leakage_elasticity":-0.1897,"nb_leakage_se":0.1042,"nb_leakage_p_value":0.06862,"nb_leakage_ci90_low":-0.361,"nb_leakage_ci90_high":-0.0183,"inbound_vis_elasticity":0.1779,"inbound_vis_se":0.032,"inbound_vis_p_value":0.0,"inbound_vis_ci90_low":0.1252,"inbound_vis_ci90_high":0.2306,"longhaul_elasticity":-0.0908,"longhaul_se":0.0765,"weather_shock_elasticity":-0.0302,"weather_shock_se":0.0021,"ridge_nb_elasticity":-0.0632,"ridge_vis_elasticity":0.0856,"r2":0.9602,"adj_r2":0.95,"oos_cv_rmse":0.0204},{"retail_category":"Consumer Durables & Electronics","demand_archetype":"Mixed Local / Discretionary","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":5006.7,"precovid_recovery_ratio":0.92,"nb_leakage_elasticity":-0.163,"nb_leakage_se":0.1232,"nb_leakage_p_value":0.18586,"nb_leakage_ci90_low":-0.3656,"nb_leakage_ci90_high":0.0397,"inbound_vis_elasticity":0.1519,"inbound_vis_se":0.0462,"inbound_vis_p_value":0.00102,"inbound_vis_ci90_low":0.0758,"inbound_vis_ci90_high":0.2279,"longhaul_elasticity":0.0322,"longhaul_se":0.0794,"weather_shock_elasticity":-0.018,"weather_shock_se":0.0019,"ridge_nb_elasticity":-0.0181,"ridge_vis_elasticity":0.0809,"r2":0.9414,"adj_r2":0.9263,"oos_cv_rmse":0.0175},{"retail_category":"All Retail Outlets","demand_archetype":"Aggregate","method":"offline_hac_ols_and_ridge","n_months":45,"avg_monthly_sales_hkd_m":32501.0,"precovid_recovery_ratio":0.834,"nb_leakage_elasticity":-0.3477,"nb_leakage_se":0.0525,"nb_leakage_p_value":0.0,"nb_leakage_ci90_low":-0.4341,"nb_leakage_ci90_high":-0.2613,"inbound_vis_elasticity":0.294,"inbound_vis_se":0.0156,"inbound_vis_p_value":0.0,"inbound_vis_ci90_low":0.2683,"inbound_vis_ci90_high":0.3196,"longhaul_elasticity":0.0676,"longhaul_se":0.045,"weather_shock_elasticity":-0.0273,"weather_shock_se":0.0011,"ridge_nb_elasticity":-0.0415,"ridge_vis_elasticity":0.1447,"r2":0.9904,"adj_r2":0.9879,"oos_cv_rmse":0.0147}]};
+
+const PERIOD_SHOCKS = {
+  "Regular Weekend (Fri-Sun)": { nb: 0, vis: 0, lh: 0, cal: 0 },
+  "3-Day HK Public Holiday Long Weekend": { nb: 32, vis: 6, lh: 24, cal: -1.5 },
+  "4-Day Easter / Ching Ming Exodus": { nb: 52, vis: 4, lh: 58, cal: -2.5 },
+  "Mainland Golden Week (Labour / National Day)": { nb: 14, vis: 88, lh: 8, cal: 2.0 },
+  "Mega-Event Weekend (Kai Tak / Sevens / Fireworks)": { nb: -6, vis: 22, lh: 5, cal: 3.5 }
+};
+const WEATHER_SHOCKS = {
+  "Clear / Mild Weather": { wx: 0, direct: 0, floor: 1.0 },
+  "Heavy Rain (>30mm / Amber-Red Warning)": { wx: 1.6, direct: -8.5, floor: 0.85 },
+  "Typhoon Signal No. 8+ / Black Rainstorm": { wx: 4.8, direct: -34.0, floor: 0.45 }
+};
+const POLICY_REGIMES = {
+  "Current Regime (Post-Dec 2024 Shenzhen Multiple-Entry IVS)": 16.0,
+  "Pre-Dec 2024 Baseline (Single-Entry Shenzhen IVS)": 0.0
+};
+
+let REGIME = "post";
+let LANG = "en";
+let LAST_SIM = null;
+const ELAST_MAP = Object.fromEntries(DATA.elasticities.map(e => [e.retail_category, e]));
+
+const I18N = {
+  en: {
+    langToggle: "繁體中文",
+    pageTitle: "Hong Kong Cross-Border Flow & Retail Leakage Engine",
+    modeBadge: "Calibrated Demo Snapshot",
+    pageSubtitle: 'Interactive portfolio dashboard mirroring <code>app/streamlit_app.py</code> — backed by embedded warehouse marts, 4 daily causal shock studies, 8 category elasticity models, and live What-If simulator math.',
+    btnPost: "Post-Reopening (2023–26)",
+    btnFull: "Full History (2018–26)",
+    tab1: "1. Executive Brief",
+    tab2: "2. Border Flow & Checkpoint Radar",
+    tab3: "3. Causal Shock Lab",
+    tab4: "4. Store Staffing & Inventory Simulator",
+    retailChartTitle: "Structural Shift: Monthly Retail Sales vs. 2018–19 Pre-COVID Baseline",
+    legActual: "Actual (HK$M)",
+    legBench: "2018–19 Benchmark",
+    quadTitle: "Category Vulnerability Quadrant",
+    legLocal: "Local Mass",
+    legMixed: "Mixed",
+    legTourism: "Tourism",
+    quadX: "Northbound Leakage Elasticity",
+    quadY: "Inbound Visitor Elasticity",
+    insightTitle: "Key Executive Insight & NCPI Spend Weights",
+    insightBody: 'Local mass-market categories (<strong>Supermarkets</strong>, <strong>Food, Alcohol &amp; Tobacco</strong>) show steep negative northbound leakage elasticity with minimal visitor offset, while <strong>Jewellery, Watches &amp; Luxury</strong> and <strong>Medicines &amp; Cosmetics</strong> remain strongly levered to overnight tourist inflows and Shenzhen IVS / Golden Week surges. NCPI Weights: Overnight Visitor <code>+1.00</code>, Same-Day Visitor <code>+0.28</code>, Northbound HK Resident <code>-0.35</code>, Air/Sea Long-Haul Resident <code>-0.65</code>.',
+    kpiWknd: "Avg Fri–Sun Northbound Outbound (90d)",
+    kpiWkndUnit: "/day",
+    kpiWkndDelta: "vs prior 90d",
+    kpiNcpi: "Daily Net Consumption Pressure (NCPI)",
+    kpiNcpiPos: "Net Inbound Surplus",
+    kpiNcpiNeg: "Net Outbound Drag",
+    kpiOffset: "Tourism Offset Ratio (90d)",
+    kpiOffsetSub: "Spend-weighted Vis / Outbound",
+    kpiRetailRec: "Total Retail vs. 2018–19",
+    ncpiChartTitle: "Daily Spending-Weighted Net Consumption Pressure Index (NCPI) & Rolling Baselines",
+    legPosNcpi: "Positive NCPI",
+    legNegNcpi: "Negative NCPI",
+    leg7d: "7d MA",
+    leg30d: "30d MA",
+    legIvs: "Dec 1, 2024 IVS",
+    ivsChartMark: "Dec 1, 2024 Shenzhen IVS",
+    cpTitle: "Checkpoint Corridor Share (Post-Reopening Resident Departures)",
+    hmTitle: "Day-of-Week Northbound Leakage Intensity Heatmap (Avg Daily Departures)",
+    hmYear: "Year",
+    shockLabel: "Flagship Hong Kong Causal Shock Case Study",
+    legShockAct: "Actual",
+    legShockCf: "Counterfactual",
+    legShockCi: "90% CI",
+    legShockWin: "Shock Window",
+    shockAct: "Daily Avg Actual",
+    shockCf: "Daily Counterfactual Baseline",
+    shockEff: "Causal Daily Effect (90% CI)",
+    shockCum: "Cumulative",
+    shockWinSuffix: "d Window",
+    forestTitle: "Monthly Category Elasticity Forest Plot (HAC OLS 90% CI)",
+    legNbElast: "Northbound Leakage Elasticity",
+    legVisElast: "Inbound Visitor Elasticity",
+    tblCat: "Retail Category",
+    tblArch: "Archetype",
+    tblMo: "Months",
+    tblNb: "NB Leakage Elast.",
+    tblNbP: "NB p-val",
+    tblVis: "Inbound Vis Elast.",
+    tblVisP: "Vis p-val",
+    simParamsTitle: "Store-Profile What-If Parameters",
+    simCatLbl: "Retail Category",
+    simPeriodLbl: "Upcoming Period / Calendar Event",
+    simWeatherLbl: "Forecast Weather Scenario",
+    simPolicyLbl: "Cross-Border Policy Regime",
+    simRevLbl: "Baseline Weekly Store Revenue (HK$)",
+    simStaffLbl: "Baseline Shift Headcount",
+    simStaffUnit: "staff",
+    simPerishLbl: "Perishable SKU Share",
+    presetEaster: "Easter Supermarket",
+    presetGold: "Golden Week Luxury",
+    presetT8: "T8+ Typhoon",
+    simKpiSales: "Predicted Sales Variance",
+    simKpiRev: "Weekly Revenue Delta",
+    simKpiTraffic: "Traffic",
+    simKpiStaff: "Recommended Shift Staff",
+    simKpiBase: "baseline",
+    simKpiInv: "Inventory / Perishable",
+    simKpiPerish: "Perishables",
+    playbookLabel: "Operations Playbook",
+    playbookTyphoon: "Severe Weather Protocol: Activate T8+/Black Rainstorm skeleton roster, defer non-essential perishable deliveries by 24h, and prepare for post-storm pent-up replenishment surge.",
+    playbookLeakage: "Northbound Leakage Mitigation: Trim casual weekend part-time shifts, tighten fresh/perishable ordering to cut spoilage, and deploy HK-resident loyalty/staycation bundle promos.",
+    playbookSurge: "Inbound Surge Readiness: Add peak floor & Putonghua-speaking coverage, pull forward hero SKU replenishment by 48h, and activate WeChat Pay / AlipayHK tourist cross-sell bundles.",
+    playbookBalanced: "Balanced Demand Regime: Maintain baseline roster with flexible 2-hour staggered shift buffers and standard safety stock.",
+    waterfallTitle: "Predicted Sales Variance Decomposition (%)",
+    downloadCsv: "Download Scenario CSV",
+    wfLabels: ["NB Leakage", "Air/Sea Out", "Vis Holiday", "IVS Policy", "Weather", "Calendar", "Net Sales %"],
+    dows: { Mon: "Mon", Tue: "Tue", Wed: "Wed", Thu: "Thu", Fri: "Fri", Sat: "Sat", Sun: "Sun" }
+  },
+  zh_HK: {
+    langToggle: "English",
+    pageTitle: "香港跨境人流與零售消費外流分析引擎",
+    modeBadge: "校準離線示範快照",
+    pageSubtitle: '對應 <code>app/streamlit_app.py</code> 之互動分析儀表板 — 內置數據倉集市、香港四大因果衝擊研究、八大零售類別彈性模型及門市情景模擬引擎。',
+    btnPost: "全面通關後（2023–26）",
+    btnFull: "完整歷史（2018–26）",
+    tab1: "1. 管理層摘要",
+    tab2: "2. 口岸人流與北上雷達",
+    tab3: "3. 因果衝擊實驗室",
+    tab4: "4. 門市人手及庫存模擬器",
+    retailChartTitle: "結構性轉變：每月零售總額對比 2018–19 疫情前基準",
+    legActual: "實際銷貨額（百萬港元）",
+    legBench: "2018–19 疫情前基準",
+    quadTitle: "零售類別敏感度象限",
+    legLocal: "本地民生",
+    legMixed: "混合消費",
+    legTourism: "旅客驅動",
+    quadX: "北上外流彈性（越負影響越深）",
+    quadY: "加權入境旅客彈性",
+    insightTitle: "核心洞察及淨消費壓力指數 (NCPI) 權重",
+    insightBody: '本地民生類別（<strong>超級市場</strong>、<strong>食品、酒類飲品及煙草</strong>）呈現顯著負向北上外流彈性，訪客抵銷作用有限；相反，<strong>珠寶首飾、鐘錶及名貴禮物</strong>與<strong>藥物及化妝品</strong>高度受惠於過夜旅客、內地黃金週及深圳「一簽多行」政策。NCPI 權重：過夜旅客 <code>+1.00</code>、不過夜旅客 <code>+0.28</code>、北上港人 <code>-0.35</code>、長途外遊港人 <code>-0.65</code>。',
+    kpiWknd: "週末（五至日）日均北上港人（近90天）",
+    kpiWkndUnit: " 人次/日",
+    kpiWkndDelta: "較前90天",
+    kpiNcpi: "每日淨消費壓力指數 (NCPI)",
+    kpiNcpiPos: "淨入境消費順差",
+    kpiNcpiNeg: "淨外流消費壓力",
+    kpiOffset: "旅客消費抵銷比率（近90天）",
+    kpiOffsetSub: "消費加權訪客 / 離港居民",
+    kpiRetailRec: "零售總額相對 2018–19 復甦率",
+    ncpiChartTitle: "每日消費加權淨消費壓力指數 (NCPI) 及移動平均線",
+    legPosNcpi: "正向 NCPI",
+    legNegNcpi: "負向 NCPI",
+    leg7d: "7日均線",
+    leg30d: "30日均線",
+    legIvs: "2024年12月一簽多行",
+    ivsChartMark: "2024年12月1日 恢復深圳一簽多行",
+    cpTitle: "主要管制站份額（通關後香港居民離境）",
+    hmTitle: "星期別北上外流強度熱力圖（日均離境人次）",
+    hmYear: "年份",
+    shockLabel: "香港四大指標性因果衝擊案例分析",
+    legShockAct: "實際值",
+    legShockCf: "反事實基準",
+    legShockCi: "90% 信賴區間",
+    legShockWin: "衝擊視窗",
+    shockAct: "期內日均實際值",
+    shockCf: "反事實預測基準",
+    shockEff: "日均因果效應（90% CI）",
+    shockCum: "累計總影響",
+    shockWinSuffix: "天視窗",
+    forestTitle: "每月零售類別彈性森林圖（Newey-West HAC 90% CI）",
+    legNbElast: "北上外流彈性",
+    legVisElast: "入境旅客彈性",
+    tblCat: "零售類別",
+    tblArch: "需求類型",
+    tblMo: "月數",
+    tblNb: "北上外流彈性",
+    tblNbP: "北上 p值",
+    tblVis: "入境旅客彈性",
+    tblVisP: "旅客 p值",
+    simParamsTitle: "門市情景模擬參數（What-If）",
+    simCatLbl: "零售類別",
+    simPeriodLbl: "即將來臨的時段／假期類型",
+    simWeatherLbl: "預測天氣情景",
+    simPolicyLbl: "跨境簽注政策環境",
+    simRevLbl: "門市基準每週營業額（港元）",
+    simStaffLbl: "基準每更人手",
+    simStaffUnit: "人",
+    simPerishLbl: "鮮貨／短保質期佔比",
+    presetEaster: "復活節超市",
+    presetGold: "黃金週珠寶",
+    presetT8: "八號風球",
+    simKpiSales: "預測銷售額變幅",
+    simKpiRev: "預期每週營業額影響",
+    simKpiTraffic: "人流預測",
+    simKpiStaff: "建議每更人手",
+    simKpiBase: "基準",
+    simKpiInv: "庫存／鮮貨調整",
+    simKpiPerish: "鮮貨調整",
+    playbookLabel: "營運執行建議",
+    playbookTyphoon: "惡劣天氣應變方案：啟動八號風球／黑雨精簡當值更表，延後非必要鮮貨送貨 24 小時，並預備風後補貨人流反彈。",
+    playbookLeakage: "北上外流應對策略：縮減週末兼職更次、收緊生鮮及短保質期訂貨量以降低損耗，並推出本地會員留港消費優惠。",
+    playbookSurge: "訪港人流高峰部署：增派前線及普通話銷售人手、提早 48 小時補足暢銷王牌 SKU，並啟動微信支付／AlipayHK 旅客組合優惠。",
+    playbookBalanced: "平穩需求狀態：維持基準排班並預留 2 小時彈性錯峰更次，維持標準安全庫存水平。",
+    waterfallTitle: "預測銷售額變幅拆解 (%)",
+    downloadCsv: "下載模擬方案 CSV",
+    wfLabels: ["北上外流", "長途外遊", "假期旅客", "一簽多行", "天氣衝擊", "日曆效應", "淨銷售 %"],
+    dows: { Mon: "週一", Tue: "週二", Wed: "週三", Thu: "週四", Fri: "週五", Sat: "週六", Sun: "週日" }
+  }
+};
+
+const CAT_ZH = {
+  "Supermarkets": "超級市場",
+  "Food, Alcohol & Tobacco": "食品、酒類飲品及煙草",
+  "Department Stores": "百貨公司",
+  "Apparel & Footwear": "服裝及鞋類",
+  "Consumer Durables & Electronics": "耐用消費品及電器",
+  "Jewellery, Watches & Luxury": "珠寶首飾、鐘錶及名貴禮物",
+  "Medicines & Cosmetics": "藥物及化妝品",
+  "All Retail Outlets": "整體零售業"
+};
+const CAT_SHORT_ZH = {
+  "Supermarkets": "超市",
+  "Food, Alcohol & Tobacco": "食品煙酒",
+  "Department Stores": "百貨公司",
+  "Apparel & Footwear": "服裝鞋類",
+  "Consumer Durables & Electronics": "電器耐用品",
+  "Jewellery, Watches & Luxury": "珠寶鐘錶",
+  "Medicines & Cosmetics": "藥物化妝品"
+};
+const ARCH_ZH = {
+  "Local Necessity & F&B": "本地民生及餐飲",
+  "Mixed Local / Discretionary": "本地及非必需消費",
+  "Tourism-Levered": "旅客消費驅動",
+  "Aggregate": "整體合計"
+};
+const PERIOD_ZH = {
+  "Regular Weekend (Fri-Sun)": "一般週末（五至日）",
+  "3-Day HK Public Holiday Long Weekend": "香港三日公眾假期連假",
+  "4-Day Easter / Ching Ming Exodus": "復活節／清明節四日長假北上潮",
+  "Mainland Golden Week (Labour / National Day)": "內地黃金週（五一／國慶）",
+  "Mega-Event Weekend (Kai Tak / Sevens / Fireworks)": "盛事週末（啟德體育園／七欖／煙花）"
+};
+const WEATHER_ZH = {
+  "Clear / Mild Weather": "天晴／溫和天氣",
+  "Heavy Rain (>30mm / Amber-Red Warning)": "大雨（>30毫米／黃紅暴雨警告）",
+  "Typhoon Signal No. 8+ / Black Rainstorm": "八號或以上烈風／黑色暴雨警告"
+};
+const POLICY_ZH = {
+  "Current Regime (Post-Dec 2024 Shenzhen Multiple-Entry IVS)": "現行政策（2024年12月恢復深圳「一簽多行」）",
+  "Pre-Dec 2024 Baseline (Single-Entry Shenzhen IVS)": "2024年12月前基準（恢復一簽多行前）"
+};
+const CP_ZH = {
+  "Lo Wu": "羅湖",
+  "Lok Ma Chau Spur Line": "落馬洲支線",
+  "Shenzhen Bay": "深圳灣",
+  "Heung Yuen Wai": "香園圍（蓮塘）",
+  "Express Rail Link West Kowloon": "高鐵西九龍站",
+  "Airport": "香港國際機場",
+  "Hong Kong-Zhuhai-Macao Bridge": "港珠澳大橋",
+  "Lok Ma Chau": "落馬洲（皇崗）"
+};
+const SHOCK_ZH = {
+  "easter_ching_ming_exodus": {
+    title: "復活節及清明節四日連假港人北上潮（2024年）",
+    category: "香港長假期外流衝擊",
+    narrative: "耶穌受難節、復活節及清明節相連假期觸發多日港人北上高峰，大量居民經羅湖、落馬洲支線、深圳灣及高鐵西九龍離港。"
+  },
+  "mainland_golden_week": {
+    title: "內地國慶黃金週訪港高峰（2024年10月）",
+    category: "內地假期訪港衝擊",
+    narrative: "內地黃金週訪客湧入令香港消費加權淨消費壓力指數 (NCPI) 短暫大幅轉正，顯著拉動珠寶、化妝品及核心旅遊區零售。"
+  },
+  "shenzhen_ivs_resumption": {
+    title: "恢復深圳居民「一簽多行」個人遊（2024年12月1日）",
+    category: "結構性政策轉變 (ITS)",
+    narrative: "2024年12月1日起恢復深圳戶籍居民赴港「一簽多行」個人遊簽注，令內地訪港日均人次出現持續的結構性上移。"
+  },
+  "severe_weather_t8_black_rain": {
+    title: "超強颱風蘇拉及世紀黑雨衝擊（2023年9月）",
+    category: "外生惡劣天氣衝擊",
+    narrative: "超強颱風蘇拉（十號風球）緊接 9 月 7–8 日世紀黑色暴雨警告，同時重挫跨境通關人流及本地實體商場客流。"
+  }
+};
+
+const T = () => I18N[LANG];
+const tr = (val, map) => (LANG === "zh_HK" && map[val]) ? map[val] : val;
+const fmtNum = (n, dec = 0) => Number(n).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+const fmtSigned = (n, dec = 1, suffix = "") => `${n >= 0 ? "+" : ""}${fmtNum(n, dec)}${suffix}`;
+
+function renderKpis(elId, items) {
+  document.getElementById(elId).innerHTML = items.map(it => {
+    const tone = it.tone === "pos" ? "text-[var(--success)]" : (it.tone === "neg" ? "text-[var(--error)]" : "text-[var(--muted-foreground)]");
+    return `
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 min-w-0">
+        <div class="text-xs text-[var(--muted-foreground)] mb-1">${it.label}</div>
+        <div class="text-lg sm:text-xl font-bold font-mono tabular-nums truncate">${it.value}</div>
+        ${it.delta ? `<div class="text-xs font-semibold mt-1 ${tone}">${it.delta}</div>` : ""}
+      </div>`;
+  }).join("");
+}
+
+function renderExecBrief() {
+  const tx = T();
+  const k = DATA.kpis;
+  renderKpis("execKpis", [
+    { label: tx.kpiWknd, value: `${fmtNum(k.avg_wknd_nb)}${tx.kpiWkndUnit}`, delta: `${fmtSigned(k.wknd_delta_pct, 1, "%")} ${tx.kpiWkndDelta}`, tone: k.wknd_delta_pct > 0 ? "neg" : "pos" },
+    { label: tx.kpiNcpi, value: fmtSigned(k.avg_ncpi, 0), delta: k.avg_ncpi >= 0 ? tx.kpiNcpiPos : tx.kpiNcpiNeg, tone: k.avg_ncpi >= 0 ? "pos" : "neg" },
+    { label: tx.kpiOffset, value: `${fmtNum(k.offset_ratio, 2)}x`, delta: tx.kpiOffsetSub },
+    { label: `${tx.kpiRetailRec} (${k.latest_ym})`, value: `${fmtNum(k.latest_rec_pct, 1)}%`, delta: `HK$${fmtNum(k.latest_sales)}M/mo` }
+  ]);
+
+  const rows = REGIME === "post" ? DATA.retail.filter(r => r[1] === "post_reopening") : DATA.retail;
+  const W = 640, H = 290, P = { l: 56, r: 16, t: 16, b: 36 };
+  const vals = rows.flatMap(r => [r[2], r[3]]).filter(v => v > 0);
+  const yMin = Math.floor(Math.min(...vals) * 0.9 / 5000) * 5000;
+  const yMax = Math.ceil(Math.max(...vals) * 1.05 / 5000) * 5000;
+  const sx = i => P.l + (i / Math.max(1, rows.length - 1)) * (W - P.l - P.r);
+  const sy = v => P.t + (1 - (v - yMin) / (yMax - yMin)) * (H - P.t - P.b);
+
+  const pAct = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[2]).toFixed(1)}`).join(" ");
+  const pBench = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[3]).toFixed(1)}`).join(" ");
+
+  let yTicks = "";
+  const yStep = Math.max(5000, Math.round((yMax - yMin) / 4 / 1000) * 1000);
+  for (let v = yMin; v <= yMax; v += yStep) {
+    const y = sy(v);
+    yTicks += `<line x1="${P.l}" y1="${y}" x2="${W - P.r}" y2="${y}" stroke="var(--border)" />` +
+              `<text x="${P.l - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${fmtNum(v / 1000, 0)}B</text>`;
+  }
+  const xStep = Math.max(1, Math.floor(rows.length / 6));
+  let xTicks = "";
+  for (let i = 0; i < rows.length; i += xStep) {
+    xTicks += `<text x="${sx(i)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${rows[i][0]}</text>`;
+  }
+  document.getElementById("retailShiftChart").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="min-w-[460px]">
+      ${yTicks}${xTicks}
+      <path d="${pBench}" fill="none" stroke="var(--muted-foreground)" stroke-width="2" stroke-dasharray="5,4" />
+      <path d="${pAct}" fill="none" stroke="var(--chart-1)" stroke-width="2.6" />
+    </svg>`;
+
+  const qRows = DATA.elasticities.filter(e => e.retail_category !== "All Retail Outlets");
+  const qW = 520, qH = 290, qP = { l: 50, r: 28, t: 24, b: 42 };
+  const xs = qRows.map(r => r.nb_leakage_elasticity);
+  const ys = qRows.map(r => r.inbound_vis_elasticity);
+  const xMin = Math.min(...xs) - 0.1, xMax = Math.max(...xs) + 0.1;
+  const yMinQ = Math.min(...ys) - 0.08, yMaxQ = Math.max(...ys) + 0.1;
+  const qsx = v => qP.l + ((v - xMin) / (xMax - xMin)) * (qW - qP.l - qP.r);
+  const qsy = v => qP.t + (1 - (v - yMinQ) / (yMaxQ - yMinQ)) * (qH - qP.t - qP.b);
+  const colMap = {
+    "Local Necessity & F&B": "var(--error)",
+    "Mixed Local / Discretionary": "var(--warning)",
+    "Tourism-Levered": "var(--success)"
+  };
+  const offsets = {
+    "Department Stores": { dx: -10, dy: -16 },
+    "Consumer Durables & Electronics": { dx: 8, dy: 24 },
+    "Medicines & Cosmetics": { dx: 0, dy: 23 },
+    "Jewellery, Watches & Luxury": { dx: 0, dy: -18 },
+    "Supermarkets": { dx: 12, dy: -18 }
+  };
+  const xMed = xs.slice().sort((a,b)=>a-b)[Math.floor(xs.length/2)];
+  const yMed = ys.slice().sort((a,b)=>a-b)[Math.floor(ys.length/2)];
+
+  document.getElementById("quadrantChart").innerHTML = `
+    <svg viewBox="0 0 ${qW} ${qH}" class="min-w-[380px]">
+      <rect x="${qP.l}" y="${qP.t}" width="${qW - qP.l - qP.r}" height="${qH - qP.t - qP.b}" fill="var(--background)" stroke="var(--border)" rx="6" />
+      <line x1="${qsx(xMed)}" y1="${qP.t}" x2="${qsx(xMed)}" y2="${qH - qP.b}" stroke="var(--muted-foreground)" stroke-dasharray="4,4" opacity="0.5" />
+      <line x1="${qP.l}" y1="${qsy(yMed)}" x2="${qW - qP.r}" y2="${qsy(yMed)}" stroke="var(--muted-foreground)" stroke-dasharray="4,4" opacity="0.5" />
+      ${qRows.map(r => {
+        const cx = qsx(r.nb_leakage_elasticity), cy = qsy(r.inbound_vis_elasticity);
+        const rad = 8 + (r.avg_monthly_sales_hkd_m / 6000) * 8;
+        const col = colMap[r.demand_archetype] || "var(--chart-1)";
+        const shortN = LANG === "zh_HK"
+          ? (CAT_SHORT_ZH[r.retail_category] || r.retail_category)
+          : r.retail_category.replace("Consumer Durables & ", "").replace(", Watches & ", "/").replace(" & Footwear", "").replace(", Alcohol & Tobacco", "/F&B");
+        const off = offsets[r.retail_category] || { dx: 0, dy: -(rad + 6) };
+        return `
+          <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="${col}" fill-opacity="0.72" stroke="${col}" stroke-width="1.5" />
+          <text x="${(cx + off.dx).toFixed(1)}" y="${(cy + off.dy).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">${shortN}</text>
+        `;
+      }).join("")}
+      <text x="${qW / 2}" y="${qH - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${tx.quadX}</text>
+      <text x="16" y="${qH / 2}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" transform="rotate(-90 16 ${qH / 2})">${tx.quadY}</text>
+    </svg>`;
+}
+
+function renderBorderRadar() {
+  const tx = T();
+  const rows = DATA.ncpi_series;
+  const W = 1040, H = 290, P = { l: 64, r: 18, t: 22, b: 36 };
+  const vals = rows.flatMap(r => [r[1], r[3]]);
+  const yMin = Math.min(...vals, -80000), yMax = Math.max(...vals, 120000);
+  const sx = i => P.l + (i / Math.max(1, rows.length - 1)) * (W - P.l - P.r);
+  const sy = v => P.t + (1 - (v - yMin) / (yMax - yMin)) * (H - P.t - P.b);
+  const y0 = sy(0);
+
+  const bars = rows.map((r, i) => {
+    const x = sx(i), y = sy(r[1]);
+    return `<rect x="${(x - 1.5).toFixed(1)}" y="${Math.min(y, y0).toFixed(1)}" width="3" height="${Math.max(1.5, Math.abs(y - y0)).toFixed(1)}" fill="${r[1] >= 0 ? "var(--success)" : "var(--error)"}" opacity="0.45" />`;
+  }).join("");
+  const ma7 = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[2]).toFixed(1)}`).join(" ");
+  const ma30 = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[3]).toFixed(1)}`).join(" ");
+  const ivsIdx = rows.findIndex(r => r[0] >= "2024-12-01");
+  const ivsMark = ivsIdx > 0 ? `<line x1="${sx(ivsIdx)}" y1="${P.t}" x2="${sx(ivsIdx)}" y2="${H - P.b}" stroke="var(--chart-4)" stroke-width="2" stroke-dasharray="5,4" /><text x="${sx(ivsIdx) + 6}" y="${P.t + 14}" font-size="12" font-weight="600" fill="var(--chart-4)">${tx.ivsChartMark}</text>` : "";
+
+  let xTicks = "";
+  const xStep = Math.max(1, Math.floor(rows.length / 7));
+  for (let i = 0; i < rows.length; i += xStep) {
+    xTicks += `<text x="${sx(i)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${rows[i][0].slice(0, 7)}</text>`;
+  }
+  document.getElementById("ncpiChart").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="min-w-[640px]">
+      <line x1="${P.l}" y1="${y0}" x2="${W - P.r}" y2="${y0}" stroke="var(--border)" stroke-width="1.5" />
+      <text x="${P.l - 8}" y="${y0 + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">0</text>
+      <text x="${P.l - 8}" y="${P.t + 10}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${fmtNum(yMax / 1000, 0)}k</text>
+      <text x="${P.l - 8}" y="${H - P.b}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${fmtNum(yMin / 1000, 0)}k</text>
+      ${bars}${ivsMark}
+      <path d="${ma7}" fill="none" stroke="var(--chart-1)" stroke-width="1.8" />
+      <path d="${ma30}" fill="none" stroke="var(--warning)" stroke-width="2.6" />
+      ${xTicks}
+    </svg>`;
+
+  const cW = 520, cH = 270;
+  document.getElementById("checkpointChart").innerHTML = `
+    <svg viewBox="0 0 ${cW} ${cH}" class="min-w-[380px]">
+      ${DATA.checkpoints.map(([cp, pct], idx) => {
+        const y = 14 + idx * 32;
+        const bw = (pct / 28) * 260;
+        const col = cp === "Airport" ? "var(--chart-4)" : "var(--chart-1)";
+        const label = LANG === "zh_HK"
+          ? (CP_ZH[cp] || cp)
+          : cp.replace("Express Rail Link ", "HSR ").replace("Hong Kong-Zhuhai-Macao ", "HZMB ");
+        return `
+          <text x="190" y="${y + 15}" text-anchor="end" font-size="12" fill="var(--foreground)">${label}</text>
+          <rect x="198" y="${y + 2}" width="${Math.min(260, bw).toFixed(1)}" height="18" rx="4" fill="${col}" opacity="0.85" />
+          <text x="${(204 + Math.min(260, bw)).toFixed(1)}" y="${y + 15}" font-size="12" font-weight="600" fill="var(--muted-foreground)">${pct.toFixed(1)}%</text>
+        `;
+      }).join("")}
+    </svg>`;
+
+  const dows = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  const years = Object.keys(DATA.heatmap).sort();
+  const allVals = years.flatMap(y => dows.map(d => DATA.heatmap[y][d] || 0));
+  const hMin = Math.min(...allVals), hMax = Math.max(...allVals);
+  document.getElementById("heatmapBox").innerHTML = `
+    <table class="w-full text-xs border-collapse min-w-[400px]">
+      <thead>
+        <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+          <th class="py-2 px-2 text-left">${tx.hmYear}</th>
+          ${dows.map(d => `<th class="py-2 px-2 text-center">${tx.dows[d]}</th>`).join("")}
+        </tr>
+      </thead>
+      <tbody>
+        ${years.map(yr => `
+          <tr class="border-b border-[var(--border)]">
+            <td class="py-2.5 px-2 font-bold">${yr}</td>
+            ${dows.map(d => {
+              const v = DATA.heatmap[yr][d] || 0;
+              const t = (v - hMin) / Math.max(1, hMax - hMin);
+              return `<td class="py-2.5 px-2 text-center font-mono font-semibold rounded" style="background:color-mix(in srgb, var(--error) ${Math.round(10 + 68 * t)}%, transparent)">${fmtNum(v / 1000, 0)}k</td>`;
+            }).join("")}
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>`;
+}
+
+function renderShock(shockId) {
+  const tx = T();
+  const s = DATA.shocks.find(x => x.shock_id === shockId) || DATA.shocks[0];
+  const sz = LANG === "zh_HK" ? SHOCK_ZH[s.shock_id] : null;
+  renderKpis("shockKpis", [
+    { label: tx.shockAct, value: fmtNum(s.daily_avg_actual) },
+    { label: tx.shockCf, value: fmtNum(s.daily_avg_counterfactual) },
+    { label: tx.shockEff, value: fmtSigned(s.daily_avg_effect, 0), delta: `${fmtSigned(s.pct_effect, 1, "%")} | p=${s.p_value.toFixed(4)}`, tone: s.daily_avg_effect >= 0 ? "pos" : "neg" },
+    { label: `${tx.shockCum} (${s.shock_days}${tx.shockWinSuffix})`, value: fmtSigned(s.cumulative_effect, 0), delta: sz ? sz.category : s.category }
+  ]);
+  document.getElementById("shockNarrative").textContent = sz ? sz.narrative : s.narrative;
+
+  const rows = s.series;
+  const W = 1040, H = 290, P = { l: 64, r: 18, t: 18, b: 36 };
+  const vals = rows.flatMap(r => [r[1], r[2], r[3], r[4]]);
+  const yMin = Math.min(...vals), yMax = Math.max(...vals);
+  const sx = i => P.l + (i / Math.max(1, rows.length - 1)) * (W - P.l - P.r);
+  const sy = v => P.t + (1 - (v - yMin) / Math.max(1, yMax - yMin)) * (H - P.t - P.b);
+
+  const winIdxs = rows.map((r, i) => r[5] ? i : -1).filter(i => i >= 0);
+  const winRect = winIdxs.length ? `<rect x="${sx(winIdxs[0]).toFixed(1)}" y="${P.t}" width="${Math.max(10, sx(winIdxs[winIdxs.length - 1]) - sx(winIdxs[0])).toFixed(1)}" height="${H - P.t - P.b}" fill="var(--error)" opacity="0.16" />` : "";
+  const ciPoly = [
+    ...rows.map((r, i) => `${sx(i).toFixed(1)},${sy(r[4]).toFixed(1)}`),
+    ...rows.slice().reverse().map((r, ri) => `${sx(rows.length - 1 - ri).toFixed(1)},${sy(r[3]).toFixed(1)}`)
+  ].join(" ");
+  const cfPath = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[2]).toFixed(1)}`).join(" ");
+  const actPath = rows.map((r, i) => `${i === 0 ? "M" : "L"}${sx(i).toFixed(1)},${sy(r[1]).toFixed(1)}`).join(" ");
+
+  let xTicks = "";
+  const xStep = Math.max(1, Math.floor(rows.length / 6));
+  for (let i = 0; i < rows.length; i += xStep) {
+    xTicks += `<text x="${sx(i)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${rows[i][0]}</text>`;
+  }
+  document.getElementById("shockChart").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="min-w-[600px]">
+      ${winRect}
+      <polygon points="${ciPoly}" fill="var(--muted-foreground)" opacity="0.22" />
+      <path d="${cfPath}" fill="none" stroke="var(--muted-foreground)" stroke-width="2" stroke-dasharray="5,4" />
+      <path d="${actPath}" fill="none" stroke="var(--chart-1)" stroke-width="2.6" />
+      <text x="${P.l - 8}" y="${P.t + 10}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${fmtNum(yMax / 1000, 0)}k</text>
+      <text x="${P.l - 8}" y="${H - P.b}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${fmtNum(yMin / 1000, 0)}k</text>
+      ${xTicks}
+    </svg>`;
+}
+
+function renderElasticityLab() {
+  const tx = T();
+  const rows = DATA.elasticities;
+  const W = 1020, H = 310, P = { l: 255, r: 24, t: 16, b: 36 };
+  const xMin = -0.8, xMax = 0.7;
+  const sx = v => P.l + ((v - xMin) / (xMax - xMin)) * (W - P.l - P.r);
+  const sy = i => P.t + ((i + 0.5) / rows.length) * (H - P.t - P.b);
+
+  document.getElementById("forestChart").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="min-w-[640px]">
+      <line x1="${sx(0)}" y1="${P.t}" x2="${sx(0)}" y2="${H - P.b}" stroke="var(--muted-foreground)" stroke-dasharray="4,4" opacity="0.6" />
+      ${rows.map((r, i) => {
+        const y = sy(i);
+        return `
+          <line x1="${P.l}" y1="${y}" x2="${W - P.r}" y2="${y}" stroke="var(--border)" opacity="0.5" />
+          <text x="${P.l - 10}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--foreground)">${tr(r.retail_category, CAT_ZH)}</text>
+          <line x1="${sx(r.nb_leakage_ci90_low)}" y1="${y - 5}" x2="${sx(r.nb_leakage_ci90_high)}" y2="${y - 5}" stroke="var(--error)" stroke-width="2.2" />
+          <circle cx="${sx(r.nb_leakage_elasticity)}" cy="${y - 5}" r="5" fill="var(--error)" />
+          <line x1="${sx(r.inbound_vis_ci90_low)}" y1="${y + 5}" x2="${sx(r.inbound_vis_ci90_high)}" y2="${y + 5}" stroke="var(--success)" stroke-width="2.2" />
+          <rect x="${sx(r.inbound_vis_elasticity) - 4.5}" y="${y + 0.5}" width="9" height="9" transform="rotate(45 ${sx(r.inbound_vis_elasticity)} ${y + 5})" fill="var(--success)" />
+        `;
+      }).join("")}
+      ${[-0.6, -0.3, 0, 0.3, 0.6].map(t => `<text x="${sx(t)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${t.toFixed(1)}</text>`).join("")}
+    </svg>`;
+
+  document.getElementById("elastTable").innerHTML = `
+    <thead>
+      <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+        <th class="py-2 px-2 text-left">${tx.tblCat}</th>
+        <th class="py-2 px-2 text-left">${tx.tblArch}</th>
+        <th class="py-2 px-2 text-right">${tx.tblMo}</th>
+        <th class="py-2 px-2 text-right">${tx.tblNb}</th>
+        <th class="py-2 px-2 text-right">${tx.tblNbP}</th>
+        <th class="py-2 px-2 text-right">${tx.tblVis}</th>
+        <th class="py-2 px-2 text-right">${tx.tblVisP}</th>
+        <th class="py-2 px-2 text-right">R²</th>
+      </tr>
+    </thead>
+    <tbody>
+      ${rows.map(r => `
+        <tr class="border-b border-[var(--border)]">
+          <td class="py-2 px-2 font-semibold">${tr(r.retail_category, CAT_ZH)}</td>
+          <td class="py-2 px-2 text-[var(--muted-foreground)]">${tr(r.demand_archetype, ARCH_ZH)}</td>
+          <td class="py-2 px-2 text-right font-mono">${r.n_months}</td>
+          <td class="py-2 px-2 text-right font-mono font-semibold text-[var(--error)]">${fmtSigned(r.nb_leakage_elasticity, 3)}</td>
+          <td class="py-2 px-2 text-right font-mono">${r.nb_leakage_p_value.toFixed(4)}</td>
+          <td class="py-2 px-2 text-right font-mono font-semibold text-[var(--success)]">${fmtSigned(r.inbound_vis_elasticity, 3)}</td>
+          <td class="py-2 px-2 text-right font-mono">${r.inbound_vis_p_value.toFixed(4)}</td>
+          <td class="py-2 px-2 text-right font-mono">${r.r2.toFixed(3)}</td>
+        </tr>
+      `).join("")}
+    </tbody>`;
+}
+
+// Exact client-side port of src/models/simulator.py simulate_store_scenario()
+function runSimulation() {
+  const tx = T();
+  const cat = document.getElementById("simCat").value;
+  const period = document.getElementById("simPeriod").value;
+  const wxName = document.getElementById("simWeather").value;
+  const polName = document.getElementById("simPolicy").value;
+  const rev = Math.max(50000, Number(document.getElementById("simRev").value || 450000));
+  const staff = Number(document.getElementById("simStaff").value || 12);
+  const perish = Number(document.getElementById("simPerish").value || 35);
+
+  document.getElementById("simStaffVal").textContent = `${staff} ${tx.simStaffUnit}`;
+  document.getElementById("simPerishVal").textContent = `${perish}%`;
+
+  const e = ELAST_MAP[cat];
+  const p = PERIOD_SHOCKS[period];
+  const w = WEATHER_SHOCKS[wxName];
+  const ivsBoost = POLICY_REGIMES[polName];
+
+  const dLnNb = Math.log(1 + p.nb / 100);
+  const dLnVisHol = Math.log(1 + p.vis / 100);
+  const dLnVisTot = Math.log(1 + (p.vis + ivsBoost) / 100);
+  const dLnLh = Math.log(1 + p.lh / 100);
+
+  const bNb = 0.65 * e.nb_leakage_elasticity + 0.35 * e.ridge_nb_elasticity;
+  const bVis = 0.65 * e.inbound_vis_elasticity + 0.35 * e.ridge_vis_elasticity;
+  const bLh = e.longhaul_elasticity;
+  const bWx = Math.min(-0.012, e.weather_shock_elasticity);
+
+  const nbC = 100 * (Math.exp(bNb * dLnNb) - 1);
+  const visHolC = 100 * (Math.exp(bVis * dLnVisHol) - 1);
+  const visPolC = 100 * (Math.exp(bVis * dLnVisTot) / Math.exp(bVis * dLnVisHol) - 1);
+  const lhC = 100 * (Math.exp(bLh * dLnLh) - 1);
+  const wxC = 100 * (Math.exp(bWx * w.wx) - 1) + w.direct;
+  const calC = p.cal;
+
+  const totalSales = Math.max(-65, Math.min(65, nbC + visHolC + visPolC + lhC + wxC + calC));
+  const varLog = (dLnNb * e.nb_leakage_se) ** 2 + (dLnVisTot * e.inbound_vis_se) ** 2 + (dLnLh * e.longhaul_se) ** 2 + (w.wx * e.weather_shock_se) ** 2 + 0.018 ** 2;
+  const ciHalf = Math.max(2.2, 1.645 * 100 * Math.sqrt(varLog));
+  const ciLow = Math.max(-75, totalSales - ciHalf);
+  const ciHigh = Math.min(75, totalSales + ciHalf);
+
+  const footTraffic = totalSales * 1.12;
+  const revDelta = Math.round(rev * totalSales / 100);
+  const minFloor = Math.max(2, Math.floor(staff * w.floor * 0.65));
+  const recStaff = wxName.includes("Typhoon")
+    ? Math.max(2, Math.round(staff * w.floor))
+    : Math.max(minFloor, Math.round(staff * (1 + 0.65 * footTraffic / 100)));
+  const staffDelta = recStaff - staff;
+  const invAdj = totalSales * 0.80;
+  const perishAdj = totalSales * (0.85 + 0.35 * (perish / 100));
+
+  let playbook = tx.playbookBalanced;
+  if (wxName.includes("Typhoon")) playbook = tx.playbookTyphoon;
+  else if (totalSales <= -6) playbook = tx.playbookLeakage;
+  else if (totalSales >= 6) playbook = tx.playbookSurge;
+
+  LAST_SIM = {
+    retail_category: cat, period_type: period, weather_scenario: wxName, policy_regime: polName,
+    predicted_sales_pct: Number(totalSales.toFixed(2)), ci_90_low_pct: Number(ciLow.toFixed(2)), ci_90_high_pct: Number(ciHigh.toFixed(2)),
+    predicted_foot_traffic_pct: Number(footTraffic.toFixed(2)), expected_revenue_delta_hkd: revDelta,
+    baseline_shift_staff: staff, recommended_shift_staff: recStaff, staff_delta: staffDelta,
+    recommended_inventory_adj_pct: Number(invAdj.toFixed(1)), perishable_order_adj_pct: Number(perishAdj.toFixed(1))
+  };
+
+  renderKpis("simKpis", [
+    { label: tx.simKpiSales, value: fmtSigned(totalSales, 1, "%"), delta: `90% CI [${fmtSigned(ciLow, 1, "%")}, ${fmtSigned(ciHigh, 1, "%")}]`, tone: totalSales >= 0 ? "pos" : "neg" },
+    { label: tx.simKpiRev, value: `HK$${fmtSigned(revDelta, 0)}`, delta: `${tx.simKpiTraffic}: ${fmtSigned(footTraffic, 1, "%")}`, tone: revDelta >= 0 ? "pos" : "neg" },
+    { label: tx.simKpiStaff, value: `${recStaff} ${tx.simStaffUnit}`, delta: `${fmtSigned(staffDelta, 0)} (${tx.simKpiBase}: ${staff})`, tone: staffDelta >= 0 ? "pos" : "neg" },
+    { label: tx.simKpiInv, value: fmtSigned(invAdj, 1, "%"), delta: `${tx.simKpiPerish}: ${fmtSigned(perishAdj, 1, "%")}` }
+  ]);
+  document.getElementById("simPlaybook").innerHTML = `<strong>${tx.playbookLabel}</strong> — ${playbook}`;
+
+  const valsArr = [nbC, lhC, visHolC, visPolC, wxC, calC, totalSales];
+  const entries = tx.wfLabels.map((lbl, idx) => [lbl, valsArr[idx]]);
+  const W = 740, H = 260, P = { l: 50, r: 16, t: 28, b: 44 };
+  const maxAbs = Math.max(15, ...entries.map(([, v]) => Math.abs(v))) * 1.25;
+  const sy = v => P.t + (1 - (v + maxAbs) / (2 * maxAbs)) * (H - P.t - P.b);
+  const y0 = sy(0);
+  const colW = (W - P.l - P.r) / entries.length;
+
+  document.getElementById("waterfallChart").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="min-w-[560px]">
+      <line x1="${P.l}" y1="${y0}" x2="${W - P.r}" y2="${y0}" stroke="var(--border)" stroke-width="1.5" />
+      <text x="${P.l - 8}" y="${y0 + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">0%</text>
+      ${entries.map(([lbl, val], i) => {
+        const x = P.l + i * colW + 14, bw = colW - 28, y = sy(val);
+        const isTot = i === entries.length - 1;
+        const col = isTot ? "var(--chart-1)" : (val >= 0 ? "var(--success)" : "var(--error)");
+        const ty = val >= 0 ? y - 7 : y + 15;
+        return `
+          <rect x="${x.toFixed(1)}" y="${Math.min(y, y0).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(2, Math.abs(y - y0)).toFixed(1)}" rx="5" fill="${col}" />
+          <text x="${(x + bw / 2).toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">${fmtSigned(val, 1, "%")}</text>
+          <text x="${(x + bw / 2).toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${lbl}</text>
+        `;
+      }).join("")}
+    </svg>`;
+}
+
+function populateSelects(preserve = true) {
+  const fill = (id, list, map, defVal) => {
+    const el = document.getElementById(id);
+    const cur = preserve && el.value ? el.value : defVal;
+    el.innerHTML = list.map(x => `<option value="${x}" ${x === cur ? "selected" : ""}>${tr(x, map)}</option>`).join("");
+  };
+  const shockEl = document.getElementById("shockSelect");
+  const curShock = preserve && shockEl.value ? shockEl.value : DATA.shocks[0].shock_id;
+  shockEl.innerHTML = DATA.shocks.map(s => {
+    const title = (LANG === "zh_HK" && SHOCK_ZH[s.shock_id]) ? SHOCK_ZH[s.shock_id].title : s.title;
+    return `<option value="${s.shock_id}" ${s.shock_id === curShock ? "selected" : ""}>${title}</option>`;
+  }).join("");
+
+  const cats = DATA.elasticities.map(e => e.retail_category).filter(c => c !== "All Retail Outlets");
+  fill("simCat", cats, CAT_ZH, "Supermarkets");
+  fill("simPeriod", Object.keys(PERIOD_SHOCKS), PERIOD_ZH, "4-Day Easter / Ching Ming Exodus");
+  fill("simWeather", Object.keys(WEATHER_SHOCKS), WEATHER_ZH, "Clear / Mild Weather");
+  fill("simPolicy", Object.keys(POLICY_REGIMES), POLICY_ZH, Object.keys(POLICY_REGIMES)[0]);
+}
+
+function applyLanguage() {
+  const tx = T();
+  document.documentElement.lang = LANG === "zh_HK" ? "zh-Hant-HK" : "en";
+  document.getElementById("langToggle").textContent = tx.langToggle;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (tx[key]) el.textContent = tx[key];
+  });
+  document.getElementById("pageSubtitle").innerHTML = tx.pageSubtitle;
+  document.getElementById("insightBody").innerHTML = tx.insightBody;
+
+  populateSelects(true);
+  renderExecBrief();
+  renderBorderRadar();
+  renderShock(document.getElementById("shockSelect").value);
+  renderElasticityLab();
+  runSimulation();
+}
+
+function init() {
+  populateSelects(false);
+
+  document.getElementById("langToggle").addEventListener("click", () => {
+    LANG = LANG === "en" ? "zh_HK" : "en";
+    applyLanguage();
+  });
+
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.setAttribute("aria-selected", "false"));
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+      btn.setAttribute("aria-selected", "true");
+      document.getElementById(btn.dataset.tab).classList.add("active");
+    });
+  });
+
+  const setRegime = r => {
+    REGIME = r;
+    const activeCls = "px-3 py-1.5 rounded-md font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]";
+    const idleCls = "px-3 py-1.5 rounded-md font-semibold text-[var(--muted-foreground)]";
+    document.getElementById("btnPost").className = r === "post" ? activeCls : idleCls;
+    document.getElementById("btnFull").className = r === "full" ? activeCls : idleCls;
+    renderExecBrief();
+  };
+  document.getElementById("btnPost").addEventListener("click", () => setRegime("post"));
+  document.getElementById("btnFull").addEventListener("click", () => setRegime("full"));
+  document.getElementById("shockSelect").addEventListener("change", e => renderShock(e.target.value));
+
+  ["simCat", "simPeriod", "simWeather", "simPolicy", "simRev", "simStaff", "simPerish"].forEach(id => {
+    document.getElementById(id).addEventListener("input", runSimulation);
+    document.getElementById(id).addEventListener("change", runSimulation);
+  });
+
+  document.getElementById("presetEaster").addEventListener("click", () => {
+    document.getElementById("simCat").value = "Supermarkets";
+    document.getElementById("simPeriod").value = "4-Day Easter / Ching Ming Exodus";
+    document.getElementById("simWeather").value = "Clear / Mild Weather";
+    runSimulation();
+  });
+  document.getElementById("presetGold").addEventListener("click", () => {
+    document.getElementById("simCat").value = "Jewellery, Watches & Luxury";
+    document.getElementById("simPeriod").value = "Mainland Golden Week (Labour / National Day)";
+    document.getElementById("simWeather").value = "Clear / Mild Weather";
+    runSimulation();
+  });
+  document.getElementById("presetT8").addEventListener("click", () => {
+    document.getElementById("simCat").value = "Apparel & Footwear";
+    document.getElementById("simPeriod").value = "Regular Weekend (Fri-Sun)";
+    document.getElementById("simWeather").value = "Typhoon Signal No. 8+ / Black Rainstorm";
+    runSimulation();
+  });
+
+  document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+    if (!LAST_SIM) return;
+    const keys = Object.keys(LAST_SIM);
+    const csv = keys.join(",") + "\n" + keys.map(k => JSON.stringify(LAST_SIM[k])).join(",");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = "hk_retail_scenario_plan.csv";
+    a.click();
+  });
+
+  applyLanguage();
+}
+init();
+</script>
+</body>
+</html>

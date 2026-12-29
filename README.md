@@ -126,8 +126,10 @@ make all
 # (Optional) Pull live official DATA.GOV.HK, C&SD, CSTB, and HKO feeds before rebuilding:
 make fetch-live && make all
 
-# 3. Launch the interactive 4-tab Streamlit app & Store What-If Simulator
+# 3. Launch the interactive 4-tab bilingual Streamlit app (EN / 繁體中文) & Store What-If Simulator
 make app
+
+# (Or open docs/index.html directly in any browser for the zero-install static bilingual preview)
 
 # 4. Run automated test suites
 make test          # Full DuckDB + statsmodels + scikit-learn pytest suite
@@ -141,7 +143,9 @@ make test-offline  # Zero-dependency stdlib SQLite + math core verification
 ```text
 hk-retail-leakage-engine/
 ├── app/
-│   └── streamlit_app.py              # 4-tab executive dashboard & Store What-If Simulator
+│   └── streamlit_app.py              # 4-tab bilingual (EN / 繁體中文) dashboard & What-If Simulator
+├── docs/
+│   └── index.html                    # Self-contained bilingual HTML dashboard (GitHub Pages ready)
 ├── data/
 │   ├── reference/                    # Curated 2018-2027 HK/Mainland holiday, event & T8+ calendars
 │   ├── snapshots/                    # Cached CSV snapshots + manifest.json provenance metadata
@@ -157,6 +161,7 @@ hk-retail-leakage-engine/
 │   └── 03_mart_ncpi_and_leakage.sql  # Windowed NCPI, monthly retail panel, checkpoint mix shift
 ├── src/
 │   ├── config.py                     # Endpoints, NCPI spend weights, corridor & category taxonomy
+│   ├── i18n.py                       # English / Hong Kong Traditional Chinese translation catalog
 │   ├── ingest/                       # Official live fetchers (ImmD, C&SD, CSTB, HKO) & demo generator
 │   ├── warehouse/                    # DuckDB pipeline builder + zero-dep SQLite verification mirror
 │   └── models/                       # Daily UCM/ITS shocks, monthly HAC/Ridge elasticities & simulator
