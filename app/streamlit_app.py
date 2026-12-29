@@ -1,9 +1,8 @@
-"""Hong Kong Cross-Border Flow & Retail Leakage Engine — Executive Streamlit App."""
+"""Hong Kong Cross-Border Flow & Retail Leakage Engine — Bilingual Streamlit App (EN / 繁體中文)."""
 
 from __future__ import annotations
 
 import json
-from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
@@ -19,6 +18,20 @@ from src.config import (
     RETAIL_CATEGORIES,
     SHENZHEN_IVS_RESUMPTION_DATE,
 )
+from src.i18n import (
+    ARCHETYPE_ZH,
+    CATEGORY_ZH,
+    CHECKPOINT_ZH,
+    DECOMP_ZH,
+    DOW_ZH,
+    PERIOD_ZH,
+    POLICY_ZH,
+    SHOCK_ZH,
+    WEATHER_ZH,
+    localize_playbook,
+    t,
+    translate_label,
+)
 from src.models.simulator import (
     PERIOD_BORDER_SHOCKS,
     POLICY_REGIMES,
@@ -33,7 +46,6 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Subtle editorial styling
 st.markdown(
     """
     <style>
@@ -96,35 +108,46 @@ def load_tables() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, list[dict],
     return daily_df, monthly_df, cp_df, shocks, elasts
 
 
-def render_sidebar(manifest: dict, daily_df: pd.DataFrame) -> tuple[str, pd.Timestamp, pd.Timestamp]:
-    st.sidebar.title("🇭🇰 HK Retail Leakage Engine")
-    st.sidebar.caption("Cross-Border Flow, Causal Shock Attribution & Store Operations Planner")
+def render_sidebar(
+    manifest: dict, daily_df: pd.DataFrame
+) -> tuple[str, str, pd.Timestamp, pd.Timestamp]:
+    if "lang" not in st.session_state:
+        st.session_state["lang"] = "en"
+    lang = st.session_state["lang"]
+
+    if st.sidebar.button(t("lang_button", lang), use_container_width=True):
+        st.session_state["lang"] = "zh_HK" if lang == "en" else "en"
+        st.rerun()
+
+    st.sidebar.title(t("sidebar_title", lang))
+    st.sidebar.caption(t("sidebar_caption", lang))
 
     mode = manifest.get("data_mode", "calibrated_demo")
     if mode == "official_live":
         st.sidebar.markdown(
-            f'<div class="provenance-badge badge-live"><b>Data Mode: Official Live</b><br/>'
-            f'DATA.GOV.HK / C&amp;SD / HKO<br/>Updated: {str(manifest.get("generated_at_utc", ""))[:10]}</div>',
+            f'<div class="provenance-badge badge-live"><b>{t("badge_live_title", lang)}</b><br/>'
+            f'{t("badge_live_sub", lang)}<br/>{str(manifest.get("generated_at_utc", ""))[:10]}</div>',
             unsafe_allow_html=True,
         )
     else:
         st.sidebar.markdown(
-            f'<div class="provenance-badge badge-demo"><b>Data Mode: Calibrated Demo Snapshot</b><br/>'
-            f'Schema-exact offline HK dataset.<br/>Run <code>make fetch-live</code> for official live feeds.</div>',
+            f'<div class="provenance-badge badge-demo"><b>{t("badge_demo_title", lang)}</b><br/>'
+            f'{t("badge_demo_sub", lang)}</div>',
             unsafe_allow_html=True,
         )
 
     regime_choice = st.sidebar.radio(
-        "Analysis Window",
-        options=["Post-Reopening (Feb 2023–Latest)", "Full Available History (Incl. Benchmarks)"],
+        t("analysis_window", lang),
+        options=["post", "full"],
+        format_func=lambda v: t("window_post" if v == "post" else "window_full", lang),
         index=0,
     )
 
     min_dt = daily_df["date"].min().date()
     max_dt = daily_df["date"].max().date()
-    default_start = pd.to_datetime(REOPENING_DATE).date() if "Post-Reopening" in regime_choice else min_dt
+    default_start = pd.to_datetime(REOPENING_DATE).date() if regime_choice == "post" else min_dt
     date_range = st.sidebar.date_input(
-        "Daily Border Date Range",
+        t("date_range", lang),
         value=(default_start, max_dt),
         min_value=min_dt,
         max_value=max_dt,
@@ -135,14 +158,8 @@ def render_sidebar(manifest: dict, daily_df: pd.DataFrame) -> tuple[str, pd.Time
         start_ts, end_ts = pd.Timestamp(default_start), pd.Timestamp(max_dt)
 
     st.sidebar.divider()
-    st.sidebar.markdown(
-        "**NCPI Spend Weights (HKTB-calibrated)**\n"
-        "- Overnight Visitor: `+1.00`\n"
-        "- Same-Day Visitor: `+0.28`\n"
-        "- Northbound HK Resident: `-0.35`\n"
-        "- Air/Sea Long-Haul Resident: `-0.65`"
-    )
-    return regime_choice, start_ts, end_ts
+    st.sidebar.markdown(t("ncpi_weights_md", lang))
+    return lang, regime_choice, start_ts, end_ts
 
 
 def render_executive_brief(
@@ -150,6 +167,7 @@ def render_executive_brief(
     monthly_df: pd.DataFrame,
     elasts: list[dict],
     regime_choice: str,
+    lang: str,
 ) -> None:
     post_daily = daily_df[daily_df["date"] >= REOPENING_DATE]
     latest_90 = post_daily.tail(90)
@@ -165,23 +183,23 @@ def render_executive_brief(
 
     c1, c2, c3, c4 = st.columns(4)
     c1.metric(
-        "Avg Fri–Sun Northbound Outbound (90d)",
-        f"{avg_wknd_nb:,.0f}/day",
-        delta=f"{100 * (avg_wknd_nb - prev_wknd_nb) / max(1, prev_wknd_nb):+.1f}% vs prior 90d",
+        t("kpi_wknd_nb", lang),
+        f"{avg_wknd_nb:,.0f}/d" if lang == "en" else f"{avg_wknd_nb:,.0f} 人次/日",
+        delta=f"{100 * (avg_wknd_nb - prev_wknd_nb) / max(1, prev_wknd_nb):+.1f}% {t('kpi_wknd_delta', lang)}",
         delta_color="inverse",
     )
     c2.metric(
-        "Daily Net Consumption Pressure (NCPI)",
+        t("kpi_ncpi", lang),
         f"{avg_ncpi:+,.0f}",
-        delta="Net Inbound Surplus" if avg_ncpi > 0 else "Net Outbound Drag",
+        delta=t("kpi_ncpi_pos" if avg_ncpi > 0 else "kpi_ncpi_neg", lang),
     )
     c3.metric(
-        "Tourism Offset Ratio (90d)",
+        t("kpi_offset", lang),
         f"{offset_ratio:.2f}x",
-        delta="Spend-weighted Vis / Outbound",
+        delta=t("kpi_offset_sub", lang),
     )
     c4.metric(
-        f"Total Retail vs. 2018–19 ({latest_retail['year_month']})",
+        f"{t('kpi_retail_rec', lang)} ({latest_retail['year_month']})",
         f"{100 * latest_retail['precovid_sales_recovery_ratio']:.1f}%",
         delta=f"HK${latest_retail['sales_value_hkd_m']:,.0f}M/mo",
     )
@@ -190,10 +208,10 @@ def render_executive_brief(
     col_left, col_right = st.columns([1.2, 1.0])
 
     with col_left:
-        st.subheader("Structural Shift: Monthly Retail Sales vs. 2018–19 Pre-COVID Baseline")
+        st.subheader(t("chart_retail_title", lang))
         plot_df = (
             all_retail[all_retail["regime"] == "post_reopening"]
-            if "Post-Reopening" in regime_choice
+            if regime_choice == "post"
             else all_retail
         )
         fig = go.Figure()
@@ -202,7 +220,7 @@ def render_executive_brief(
                 x=plot_df["year_month"],
                 y=plot_df["sales_value_hkd_m"],
                 mode="lines+markers",
-                name="Actual Retail Sales (HK$M)",
+                name=t("chart_retail_actual", lang),
                 line=dict(color="#2563eb", width=2.5),
             )
         )
@@ -211,46 +229,51 @@ def render_executive_brief(
                 x=plot_df["year_month"],
                 y=plot_df["precovid_avg_sales_hkd_m"],
                 mode="lines",
-                name="2018–19 Same-Month Pre-COVID Benchmark",
+                name=t("chart_retail_bench", lang),
                 line=dict(color="#94a3b8", width=2, dash="dash"),
             )
         )
         fig.update_layout(
             height=380,
             margin=dict(l=10, r=10, t=25, b=20),
-            yaxis_title="HK$ Millions",
+            yaxis_title=t("chart_retail_y", lang),
             legend=dict(orientation="h", yanchor="bottom", y=1.02),
         )
         st.plotly_chart(fig, use_container_width=True)
 
     with col_right:
-        st.subheader("Category Vulnerability Quadrant: Leakage vs. Tourism Lift")
+        st.subheader(t("chart_quad_title", lang))
         el_df = pd.DataFrame([e for e in elasts if e["retail_category"] != "All Retail Outlets"])
+        el_df["cat_label"] = el_df["retail_category"].map(
+            lambda v: translate_label(str(v), CATEGORY_ZH, lang)
+        )
+        el_df["arch_label"] = el_df["demand_archetype"].map(
+            lambda v: translate_label(str(v), ARCHETYPE_ZH, lang)
+        )
         fig_q = px.scatter(
             el_df,
             x="nb_leakage_elasticity",
             y="inbound_vis_elasticity",
             size="avg_monthly_sales_hkd_m",
-            color="demand_archetype",
-            text="retail_category",
+            color="arch_label",
+            text="cat_label",
             hover_data=["r2", "precovid_recovery_ratio"],
             labels={
-                "nb_leakage_elasticity": "Northbound Leakage Elasticity (more negative = higher local bleed)",
-                "inbound_vis_elasticity": "Weighted Inbound Visitor Elasticity (higher = tourist levered)",
+                "nb_leakage_elasticity": t("chart_quad_x", lang),
+                "inbound_vis_elasticity": t("chart_quad_y", lang),
             },
         )
         fig_q.update_traces(textposition="top center", textfont_size=10)
         fig_q.add_vline(x=el_df["nb_leakage_elasticity"].median(), line_dash="dot", line_color="#64748b")
         fig_q.add_hline(y=el_df["inbound_vis_elasticity"].median(), line_dash="dot", line_color="#64748b")
-        fig_q.update_layout(height=380, margin=dict(l=10, r=10, t=25, b=20), legend_title="Archetype")
+        fig_q.update_layout(
+            height=380,
+            margin=dict(l=10, r=10, t=25, b=20),
+            legend_title=t("archetype_legend", lang),
+        )
         st.plotly_chart(fig_q, use_container_width=True)
 
-    st.info(
-        "**Key Executive Insight**: Local mass-market categories (**Supermarkets**, **Food, Alcohol & Tobacco**) "
-        "exhibit steep negative northbound leakage elasticity with minimal inbound visitor offset, whereas "
-        "**Jewellery, Watches & Luxury** and **Medicines & Cosmetics** remain strongly levered to overnight visitor inflows "
-        "and Golden Week / Shenzhen IVS policy surges."
-    )
+    st.info(t("exec_insight", lang))
 
 
 def render_border_radar(
@@ -258,16 +281,17 @@ def render_border_radar(
     cp_df: pd.DataFrame,
     start_ts: pd.Timestamp,
     end_ts: pd.Timestamp,
+    lang: str,
 ) -> None:
     sub = daily_df[(daily_df["date"] >= start_ts) & (daily_df["date"] <= end_ts)].copy()
 
-    st.subheader("Daily Spending-Weighted Net Consumption Pressure Index (NCPI) & Rolling Baselines")
+    st.subheader(t("chart_ncpi_title", lang))
     fig_ncpi = go.Figure()
     fig_ncpi.add_trace(
         go.Bar(
             x=sub["date"],
             y=sub["ncpi_raw"],
-            name="Daily Raw NCPI",
+            name=t("chart_ncpi_raw", lang),
             marker_color=["#10b981" if v >= 0 else "#ef4444" for v in sub["ncpi_raw"]],
             opacity=0.35,
         )
@@ -277,7 +301,7 @@ def render_border_radar(
             x=sub["date"],
             y=sub["ncpi_7d_ma"],
             mode="lines",
-            name="7-Day Moving Avg",
+            name=t("chart_ncpi_7d", lang),
             line=dict(color="#2563eb", width=2),
         )
     )
@@ -286,7 +310,7 @@ def render_border_radar(
             x=sub["date"],
             y=sub["ncpi_30d_ma"],
             mode="lines",
-            name="30-Day Moving Avg",
+            name=t("chart_ncpi_30d", lang),
             line=dict(color="#f59e0b", width=2.5),
         )
     )
@@ -295,23 +319,23 @@ def render_border_radar(
             x=pd.Timestamp(SHENZHEN_IVS_RESUMPTION_DATE).timestamp() * 1000,
             line_dash="dash",
             line_color="#8b5cf6",
-            annotation_text="Dec 1, 2024 Shenzhen Multi-Entry IVS",
+            annotation_text=t("ivs_annotation", lang),
         )
     fig_ncpi.update_layout(
         height=390,
         margin=dict(l=10, r=10, t=25, b=20),
-        yaxis_title="Spend-Weighted Net Consumer-Days",
+        yaxis_title=t("chart_ncpi_y", lang),
         legend=dict(orientation="h", yanchor="bottom", y=1.02),
     )
     st.plotly_chart(fig_ncpi, use_container_width=True)
 
     col_a, col_b = st.columns(2)
     with col_a:
-        st.subheader("Checkpoint Corridor Share Shift (Resident Departures)")
+        st.subheader(t("chart_cp_title", lang))
         cp_sub = cp_df[
             (cp_df["year_month"] >= start_ts.strftime("%Y-%m"))
             & (cp_df["year_month"] <= end_ts.strftime("%Y-%m"))
-        ]
+        ].copy()
         top_cps = (
             cp_sub.groupby("control_point")["hk_res_dep"]
             .sum()
@@ -319,19 +343,22 @@ def render_border_radar(
             .head(7)
             .index.tolist()
         )
-        cp_plot = cp_sub[cp_sub["control_point"].isin(top_cps)]
+        cp_plot = cp_sub[cp_sub["control_point"].isin(top_cps)].copy()
+        cp_plot["cp_label"] = cp_plot["control_point"].map(
+            lambda v: translate_label(str(v), CHECKPOINT_ZH, lang)
+        )
         fig_cp = px.area(
             cp_plot,
             x="year_month",
             y="share_hk_res_dep_pct",
-            color="control_point",
-            labels={"share_hk_res_dep_pct": "Share of HK Resident Departures (%)", "year_month": "Month"},
+            color="cp_label",
+            labels={"share_hk_res_dep_pct": t("chart_cp_y", lang), "year_month": ""},
         )
-        fig_cp.update_layout(height=360, margin=dict(l=10, r=10, t=20, b=20))
+        fig_cp.update_layout(height=360, margin=dict(l=10, r=10, t=20, b=20), legend_title="")
         st.plotly_chart(fig_cp, use_container_width=True)
 
     with col_b:
-        st.subheader("Day-of-Week Northbound Leakage Intensity Heatmap")
+        st.subheader(t("chart_hm_title", lang))
         post_sub = sub[sub["regime"] == "post_reopening"] if (sub["regime"] == "post_reopening").any() else sub
         dow_order = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
         heat = (
@@ -344,37 +371,63 @@ def render_border_radar(
             .reindex(columns=dow_order)
             .round(0)
         )
+        if lang == "zh_HK":
+            heat.columns = [DOW_ZH[c] for c in heat.columns]
         fig_h = px.imshow(
             heat,
             text_auto=",.0f",
             color_continuous_scale="YlOrRd",
             aspect="auto",
-            labels=dict(x="Day of Week", y="Year", color="Avg Departures"),
+            labels=dict(
+                x=t("chart_hm_x", lang),
+                y=t("chart_hm_y", lang),
+                color=t("chart_hm_color", lang),
+            ),
         )
         fig_h.update_layout(height=360, margin=dict(l=10, r=10, t=20, b=20))
         st.plotly_chart(fig_h, use_container_width=True)
 
 
-def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
-    st.subheader("Flagship Hong Kong Causal Shock Case Studies (Daily Counterfactual & ITS)")
-    titles = {s["title"]: s for s in shocks}
-    chosen_title = st.selectbox("Select Causal Shock Study", options=list(titles.keys()))
-    shock = titles[chosen_title]
+def render_causal_lab(shocks: list[dict], elasts: list[dict], lang: str) -> None:
+    st.subheader(t("shock_header", lang))
+    by_id = {s["shock_id"]: s for s in shocks}
+
+    def _shock_title(sid: str) -> str:
+        if lang == "zh_HK" and sid in SHOCK_ZH:
+            return SHOCK_ZH[sid]["title"]
+        return str(by_id[sid]["title"])
+
+    chosen_id = st.selectbox(
+        t("shock_select", lang),
+        options=list(by_id.keys()),
+        format_func=_shock_title,
+    )
+    shock = by_id[chosen_id]
+    metric_label = (
+        SHOCK_ZH[chosen_id]["metric_label"]
+        if (lang == "zh_HK" and chosen_id in SHOCK_ZH)
+        else str(shock["metric_label"])
+    )
+    narrative = (
+        SHOCK_ZH[chosen_id]["narrative"]
+        if (lang == "zh_HK" and chosen_id in SHOCK_ZH)
+        else str(shock["narrative"])
+    )
 
     m1, m2, m3, m4 = st.columns(4)
-    m1.metric("Daily Avg Actual", f"{shock['daily_avg_actual']:,.0f}")
-    m2.metric("Daily Counterfactual Baseline", f"{shock['daily_avg_counterfactual']:,.0f}")
+    m1.metric(t("shock_actual", lang), f"{shock['daily_avg_actual']:,.0f}")
+    m2.metric(t("shock_cf", lang), f"{shock['daily_avg_counterfactual']:,.0f}")
     m3.metric(
-        "Causal Daily Effect (90% CI)",
+        t("shock_eff", lang),
         f"{shock['daily_avg_effect']:+,.0f}",
         delta=f"{shock['pct_effect']:+.1f}% | p={shock['p_value']:.4f}",
     )
     m4.metric(
-        f"Cumulative ({shock['shock_days']}d Window)",
+        f"{t('shock_cum', lang)} ({shock['shock_days']}d)",
         f"{shock['cumulative_effect']:+,.0f}",
-        delta=f"Method: {shock['method']}",
+        delta=f"{shock['method']}",
     )
-    st.caption(shock["narrative"])
+    st.caption(narrative)
 
     s_df = pd.DataFrame(shock["daily_series"])
     s_df["date"] = pd.to_datetime(s_df["date"])
@@ -398,7 +451,7 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
             line=dict(width=0),
             fill="tonexty",
             fillcolor="rgba(148, 163, 184, 0.25)",
-            name="Counterfactual 90% CI",
+            name=t("shock_ci", lang),
         )
     )
     fig.add_trace(
@@ -406,7 +459,7 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
             x=s_df["date"],
             y=s_df["counterfactual"],
             mode="lines",
-            name="Counterfactual Baseline",
+            name=t("shock_cf", lang),
             line=dict(color="#64748b", width=2, dash="dash"),
         )
     )
@@ -415,7 +468,7 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
             x=s_df["date"],
             y=s_df["actual"],
             mode="lines+markers",
-            name=f"Actual ({shock['metric_label']})",
+            name=metric_label,
             line=dict(color="#2563eb", width=2.5),
             marker=dict(size=4),
         )
@@ -425,26 +478,29 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
         x1=pd.Timestamp(shock["window_end"]).timestamp() * 1000,
         fillcolor="rgba(239, 68, 68, 0.12)",
         line_width=0,
-        annotation_text="Shock Window",
+        annotation_text=t("shock_win", lang),
         annotation_position="top left",
     )
     fig.update_layout(
         height=390,
         margin=dict(l=10, r=10, t=25, b=20),
-        yaxis_title=shock["metric_label"],
+        yaxis_title=metric_label,
         legend=dict(orientation="h", yanchor="bottom", y=1.02),
     )
     st.plotly_chart(fig, use_container_width=True)
 
     st.divider()
-    st.subheader("Monthly Category Elasticity Forest Plot (HAC OLS 90% CI vs. RidgeCV)")
+    st.subheader(t("forest_title", lang))
     el_df = pd.DataFrame(elasts)
+    el_df["cat_label"] = el_df["retail_category"].map(
+        lambda v: translate_label(str(v), CATEGORY_ZH, lang)
+    )
 
     fig_f = go.Figure()
     fig_f.add_trace(
         go.Scatter(
             x=el_df["nb_leakage_elasticity"],
-            y=el_df["retail_category"],
+            y=el_df["cat_label"],
             error_x=dict(
                 type="data",
                 symmetric=False,
@@ -452,14 +508,14 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
                 arrayminus=el_df["nb_leakage_elasticity"] - el_df["nb_leakage_ci90_low"],
             ),
             mode="markers",
-            name="Northbound Leakage Elasticity (HAC 90% CI)",
+            name=t("forest_nb", lang),
             marker=dict(color="#ef4444", size=10),
         )
     )
     fig_f.add_trace(
         go.Scatter(
             x=el_df["inbound_vis_elasticity"],
-            y=el_df["retail_category"],
+            y=el_df["cat_label"],
             error_x=dict(
                 type="data",
                 symmetric=False,
@@ -467,7 +523,7 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
                 arrayminus=el_df["inbound_vis_elasticity"] - el_df["inbound_vis_ci90_low"],
             ),
             mode="markers",
-            name="Inbound Visitor Elasticity (HAC 90% CI)",
+            name=t("forest_vis", lang),
             marker=dict(color="#10b981", size=10, symbol="diamond"),
         )
     )
@@ -475,14 +531,19 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
     fig_f.update_layout(
         height=370,
         margin=dict(l=10, r=10, t=20, b=20),
-        xaxis_title="Log-Log Elasticity (% Retail Volume Change per +1% Flow Change)",
+        xaxis_title=t("forest_x", lang),
         legend=dict(orientation="h", yanchor="bottom", y=1.02),
     )
     st.plotly_chart(fig_f, use_container_width=True)
 
-    with st.expander("View Full Category Regression Table (HAC OLS + RidgeCV)"):
+    with st.expander(t("reg_expander", lang)):
+        display_df = el_df.copy()
+        display_df["retail_category"] = display_df["cat_label"]
+        display_df["demand_archetype"] = display_df["demand_archetype"].map(
+            lambda v: translate_label(str(v), ARCHETYPE_ZH, lang)
+        )
         st.dataframe(
-            el_df[
+            display_df[
                 [
                     "retail_category",
                     "demand_archetype",
@@ -502,40 +563,46 @@ def render_causal_lab(shocks: list[dict], elasts: list[dict]) -> None:
         )
 
 
-def render_simulator(elasts: list[dict]) -> None:
-    st.subheader("Store-Profile What-If Holiday & Weather Simulator")
-    st.caption(
-        "Translate macro border elasticity models into actionable store shift staffing and inventory replenishment orders."
-    )
+def render_simulator(elasts: list[dict], lang: str) -> None:
+    st.subheader(t("sim_title", lang))
+    st.caption(t("sim_caption", lang))
 
     col_in, col_out = st.columns([1.0, 1.45])
     with col_in:
-        category = st.selectbox("Retail Category", options=list(RETAIL_CATEGORIES), index=0)
+        category = st.selectbox(
+            t("sim_cat", lang),
+            options=list(RETAIL_CATEGORIES),
+            format_func=lambda v: translate_label(v, CATEGORY_ZH, lang),
+            index=0,
+        )
         period_type = st.selectbox(
-            "Upcoming Period / Calendar Event",
+            t("sim_period", lang),
             options=list(PERIOD_BORDER_SHOCKS.keys()),
+            format_func=lambda v: translate_label(v, PERIOD_ZH, lang),
             index=2,
         )
         weather_scenario = st.selectbox(
-            "Forecast Weather Scenario",
+            t("sim_weather", lang),
             options=list(WEATHER_SHOCKS.keys()),
+            format_func=lambda v: translate_label(v, WEATHER_ZH, lang),
             index=0,
         )
         policy_regime = st.selectbox(
-            "Cross-Border Policy Regime",
+            t("sim_policy", lang),
             options=list(POLICY_REGIMES.keys()),
+            format_func=lambda v: translate_label(v, POLICY_ZH, lang),
             index=0,
         )
-        st.markdown("##### Optional Store Baseline Profile")
+        st.markdown(f"##### {t('sim_store_hdr', lang)}")
         weekly_rev = st.number_input(
-            "Baseline Weekly Store Revenue (HK$)",
+            t("sim_rev", lang),
             min_value=50_000,
             max_value=20_000_000,
             value=450_000,
             step=25_000,
         )
-        base_staff = st.slider("Baseline Shift Headcount", min_value=3, max_value=60, value=12)
-        perishable_pct = st.slider("Perishable / Short-Shelf-Life SKU Share (%)", 0, 100, 35)
+        base_staff = st.slider(t("sim_staff", lang), min_value=3, max_value=60, value=12)
+        perishable_pct = st.slider(t("sim_perish", lang), 0, 100, 35)
 
     lookup = {str(e["retail_category"]): e for e in elasts}
     sim = simulate_store_scenario(
@@ -552,36 +619,36 @@ def render_simulator(elasts: list[dict]) -> None:
     with col_out:
         k1, k2, k3, k4 = st.columns(4)
         k1.metric(
-            "Predicted Sales Variance",
+            t("sim_kpi_sales", lang),
             f"{sim.predicted_sales_pct:+.1f}%",
             delta=f"90% CI [{sim.ci_90_low_pct:+.1f}%, {sim.ci_90_high_pct:+.1f}%]",
         )
         k2.metric(
-            "Expected Weekly Revenue Delta",
+            t("sim_kpi_rev", lang),
             f"HK${sim.expected_revenue_delta_hkd:+,.0f}",
-            delta=f"Traffic: {sim.predicted_foot_traffic_pct:+.1f}%",
+            delta=f"{t('sim_kpi_traffic', lang)}: {sim.predicted_foot_traffic_pct:+.1f}%",
         )
         k3.metric(
-            "Recommended Shift Staff",
-            f"{sim.recommended_shift_staff} staff",
-            delta=f"{sim.staff_delta:+d} vs. {sim.baseline_shift_staff} baseline",
+            t("sim_kpi_staff", lang),
+            f"{sim.recommended_shift_staff} {t('sim_kpi_staff_unit', lang)}",
+            delta=f"{sim.staff_delta:+d} ({t('sim_kpi_baseline', lang)}: {sim.baseline_shift_staff})",
         )
         k4.metric(
-            "Inventory / Perishable Order",
+            t("sim_kpi_inv", lang),
             f"{sim.recommended_inventory_adj_pct:+.1f}%",
-            delta=f"Perishables: {sim.perishable_order_adj_pct:+.1f}%",
+            delta=f"{t('sim_kpi_perish', lang)}: {sim.perishable_order_adj_pct:+.1f}%",
         )
 
-        st.success(f"**Operations Playbook** — {sim.operations_playbook}")
+        playbook_txt = localize_playbook(weather_scenario, sim.predicted_sales_pct, lang)
+        st.success(f"**{t('sim_playbook_label', lang)}** — {playbook_txt}")
 
-        # Decomposition waterfall chart
-        decomp_keys = list(sim.decomposition.keys())
+        decomp_keys = [translate_label(k, DECOMP_ZH, lang) for k in sim.decomposition.keys()]
         decomp_vals = list(sim.decomposition.values())
         fig_w = go.Figure(
             go.Waterfall(
                 orientation="v",
                 measure=["relative"] * len(decomp_keys) + ["total"],
-                x=decomp_keys + ["Net Predicted Sales %"],
+                x=decomp_keys + [t("sim_waterfall_total", lang)],
                 y=decomp_vals + [sim.predicted_sales_pct],
                 text=[f"{v:+.1f}%" for v in decomp_vals] + [f"{sim.predicted_sales_pct:+.1f}%"],
                 textposition="outside",
@@ -591,16 +658,16 @@ def render_simulator(elasts: list[dict]) -> None:
             )
         )
         fig_w.update_layout(
-            title="Predicted Sales Variance Decomposition (%)",
+            title=t("sim_waterfall_title", lang),
             height=340,
             margin=dict(l=10, r=10, t=40, b=20),
-            yaxis_title="% Impact",
+            yaxis_title="%",
         )
         st.plotly_chart(fig_w, use_container_width=True)
 
         export_df = pd.DataFrame([sim.to_dict()])
         st.download_button(
-            "Download Scenario Staffing & Inventory Plan (CSV)",
+            t("sim_download", lang),
             data=export_df.to_csv(index=False).encode("utf-8"),
             file_name=f"hk_retail_sim_{category.lower().replace(' ', '_').replace(',', '')}.csv",
             mime="text/csv",
@@ -610,26 +677,21 @@ def render_simulator(elasts: list[dict]) -> None:
 def main() -> None:
     manifest = load_manifest()
     daily_df, monthly_df, cp_df, shocks, elasts = load_tables()
-    regime_choice, start_ts, end_ts = render_sidebar(manifest, daily_df)
+    lang, regime_choice, start_ts, end_ts = render_sidebar(manifest, daily_df)
 
-    st.title("Hong Kong Cross-Border Flow & Retail Leakage Engine")
+    st.title(t("page_title", lang))
     tab1, tab2, tab3, tab4 = st.tabs(
-        [
-            "1. Executive Brief",
-            "2. Border Flow & Checkpoint Radar",
-            "3. Causal Shock Lab",
-            "4. Store Staffing & Inventory Simulator",
-        ]
+        [t("tab_1", lang), t("tab_2", lang), t("tab_3", lang), t("tab_4", lang)]
     )
 
     with tab1:
-        render_executive_brief(daily_df, monthly_df, elasts, regime_choice)
+        render_executive_brief(daily_df, monthly_df, elasts, regime_choice, lang)
     with tab2:
-        render_border_radar(daily_df, cp_df, start_ts, end_ts)
+        render_border_radar(daily_df, cp_df, start_ts, end_ts, lang)
     with tab3:
-        render_causal_lab(shocks, elasts)
+        render_causal_lab(shocks, elasts, lang)
     with tab4:
-        render_simulator(elasts)
+        render_simulator(elasts, lang)
 
 
 if __name__ == "__main__":

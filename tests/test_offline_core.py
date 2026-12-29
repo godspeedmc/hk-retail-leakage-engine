@@ -183,6 +183,36 @@ class TestOfflineCore(unittest.TestCase):
         self.assertTrue((PBI_EXPORT_DIR / "measures.dax").exists())
         self.assertTrue((PBI_EXPORT_DIR / "POWERBI_GUIDE.md").exists())
 
+    def test_bilingual_i18n_coverage(self) -> None:
+        from src.i18n import (
+            CATEGORY_ZH,
+            PERIOD_ZH,
+            POLICY_ZH,
+            SHOCK_ZH,
+            UI_TEXT,
+            WEATHER_ZH,
+            localize_playbook,
+            t,
+        )
+        from src.models.simulator import PERIOD_BORDER_SHOCKS, POLICY_REGIMES, WEATHER_SHOCKS
+
+        self.assertEqual(set(UI_TEXT["en"].keys()), set(UI_TEXT["zh_HK"].keys()))
+        for cat in RETAIL_CATEGORIES:
+            self.assertIn(cat, CATEGORY_ZH)
+        for per in PERIOD_BORDER_SHOCKS:
+            self.assertIn(per, PERIOD_ZH)
+        for wx in WEATHER_SHOCKS:
+            self.assertIn(wx, WEATHER_ZH)
+        for pol in POLICY_REGIMES:
+            self.assertIn(pol, POLICY_ZH)
+        for s in self.shocks:
+            self.assertIn(s["shock_id"], SHOCK_ZH)
+        self.assertNotEqual(t("page_title", "en"), t("page_title", "zh_HK"))
+        self.assertNotEqual(
+            localize_playbook("Typhoon Signal No. 8+ / Black Rainstorm", -40.0, "en"),
+            localize_playbook("Typhoon Signal No. 8+ / Black Rainstorm", -40.0, "zh_HK"),
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
