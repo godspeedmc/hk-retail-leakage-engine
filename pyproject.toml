@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hk-retail-leakage-engine"
+version = "0.1.0"
+description = "Hong Kong Cross-Border Flow & Retail Leakage Engine: DuckDB SQL warehouse, causal shock inference, category elasticity models, and store staffing/inventory simulator."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "duckdb>=1.1.0,<2.0.0",
+    "pandas>=2.2.0,<3.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "scipy>=1.13.0,<2.0.0",
+    "statsmodels>=0.14.2,<1.0.0",
+    "scikit-learn>=1.5.0,<2.0.0",
+    "streamlit>=1.38.0,<2.0.0",
+    "plotly>=5.24.0,<6.0.0",
+    "pyarrow>=17.0.0,<20.0.0",
+    "requests>=2.32.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0,<9.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

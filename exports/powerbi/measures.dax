@@ -1,0 +1,102 @@
+// ============================================================================
+// Power BI DAX Measures — HK Cross-Border Flow & Retail Leakage Engine
+// Paste these measures into a dedicated "_Measures" table in Power BI Desktop.
+// ============================================================================
+
+// --- 1. Daily Border Pressure & NCPI ---
+
+Total Northbound Resident Departures =
+SUM ( fact_daily_border_flow[northbound_res_dep] )
+
+Weekend Northbound Resident Departures =
+CALCULATE (
+    SUM ( fact_daily_border_flow[northbound_res_dep] ),
+    dim_date[is_fri_to_sun] = 1 || dim_date[is_hk_public_holiday] = 1
+)
+
+Weekend Excess Northbound Leakage =
+SUM ( fact_daily_border_flow[weekend_excess_nb_leakage] )
+
+Total Inbound Visitor Arrivals =
+SUM ( fact_daily_border_flow[total_vis_arr] )
+
+Weighted Inbound Visitor Score =
+SUM ( fact_daily_border_flow[weighted_inbound_vis] )
+
+Weighted Outbound Leakage Score =
+SUM ( fact_daily_border_flow[weighted_outbound_leakage] )
+
+Net Consumption Pressure Index (NCPI) =
+[Weighted Inbound Visitor Score] - [Weighted Outbound Leakage Score]
+
+Daily Avg NCPI =
+AVERAGE ( fact_daily_border_flow[ncpi_raw] )
+
+Tourism Offset Ratio =
+DIVIDE ( [Weighted Inbound Visitor Score], [Weighted Outbound Leakage Score], BLANK () )
+
+Northbound Leakage YoY % =
+VAR CurrentVal = [Total Northbound Resident Departures]
+VAR PriorVal =
+    CALCULATE (
+        [Total Northbound Resident Departures],
+        SAMEPERIODLASTYEAR ( dim_date[date] )
+    )
+RETURN
+    DIVIDE ( CurrentVal - PriorVal, PriorVal, BLANK () )
+
+NCPI 30-Day Moving Avg =
+AVERAGEX (
+    DATESINPERIOD ( dim_date[date], LASTDATE ( dim_date[date] ), -30, DAY ),
+    [Daily Avg NCPI]
+)
+
+// --- 2. Monthly Retail Performance & Pre-COVID Recovery ---
+
+Monthly Retail Sales (HK$M) =
+SUM ( fact_monthly_retail_ncpi[sales_value_hkd_m] )
+
+Pre-COVID 2018-19 Benchmark Sales (HK$M) =
+SUM ( fact_monthly_retail_ncpi[precovid_avg_sales_hkd_m] )
+
+Pre-COVID Sales Recovery % =
+DIVIDE (
+    [Monthly Retail Sales (HK$M)],
+    [Pre-COVID 2018-19 Benchmark Sales (HK$M)],
+    BLANK ()
+)
+
+Avg Hotel Occupancy % =
+AVERAGE ( fact_monthly_retail_ncpi[hotel_occupancy_pct] )
+
+// --- 3. Category Elasticity & What-If Store Simulator Parameters ---
+// Create Power BI What-If Parameters:
+//   'Param Weekly Revenue HK$' (default 450000)
+//   'Param Northbound Shock %' (default 32, e.g. 3-day HK long weekend)
+//   'Param Inbound Visitor Shock %' (default 6)
+//   'Param Baseline Shift Staff' (default 12)
+
+Selected Category NB Leakage Elasticity =
+AVERAGE ( fact_category_elasticity[nb_leakage_elasticity] )
+
+Selected Category Inbound Visitor Elasticity =
+AVERAGE ( fact_category_elasticity[inbound_vis_elasticity] )
+
+Simulated Sales Variance % =
+VAR dLnNB = LN ( 1 + DIVIDE ( 'Param Northbound Shock %'[Param Northbound Shock % Value], 100 ) )
+VAR dLnVis = LN ( 1 + DIVIDE ( 'Param Inbound Visitor Shock %'[Param Inbound Visitor Shock % Value], 100 ) )
+RETURN
+    ( EXP ( [Selected Category NB Leakage Elasticity] * dLnNB + [Selected Category Inbound Visitor Elasticity] * dLnVis ) - 1 )
+
+Simulated Store Revenue Impact (HK$) =
+'Param Weekly Revenue HK$'[Param Weekly Revenue HK$ Value] * [Simulated Sales Variance %]
+
+Recommended Shift Staff =
+MAX (
+    2,
+    ROUND (
+        'Param Baseline Shift Staff'[Param Baseline Shift Staff Value]
+            * ( 1 + 0.65 * 1.12 * [Simulated Sales Variance %] ),
+        0
+    )
+)
